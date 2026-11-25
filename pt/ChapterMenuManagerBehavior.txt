@@ -1,5 +1,5 @@
 1|Jogar
 2|Continuar
-3|Reiniciar
-4|Jogar de novo
+3|Resetar
+4|Rejogar
 5|Exportar

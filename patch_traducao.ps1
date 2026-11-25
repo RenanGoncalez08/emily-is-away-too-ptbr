@@ -58,7 +58,12 @@ foreach ($cls in $ClassesCsv.Split(",")) {
   for ($k = 0; $k -lt $ins.Count; $k++) {
     $o = ($ins[$k].Operand -replace "`r?`n",'\n' -replace "`t",'\t')
     if ($o -ne $orig[$k].TrimEnd("`r")) { throw "$cls #$($k+1): esperado '$($orig[$k])' mas DLL tem '$o'" }
-    if ($pt.ContainsKey($k+1)) { $ins[$k].Operand = ($pt[$k+1] -replace '\s',' ' -replace '\n',"`n" -replace '\t',"`t"); $n++ }
+    if ($pt.ContainsKey($k+1)) {
+      # troca LITERAL (nao regex): marcador \s vira espaco, \n vira quebra de linha real, \t vira tab
+      $v = [string]$pt[$k+1]
+      $v = $v.Replace('\s', ' ').Replace('\n', "`n").Replace('\t', "`t")
+      $ins[$k].Operand = $v; $n++
+    }
   }
   "$cls : $n strings traduzidas de $($ins.Count)"
 }
