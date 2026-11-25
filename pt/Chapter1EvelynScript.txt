@@ -1,0 +1,406 @@
+3|eaaai\s
+5|oi
+6|olá
+7|eaaai
+8|oi evr<elyn!~
+9|olá evr<elyn!~
+10|eaaai evr<elyn!~
+11|e aí, o que você tá fazendoo?
+12|ah, nada
+13|só relaxando
+14|conversando com o pessoal
+15|ah, nada, e t<você?~
+16|só relaxando, e t<você?~
+17|só conversando com o pessoal, e f<você?~
+18|só relaxandoo, vou pintar as unhas
+19|mas não sei que cor escolherr
+20|preto!
+21|ciano!
+22|eu acredito em você!
+23|óbvio, preto! nem precisa perguntarr~
+24|ciano sem dúvidaa~
+25|você consegue, eu acredito em você!~
+26|essa é a minha cor favorita! ótima ideiaa
+27|era exatamente o que eu estava pensando, ótima ideiaa
+28|ughh, mas é tão difícill!
+31|falando em cores, gostei do seu novo esquema de cores! bem originall ;)
+32|eu tive primeiro!
+33|roubei de alguém
+34|o seu até que é bom =p
+35|lol ei, eu tive esse primeiro, juro!~
+36|é, roubei de alguém.. esqueci quemm~
+37|é, o seu até que é bomm =p~
+38|falando em cores, gostei do seu novo esquema de cores!
+39|lol valeu
+40|levei um tempão
+41|o seu até que é bom =p
+42|lol ei, valeuu~
+43|sabe, eu levei um tempão escolhendo~
+44|é, o seu até que é bomm =p~
+45|então, como tá o seu verãoo?
+46|incrível!
+47|tá bem bom
+48|chato
+49|tá sendo incrívell!~
+50|tá sendo bem bom~
+51|pra falar a verdade, tá meio chato~
+52|que bom! o que você tem feito?
+53|aww sinto muito, o que você tem feito?
+54|videogames!
+55|saindo com os amigos
+56|romance
+57|muuito videogame!~
+58|ah, sabe, festas do pijama, festas na piscina, essas coisas~
+59|ah, sabe, só um romance de verão~
+60|demaiss!
+61|ah, legal legall
+62|nossa, que escândalo!
+63|não acredito que as aulas voltam em um mês D:
+64|a escola é um saco
+65|a escola é ok
+66|eu quero voltar
+67|eu sei, o ensino mei<<édio é um saco~
+68|o ensino médio é ok ds<<às vezes~
+69|eu até qe<<quero voltar pro ensino médio~
+70|verdadee, pelo menos história no ano passado não foi ruim
+71|é, pode ser, tipo a aula de história no ano passado
+72|porque você é inteligente! mandou bem em quase todas as provas de história ano passado
+73|aquela aula era ótima
+74|o sr. b é o melhor
+75|eu colei tanto
+76|aquela aula era ótima~
+77|o sr. b é o melhor professor~
+78|eu colei tanto naquela aula~
+79|lol também, engraçado como nunca conversamos antes disso
+80|pois é! engraçado como nunca conversamos antes disso
+81|você ainda tem que sair com os meus amigos e comigo um dia
+82|um dia
+83|não sei
+84|com certeza
+85|é, claro, um dd<ia~
+86|não sei, talvez~
+87|com certeza! ia ss<er incrível~
+88|mais videogamess!
+89|sair mais com amigos!
+90|mais romance ;)
+91|tem grandes planos pro resto do verão?
+92|festas épicas de fim de verão!
+93|nada de mais
+94|mais videogamess! e você?~
+95|só sair mais com amigos! e você?~
+96|ah, sabe, mais romance ;) e você?~
+97|provavelmente umas festas épicas de fim de verão! e você?~
+98|não sei, nada de mais, e você?~
+99|eu e meus amigos vamos de carro pro warped tour no sábado!
+100|o que é o warped tour?
+101|vai fazer mosh?
+102|tá animada?
+103|o que é o warped tour?~
+104|você vai fazer mosh?~
+105|você tá animadaa?~
+106|é um festival de punk rock!
+107|com certeza! eu amoo shows de punk rock
+108|com certeza! punk rock é o melhorr
+109|qual é o seu estilo de música favorito?
+110|alternativo
+111|hip hop
+112|punk rock também
+113|pu<<alternativo, acho?~
+114|pu<<hip hop com certeza!~
+115|com certezapunk<<<< punk rock!~
+116| vai lembrar disso
+117|mas punk rock é tão bom, néé
+118|meus favoritos mudam
+119|tem gritaria demais
+120|eu gosto de algumas
+121|meus favoritos sempre mudam, talvez seja punk rock na semana que vem!~
+122|talvez tenha gritaria demais pra mim =p~
+123|ei, eu gosto de algumas!~
+124|é! seria incrívell
+125|justoo, tô brincando :p
+126|eaaai! você é meu novo melhor amigo
+127|mal posso esperar pra ver o senses fail, você conhece?
+128|claro
+129|talvez?
+130|não
+131|claro! eles são tão ba<<bons~
+132|talvez se eu ou<<ouvisse?~
+133|não, acho qu<<que não~
+134|eu sei, né! você já ouviu essa
+135|experimenta essa!
+136|toma, escuta isso
+137|não gostei
+138|é ótima
+139|é boa
+140|não gostei mu<<muito~
+141|essa é ót<<ótima!~
+142|é boa, eu ac<<acho~
+143|não, tipo, clica no link de verdade!
+144|não carregou
+145|sem internet
+146|ok, acabei de clicar
+147|o youtobe não carregou!~
+148|não dá, minha internet não está funcionando~
+149|ok, acabei de clicar~
+150|claro :p
+151|então como estamos conversando! :p
+152|o que você achouu?
+153|não é meu estilo
+154|gostei muito
+155|é ok
+156|não é bem o meu estilo~
+157|gostei muito!~
+158|é ok~
+159|aww, fazer o quê
+160|isso! você é o melhor, é oficial!
+161|aposto que você vai acabar gostando
+162|é a minha música favorita deles, coloquei a letra no meu perfil
+163|falando em perfis, acho que ainda não vi o seu
+164|como eu configuro?
+165|não olha!
+166|tá incrível
+167|perfil? como eu configuro isso?~
+168|espera, não olha!~
+169|ah, tá incrível~
+170|acabei de atualizar!
+171|não olha!
+172|tá incrível
+173|acabei de atualizar!~
+174|espera, não olha!~
+175|ah, tá incrível~
+176|é só clicar em info embaixo do seu ícone e depois em editar perfil :p
+177|valeu!
+178|pronto
+179|acho que consegui
+180|valeo<u!~
+181|proo<nto~
+182|acho que consex<gui?~
+183|okk lol, me avisa quando estiver pronto
+184|tá pronto!
+185|pronto
+186|acho que consegui
+187|tá prp<onto!~
+188|proo<nto~
+189|acho que consex<gui?~
+190|tarde demais! :p
+191|tá em branco, seu bobo :p
+192|ops
+193|foi de propósito
+194|e agora?
+195|ops! acho que não sei o que tô fazendo~
+196|foi de propósitoo =p~
+197|e agora?~
+198|lol continua em branco, tudo bem
+199|chamillionaire? essa música é legall
+200|arctic monkeys? eles são legaiss
+201|ei, against me! demaiss
+202| vai lembrar disso
+203|pena que os ingressos pro warped tour esgotaram :(
+204|quem sabe ano que vem
+205|tudo bem
+206|você vai ter que me mandar mensagem
+207|vou tentar ir ano que vem!~
+208|tudo bem, você vai se divertir muito~
+209|você só vai ter que me mandar mensagem enquanto estiver lá!~
+210|é, com certeza, seria divertido!
+211|vai ser incrível :p
+212|lol, pode deixarr!
+213|cara, não sei onde meus amigos estão, eles iam me buscar tem tipo meia hora
+214|liga pra eles?
+215|sinto muito
+216|provavelmente morreram
+217|você podia ligar pra eles?~
+218|bom, sinto muito, que saco~
+219|sabe, provavelmente eles morreram~
+220|é, talvez, a gente ia pra casa de uma amiga fazer festaa
+221|tenho certeza que eles ainda vêm, a gente ia pra casa de uma amiga fazer festaa
+222|lol você provavelmente tá certo, a gente ia pra casa de uma amiga fazer festaa
+223|os pais não estão?
+224|que inveja!
+225|e me deixar aqui?
+226|ah, os pais deles não estão?~
+227|nossa, parece divertido, que inveja!~
+228|o quê, você vai me deixar aqui!~
+229|nãoo, estão! eles são tipo, super tranquilos :p
+230|quem sabe da próxima você vem!
+231|relaxa, eu tô com meu celularr
+232|acho melhor começar a juntar minhas coisass
+233|juntar suas coisas?
+234|não vai voltar hoje à noite?
+235|quer sair?
+236|você precisa juntar suas coisas?~
+237|você não vai voltar hoje à noite?~
+238|ah ok, quer sair?~
+239|é, tem boa chance de eu dormir na casa da jackie hoje
+240|não sei! talvez eu durma na casa da jackie, vamos ver!
+241|a gente pode continuar conversando! só preciso de umas coisas caso eu durma na casa da jackie
+242|ohh eu devia levar um filme, quer me ajudar a escolherr?
+243|sim, por favor!
+244|lol, claro
+245|bom, não
+246|sim, por favor! quais são as opções?~
+247|lol, claroo, quais são as opções?~
+248|bom, não lol, mas quais são as opções?~
+249|final destination 3 ou the descent?
+252|não sei
+253|obviamente finaldes<<< destination! esse filme é ouro puro~
+254|obviamente thefin<<< descent! esse filme é incrível~
+255|hmm, não sei, por que não lev<<<levar os dois?~
+256|pois é! é tão ruim que é bom!
+257|nem dá medo
+258|a morte do mckinley é a melhor
+259|espero que façam outro
+260|é, nem dá medo~
+261|a cena da morte do mckinley é a melhor~
+262|espero que façam outro~
+263|ainda dá, meio! algumas cenas são bem brutais
+264|é mesmo! eu adoro o dedo do meio dele tremendo :p
+265|é, aposto que final destination 4 vai ser incrível!
+266|pois é! esse filme me assusta demaiss
+267|é, eu também
+268|só não vai explorar cavernas
+269|ele acerta nos vampiros
+270|é, me assusta também~
+271|é só não explorar cavernas que você fica bem!~
+272|é, ele acerta nos vampiros =p~
+273|principalmente os rostos deles, sabe? blechh
+274|lol, é, nunca vou fazer issoo
+275|acerta mesmo!
+276|você é um gênio, dois filmes de terror são sempre melhores que um
+277|pshh eu sei!
+278|cala a bocaa
+280|pshh claro que eu sei!~
+281|cala a bocaa lol~
+283|quais são os seus filmes favoritos?
+284|ação
+285|comédia
+286|terror
+287|acho que eu diria c<ação~
+288|acho que eu diria f<comédia~
+289|acho que eu diriater<<< filmes de terror~
+290| vai lembrar disso
+291|ei, os meus também! a gente devia assistir alguns juntos um dia
+292|com certeza
+293|eu ia adorar!
+294|eu grito mesmo
+295|ah sim, com certeza!~
+296|eu ia adorar!~
+297|só avisando, eu costumo gritar~
+298|lol, ei, eu também :p
+299|ah é? acho que terror é com certeza o meu
+300|imaginei =p
+301|esses são ok
+302|não aguento terror
+303|é, meio que imaginei =p~
+304|ah é, alguns desses são ok~
+305|eu não aguento a maioria dos filmes de terror =p~
+306|ei, acabei de receber uma mensagem
+307|eles já chegam!
+308|quem vai?
+309|eles não morreram!
+310|o que eles disseram?
+311|quem vai?~
+312|oba! eles não morreram!~
+313|o que eles disseram?~
+314|desculpa, só respondendo eles
+315|ah, steve, jackie e nate vão me buscar
+316|pois é, não morreram! xD
+317|eles se atrasaram porque o steve teve que comprar a bebida
+318|só que eles se atrasaram porque o steve teve que comprar bebida
+319|eu conheço ele?
+320|mandou bem, steve!
+321|quem é o steve?
+322|eu conheço o stx<eve?~
+323|mandou bemb<, steve!~
+324|quem é o st<<steve?~
+325|talvez? steve myers, ele se formou ano passado
+326|pois é! trabalho de mestre
+327|steve myers? ele é um dos meus amigos
+328|ele só tem 20 anos mas tem uma identidade falsa :p
+329|queria ter uma
+330|como ele conseguiu?
+331|aposto que é útil!
+332|o quê? eu queria ter uma lol~
+333|uau, como ele conseguiu?~
+334|aposto que é útil! preciso de um amigo que tenha uma lol~
+335|o amigo dele faz! vou passar o seu nome de usuário pra ele
+336|ele tem um contato se você quiser uma! vou passar o seu nome de usuário pra ele
+337|é! vou passar o seu nome de usuário pra ele
+338|uau, eles compraram bastante. vejo mensagens de bêbado no meu futuro :p
+339|eu quero!
+340|lol, isso é hilário
+341|você vê o futuro?
+342|ei me manda<<<<<<<<<<<eu quero algumas dessas!~
+343|lol, isso é tipo <<<<<muito hilário~
+344|você vê o futuro!? tipo <<<<<o que eles dizemm?~
+345|cuidado com o que você desejaa
+346|lol, você provavelmente vai receber algumass
+347|você vai ver! tenho certeza que algumas vão pra você
+348|esse fim de semana vai ser divertido, mas meus amigos vão me abandonar no próximoo :(
+349|o quê, por quê?
+350|buu, que se danem!
+351|dá pra entender =p
+352|o quê, por quevoc<<< eles estão te abandonando?~
+353|buu seus amigos!que<<< que se danemm!~
+354|sabe, dá pra entenx<der =p~
+355|eles vão viajar de carro e minha mãe não deixa eu ir, preciso de planos!
+356|lol pois éé, eles vão viajar de carro e minha mãe não deixa eu ir, preciso de planos!
+357| talvez tipo, <<<<<<ir ver um filme?
+358| talvez tipo, <<<<<<relaxar e ouvir música?
+359| talvez tipo, <<<<<<ir ver um filme?
+360|sair comigo?
+361|podemos fazer algo
+362|você pode só descansar!
+363|quer sair comigo<<<<<<<?
+365|podemos fazer algo juntos<<<<<<<?
+367|óbvio, você deveria só descansar!~
+368|é, talvez, sair só nós dois?
+369|é, só nós dois!
+370|acho que sim, por que não?
+371|não sei
+372|é, tipo,<<<<<só nós?<<<<<<<<<<o que você quiser~
+373|acho que sim, <<<<<<<<<<<<<<o que você quiser~
+374|bom, sei lá <<<<<<<<<<<<o que você quiser~
+375|por mim, só nós dois! e nós dois amamos filmes de terror
+376|sei lá! a gente não curte os mesmos filmes, né?
+377|sei lá! a gente não curte as mesmas músicas, né?
+378|então te vejo no próximo fim de semana!
+379|combinado!
+380|oba =]
+381|pode apostar
+382|combinado!~
+383|obaa =]~
+384|pode apostar que sim!~
+385|mas a gente podia juntar um grupo e fazer outra coisa, talvez?
+386|tanto faz
+387|combinado
+388|tá, acho
+389|uhh <<<<tá, tanto faz, só me avisa~
+390|uhh <<<<tá bom, combinado~
+391|uhh <<<<é, tá bom, acho, me avisa~
+392|acabei de arrumar as coisas! já vou saindo
+393|é, mas tipo
+394|você provavelmente tá certo lol
+395|claro que tô
+396|você não vai ouvir
+397|ei, eu sei
+398|bom, é, claro qux<e eu tô!~
+399|mas você ainda nv<ão vai ouvir =p~
+400|ei, e<eu sei =p~
+401|certo, acabei de arrumar tudo!
+402|divirta-se hoje à noite!
+403|vai sair agora?
+404|cuidado hoje à noite
+405|divirta-se hoje à noite!~
+406|você vai sair agora?
+407|cuidado hoje à noite!~
+408|vou sim! certo, já vou saindo
+409|é! eles já já chegam
+410|vou ter cuidado! certo, já vou saindo
+411|mensagens de bêbado a caminhoo
+412|até mais
+413|tchau
+414|falou
+415|até mais~
+416|tchau~
+417|falou!~

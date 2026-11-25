@@ -1,0 +1,718 @@
+3|oiee
+4|evelyn
+5|oi
+6|oiee!~
+7|evelyn!~
+8|oi!~
+9|, como vai você?
+10|! como vai você?
+11|tô bem
+12|ugh, que tédioo
+13|com bastante sono
+14|tô bem! e você?~
+15|ughh, que tédioo lol, e você?~
+16|tô com bastante sonoo, e você?~
+17|tambéém, \s
+18|ughh também, \s
+19|ei, você sabe que dia é hoje?
+20|seu aniversário?
+21|sexta!
+22|leif erikson?
+23|ah nãoo, é o seu aniversário?~
+24|uhh, é sexta!~
+25|ai merda, é o dia do leif erikson?~
+26|nãoo, não é lol, na verdade é..
+27|bom, quase lol, mas na verdade é..
+28|nãoo, o quêê é isso? na verdade é..
+29|ugh merda, minha mãe tá me chamando, já volto! que tal um pouco de suspense :p
+30|o quê!
+31|nerddd
+32|você tem que me contar
+33|o quêê, você vai embora assim?~
+34|lol nerddd, falo com você logo!~
+35|nãoo, você tem que me contar!~
+36|aham! :)
+37|falo com você depois
+38|é mesmo? :)
+39|nãoo, é sexta-feira 13 ;)
+40|voltei!
+41|óbvio, é sexta-feira 13 ;)
+42|não é feriado!
+43|feliz sexta-feira 13
+44|ainda bem que não somos monitores
+45|ei, isso não é feriado!~
+46|bom, feliz sexta-feira 13 lol~
+47|ainda bem que não somos monitores de acampamento =p~
+48|eu nunca disse que era!
+49|lol, mais ou menos isso!
+50|o que você vai fazer pra comemorar?
+51|magia negra
+52|nadaa
+53|pescar maçãs?
+54|com certeza mt<<magia negra, e você?~
+55|não sei, nadaa, e vo<<você?~
+56|não sei, pe<<pescar maçãs?~
+57|eu tambémm!
+58|lol nãoo, tô só brincando :p
+59|uau, à moda antiga, gostei :p
+60|tô tão feliz que chegou o outono, é tipo a minha estação favorita
+61|a minha também
+62|é ok
+63|mas faz frio
+64|ei, a m<minha também!~
+65|é, é o<ok~
+66|mas pode ficar tão f<frio~
+67|não é tão ruim!
+68|você vai se fantasiar no halloween?
+69|com certeza!
+70|já passei da idade
+71|nem tinha pensado nisso
+72|ah, cl<<com certeza! por que eu não iria?~
+73|nah, já passei da idadde<e pra isso~
+74|nem tinha pensd<ado nisso, e você?~
+75|demaiss, eu também! a jackie vai dar uma festa enorme de halloween
+76|aww como assimm? eu vou! a jackie vai dar uma festa enorme de halloween
+77|é, eu vou! a jackie vai dar uma festa enorme de halloween
+78|tô vendo fantasias agoraa, de que você acha que eu deveria ir?
+79|de bruxa
+80|enfermeira sexy
+81|alice in wonderland
+82|que tal uma bruxs<a?~
+83|que tal uma enfermeiro<a sexy?~
+84|que tal alicee< in wonderland?~
+85|isso é super genérico, né :p
+86|nossa, nem pensar!
+87|lol, nos seus sonhos!
+88|na verdade eu tava tentando decidir entre alice in wonderland e a sally de nightmare before christmas
+89|qual você acha melhor?
+90|alice
+91|sally
+92|enfermeira sexy
+93|acho que gosto mais da fantasia de alicc<e~
+94|acho que gosto mais da fantasia de sallu<y~
+95|acho que... hm <<<enfermeira sexy ;]~
+96|era isso que eu tava pensando! vou comprar amanhã
+97|o quê! você não ajuda em nada!
+98|as festas da jackie são sempre malucas, pode esperar mais mensagens bêbadas :p
+99|que sorte a minha
+100|ei, eu topo
+101|você é um desastre
+102|que sorteee a minha, só tenta escrever melhor dessa vez~
+103|ei, eu topo! só tenta escrever melhor dessa vez~
+104|lol você é um desastre, só tenta escrever melhor dessa vez~
+105|acho que ainda tenho algumas dessas salvas no celular desde o verão lol
+106|não sei como você entendeu alguma delas
+107|é que eu tenho talento
+108|sinceramente, não entendi
+109|você salvou elas?
+110|sabe como é, eu tenho talento~
+111|sinceramente não entendi, tava fingindo o tempo todoo =p~
+112|o quêê, você ainda tem elas salvas no celular?~
+113|lol, tipo essa aqui
+114|"omg achmos que jackie teto chpada agora e estrelas nunca inudarm tão lidnas"
+115|a jackie tá chapada agora
+116|o teto da jackie começou a inundar
+117|as estrelas nunca foram tão lindas
+118|você acah<<ha que a jackie tá chapada agora?~
+119|o teto da jackie começoo<u a inundar?~
+120|as estrelas nunca foram tão lidn<<ndas?~
+121|não foi isso que eu disse, mas era totalmente possível!
+122|errouu! ainda bem que não aconteceu :p
+123|acertou! caramba, tô impressionada lol
+124|ei, talvez você possa vir pra festa, você bebe?
+125|claro que sim!
+126|às vezes, sim
+127|não, eu não bebo
+128|claro que simm! tipo<<<<sempree~
+129|às vezes, sim, tipo<<<<mas não muito~
+130|sim<<<não, eu não gosto de beber~
+131|lol, eu tambémm!
+132|eu também!
+133|qual é a sua favorita?
+134|só cerveja
+135|vinho, acho
+136|destilado
+137|provavelmente só cervejaa~
+138|sei lá, acho que vinho!~
+139|provavelmente algum destiladoo~
+140|cerveja é a minha favorita também!
+141|eu também! somos tão elegantess
+142|eu provavelmente diria a mesma coisaa
+143|você quer vir pra festa?
+144|ah, legal legall, provavelmente é uma boa
+145|você se importa, tipo, se as pessoas ao redor estiverem bebendo?
+146|claro que não
+147|acho que não
+148|não sei
+149|claro que não! tipo<<<<cada um faz o que quiser~
+150|acho que não, tipo<<<<acho que não me importo~
+151|não sei, talvez? tipo<<<<mas pode ser ok~
+152|então você tem que vir curtir com a gente!
+153|bom, se você quiser, o convite pra vir curtir tá de pé!
+154|ah, claro
+155|pode contar comigo!
+156|talvez?
+157|ah, claro, isso o<parece divertido~
+158|com certeza! pode contar comigk<o!~
+159|é, a<talvez? a gente vê~
+160|a única regra é que você tem que se fantasiaar
+161|tô pensando...
+162|enfermeira sexy ;)
+163|justo =p
+164|ei, nos seus sonhos!
+165|você não quer isso
+166|justo =p~
+167|ei, nos seus sonhos!~
+168|confia, você não quer isso =p~
+169|de que você iria?
+170|jack skellington
+171|talvez eu vá dejack<<<< jack skellington ou algo assim
+172|chapeleiro maluco
+173|talvez eu vá de chapeleiro maluk<co ou algo assim
+174|vampiro
+175|não sei
+176|provavelmente um vampirr<o sexy ou algo assim~
+177|não sei, vou r<ter que descobrir~
+178|isso seria demaiss! a gente tira umas fotos juntass
+179|demaiss, aposto que você vai deixar um fã de twilight muito feliz :p
+180|relaxa, ainda dá tempo :p
+181|vou te adicionar na página do evento
+182|ah, espera, somos amigos no facenook?
+183|acho que não
+184|não sei
+185|a gente devia ser!
+186|acho que nãi<o~
+187|não ss<ei, não?~
+188|não, mas a gente dd<evia ser!~
+189|então me adiciona quando der, yo!
+190|li a sua nota do questionário!
+191|festa de HELLoween?
+192|brechós?
+193|acabei de ler a sua nota do questionário!~
+194|você pretende ir na festa de HELLoween?~
+195|você foi num brechó?~
+196|ah não! agora você sabe meus segredos mais sombrios!
+197|lol é, a jackie é uma idiota :p
+198|simm! a gente vai o tempo todo lol
+199|yooo, você botou uma frase do senses fail no seu perfil!
+200|sério, você é tipo a pessoa mais legal que eu conheço
+201|idemm
+202|o que posso dizer?
+203|esqueci quem me mostrou elas
+204|ei idemm, você é a pessoa mais legal que eu conheço!~
+205|sabe, o que posso dizer? descobri todas por conta própria~
+206|é, alguém bem legal me mostrou, mas esqueci quemm~
+207|lol, somos uns idiotas e isso é ótimo
+208|é mesmo? eu lembro um pouco diferente
+209|você me faz rir demaiss :p
+210|então, o que você tá fazendo?
+211|magia negra!
+212|ouvindo música
+213|um pouco de lição de casa
+214|nada de mais
+215|só um pouco de liçã<<ção de casa, e você?~
+216|nada de ms<ais, e você?~
+217|já falei, nd<<magia negra!~
+218|ouvindo ml<<música, e você?~
+219|ah merda, é verdade! que tipo de magia negra?
+220|coisa padrão
+221|conversando com o diabo
+222|mandar fantasmas fazerem a lição
+223|ah, sabe, só o básico, e você, o que tá fazendo?~
+224|só colocando o papo em dia com o diabo, e você?~
+225|tentando fazer uns fantasmas fazerem minha lição de casa, e você?~
+226|só ouvindo música
+227|eu também tô ouvindo música!
+228|só ouvindo música
+229|o senses fail acabou de lançar um álbum novo!
+230|é bom?
+231|você deve estar animada!
+232|ah é, eu vi isso!
+233|ah é? é bom?~
+234|ah legal! você deve estar animada!~
+235|ah é, eu vi isso!~
+236|é muito bom :p
+237|tá no repeat o dia todo :p
+238|aposto que você vai gostar porque punk é o seu favorito!
+239|essa música e a próxima são as minhas favoritas
+240|isso é muito bom!
+241|não sou fã
+242|demaiss!
+243|iso<so é muito bom!~
+244|desculpa, é que eu não sou mt<<muito fã~
+245|isso é dd<emais!~
+246|tô tão feliz que você gosta das mesmas músicas que eu :p
+247|sério, você é muito bacana
+248|lol valeu
+249|você também é bacana
+250|é música boa!
+251|lol valeu, evelyn~
+252|você também é bem bacana!~
+253|ei, é música boa!~
+254|eu gosto muito de conversar com você
+255|eu também gosto
+256|é ok, acho
+257|que bom que somos amigos
+258|eu também gosto =]~
+259|é, é ok, acho =p~
+260|é, que bom que somos amigos =]~
+261|tô muito feliz que a gente sentou um do lado do outro na aula de história ano passado lol
+262|o quê, sériooo? lol, é tão bom!
+263|bom, eu te perdoo, é divertido conversar com você :p
+264|você também é divertida!
+265|não é tão ruim
+266|eu gosto de mandar mensagem
+267|é divertido conversar com você tambémm =]~
+268|é, não é tãoo ruim =p~
+269|é, eu gosto de trocar mensagens com você =]~
+270|é, a nossa amizade é muito boaa
+271|mas sinto que tem muita coisa sobre você que eu ainda não sei
+272|tipo o quê?
+273|pergunta o que quiser
+274|sou um livro aberto
+275|tipo o qu<uê?~
+276|você pode me pergutn<<ntar o que quiser~
+277|ei, sou um livro aberr<to~
+278|só coisas aleatórias, ei, vamos jogar um jogo!!
+279|eu também! tive uma ideia, vamos jogar um jogo!!
+280|eu também! tive uma ideia, vamos jogar um jogo!!
+281|eu faço uma pergunta sobre qualquer coisa, depois você faz uma pergunta
+282|parece divertido!
+283|pode perguntarr
+284|e se eu disser não?
+285|parece divertido!~
+286|tá bom, pode perguntarr~
+287|e se eu disser não?~
+288|isso conta como a sua primeira pergunta!
+289|a resposta é: você já fez uma pergunta, então óbvio que estamos jogando
+290|lol tá bom
+291|não é justo!
+292|boa resposta
+293|lol tá bomm~
+294|isso não é nada justoo!~
+295|uau, boa resposta~
+296|e pergunta a primeira coisa que vier na cabeça!
+297|se demorar demais, vai ser a minha vez de novo :p
+298|podemos começar?
+299|com certeza
+300|nasci pra issoo
+301|do jeito que der
+302|com certeza!~
+303|pshh, nasci pra issoo~
+304|do jeito que der~
+305|vou começar com uma fácil, você lembra qual é o meu tipo de filme favorito?
+306|ação
+307|comédia
+308|terror
+309|acho que era ter<<<ação?~
+310|acho que era ter<<<comédia?~
+311|era dra<<<terror, né?~
+312|\svai lembrar disso
+313|nãooo, achei que você soubesse, é terror!
+314|issoo! eu sabia que você ia lembrar :)
+315|agora é a sua vez, rápido! pergunta qualquer coisaa
+316|animal favorito?
+317|sobremesa favorita?
+318|cor favorita?
+319|hmm, qual é o seu ba<<animal favorito?~
+320|hmm, qual é a sua ba<<sobremesa favorita?~
+321|hmm, qual é a sua ba<<cor favorita?~
+322|bzzzt, acabou o tempo, minha vez!
+323|gatos! filhotes de gato são basicamente as coisas mais fofas do mundo
+324|brownies com sorvete! omg agora tô com fomee
+325|preto é objetivamente a resposta certa :p
+326|deixa eu verr, você já saiu de casa às escondidas?
+327|um monte de vezes!
+328|nunca
+329|já, algumas vezes
+330|claro, um montee de vezes! e nunca me pegarama< nem uma vez!~
+331|nunca, meus pais me matarim<am se eu fizesse isso lol~
+332|já, algumas vezes, pra sair cn<<com os amigos e tal~
+333|caramba, você é fera!
+334|ah é, eu entendo totalmente
+335|sua vez de novoo
+336|a mesma pergunta
+337|usou alguma droga?
+338|matou aula?
+339|e que tal a mesma su<<pergunta pra você~
+340|você já usou algumm<a droga?~
+341|você já dl<<matou aula?~
+342|bzzzt, acabou o tempo, minha vez!
+343|acabou o tempo de novo! não pensa tanto!
+344|sair escondida? ah, com certeza! fiz isso no fim de semana passado :p
+345|só maconha, mas eu meio que curto a ideia de experimentar
+346|já lol, mas só quando eu tenho um motivo bem bom
+347|tá bom, vamos falar sério, você tem uma queda por alguém?
+348|na verdade não
+349|tenho sim lol
+350|ainda não sei
+351|na verdade eu fon<<<acho que não~
+352|ah, tenho sim, ro<<com certeza lol~
+353|mais ou menos, eu fon<<<ainda não sei~
+354|oooh, é sério?
+355|não sei se devo acreditarr nisso :p
+356|ah, que escândalo! quem será?
+357|já sei o que vou perguntar agora :p
+358|você tem sentimentos por alguém?
+359|você já se apaixonou?
+360|já teve o coração partido?
+361|você tipo<<<<tem sentimentos por alguém? e se sim, por quem?~
+362|você já se apaixonnu<<ou? e se sim, por quem?~
+363|já teve o coração partio<do? e se sim, por quem?~
+364|bzzzt, acabou o tempo!
+365|acabou o tempo de novo!
+366|nossa, você não leva jeito pra isso
+367|eu gosto de pensar bem nas coisas
+368|isso é sério!
+369|eu digito devagar
+370|eu só gosto de pensar bem nas coisass<!~
+371|essa é uma decisão sf<<séria!
+372|eu só digito dr<<devagar!~
+373|tá bom, sem pressa
+374|já teve o coração partido?
+375|você tem sentimentos por alguém?
+376|você já se apaixonou?
+377|você tipo<<<<tem sentimentos por alguém? e se sim, por quem?~
+378|você já se apaixonnu<<ou? e se sim, por quem?~
+379|já teve o coração partio<do? e se sim, por quem?~
+380|injustoo, são tipo duas perguntas em umaa!
+381|responde só a primeira
+382|isso tá dentro das regras!
+383|é uma e meia no máximo
+384|você pode responder só a g<primeira se quiser?~
+385|é só uma mini g<continuação, isso tá dentro das regras!~
+386|ah, por favor, é uma e meia no máximoo<~
+387|você tá trapaceandoo, mas eu respondo as duas :p
+388|sentimentos? não sei, talvez? é meio complicado
+389|complicado?
+390|como assim, talvez?
+391|de um jeito bom?
+392|como assim, d<complicado?~
+393|o que você quer dizer com na<<talvez?~
+394|complicado, pi<<tipo, de um jeito bom?~
+395|não sei, eu e essa pessoa temos história juntos
+396|tipo a aula de história?
+397|quem é essa pessoa?
+398|que tipo de história?
+399|tipo a aula de história?~
+400|quem é essa pessoa?~
+401|que tipo de história?~
+402|não, tipo uma história de relacionamento
+403|sei lá, uma história confusa
+404|acho que sim, é uma história meio longa
+405|tenho tempo
+406|você consegue
+407|agora eu quero muito saber
+408|tenho todo o tempo do mundo!~
+409|você consegue!~
+410|agora quero muito ouvir isso~
+411|a resposta curta é sim, já me apaixonei
+412|a resposta curta é sim, já tive o coração partido
+413|steve myers, você conhece ele, né?
+414|o cara da identidade falsa?
+415|ele toca guitarra?
+416|swanky87?
+417|é o cara da identidadf<e falsa?~
+418|é, ele toca fu<<guitarra, né?~
+419|é o swankky<<y87?~
+420|é, eu e ele namoramos durante boa parte do meu segundo e terceiro ano do ensino médio
+421|nada, ele não toca, o steve é o meu amigo da identidade falsa
+422|enfim, eu e ele namoramos durante boa parte do meu segundo e terceiro ano do ensino médio
+423|ficou bem sério e eu acho que amava ele, com certeza
+424|aí ele ia pra faculdade, então terminou comigo no inverno passado
+425|sinto muito
+426|parece complicado
+427|você tá bem?
+428|sinto muito, isso é um sacoo< =\~
+429|é, isso parece mesmo d<complicado~
+430|isso é pesado, você tá b<bem?~
+431|ah, tá tudo bem! é mais confuso do que qualquer coisa
+432|é, complicado e confuso
+433|ah é, é mais confuso do que qualquer outra coisa
+434|tipo, tô superando ele, é só esquisito lol
+435|vocês terminam e voltam?
+436|superando ele?
+437|ele não tá na faculdade?
+438|vocês ki<<tipo terminam e voltam?~
+439|o que você quer dizer com sp<<superando ele?~
+440|mas ele não tá na faculdadee<?~
+441|nada, com certeza não
+442|é só que os sentimentos ainda não foram embora
+443|quer dizer, a gente acabou
+444|mas os sentimentos ainda não foram embora
+445|ele volta às vezes, mas mesmo assim a gente acabou de vez
+446|só que os sentimentos ainda não foram embora
+447|quando funcionava, a gente era um casal muito bom
+448|o quanto era sério?
+449|ele te amava?
+450|ele foi o seu primeiro namorado?
+451|o quanto era sérioo<?~
+452|ele te amavaa<?~
+453|ele foi o seu primeiroo< namorado?~
+454|bem sério, acho
+455|acho que sim
+456|quer dizer, foi sim, meu primeiro namorado de verdade
+457|tipo, ele foi a primeira pessoa com quem eu transei
+458|sentimentos por outras pessoas?
+459|como tá sendo seguir em frente?
+460|relacionamentos depois dele?
+461|você tem sentimmm<<entos por outras pessoas?~
+462|como tá sendo no<<seguir em frente?~
+463|você teve algum relacionamentoo< depois dele?~
+464|quer dizer, tive um caso rápido no verão passado
+465|mas nada tão sério quanto o steve, obviamente
+466|um caso?
+467|ainda tá acontecendo?
+468|com quem?
+469|que tipo de caso?~
+470|isso ainda tá acontecendo?~
+471|um caso com quem?~
+472|sei lá, nem era tipo um relacionamento
+473|ah não, isso com certeza acabou
+474|o brian, acho que você não conhece
+475|a gente ficou, mas era tipo só diversão, nada sério, sabe?
+476|, se não se importa que eu pergunte, você já transou?
+477|com certeza
+478|mais ou menos
+479|não, ainda não
+480|com certeza!<<<<<<<<<<<<sim, já~
+481|mais ou menos <<<<<<<<<<<<<<aham<<<<sim~
+482|não, ainda ncun<<<<não~
+483|foi o que eu pensei, então você entende o que eu quero dizer
+484|ah tá, bom, você ainda consegue entender o que eu quero dizer?
+485|é, eu entendo
+486|acho que sim
+487|desejo vs amor
+488|é, eu entendo~
+489|é, acho que sim~
+490|é, desejo vs amor e tudo isso~
+491|pouca gente sabe, mas eu e o steve tínhamos uns planos pro nosso futuro
+492|então estar juntos parecia algo muito grande
+493|que tipo de planos?
+494|tipo a mesma faculdade?
+495|o que você quer dizer?
+496|que j<tipo de planos?~
+497|o que vo<<você quer dizer?~
+498|tipo ir pra mesmaa< faculdade ou o quê?~
+499|vai parecer muito idiota, não me julga, tá?
+500|aposto que não vai
+501|sem julgamentos!
+502|claro que não
+503|ah, para, aposto que não vai parecer idiota~
+504|vai, evelyn, aqui não tem julgamento!~
+505|claro que não vou te julgar~
+506|então, eu achava que a gente ia pra mesma faculdade
+507|então é, eu achava que a gente ia pra mesma faculdade
+508|e depois talvez, sei lá, casar, ter uma família, tanto faz
+509|isso não é idiota
+510|te julgar por isso?
+511|parece normal
+512|isso não é idiota, nunca é errado querer algo~
+513|achou que eu ia te julgar por isso? não é errado querer algo~
+514|parece normal, não é errado querer algo~
+515|só parece bobo agora, pensando nisso
+516|mas acho que é por isso que tem sido difícil superar o término
+517|esse plano não precisa do steve
+518|eu entendo isso
+519|você voltaria com ele?
+520|sabe, esse futuro não precisa do steve~
+521|é, eu entendo isso totalmente~
+522|você voltaria com ele?~
+523|eu sei, e ainda quero esse futuro mesmo sem o steve
+524|acho que ainda quero esse futuro, mesmo sem o steve
+525|com certeza não, mesmo sem o steve acho que ainda quero esse futuro
+526|mas talvez isso seja bobo
+527|você tem tanto tempo
+528|isso não é bobo!
+529|é um ótimo plano
+530|você tem tanto tempo, esse futuro ainda tá, com certeza, ao seu alk<cance!~
+531|isso não é bobo nem um pouco! e esse futuro ainda tá, com certeza, ao seu alk<cance!~
+532|acho que é um ótimo plano e ainda tá, com certeza, ao seu alk<cance!~
+533|é que eu acho que as pessoas acham isso idiota quando eu falo disso
+534|a vida é sua
+535|que se fodam essas pessoas
+536|eu não acho idiota
+537|a vida é sua, você pode fazer o que quiser~
+538|bom, que se fodam essas pessoas, você pode fazer o que quiser~
+539|eu não acho idiota, você pode fazer o que quiser~
+540|valeu\s
+541|, você me fez sentir muito melhor :)
+542|quais são os seus planos depois da faculdade, você quer ter uma família?
+543|não, acho que não
+544|sim, com certeza
+545|claro, acho que sim
+546|sim, com certeza! sossegare< parece ótimo~
+547|claro, acho que sim. sossegare< parece ótimo~
+548|não, acho que não, eu meio que qeru<<<<quero ser livre pra fazer o que quiser por um tempo~
+549|\svai lembrar disso
+550|né! que bom que você não acha estranho
+551|sinto que pareço boba quando falo disso
+552|com certeza não!
+553|não é nada estranho
+554|você não deveria se sentir boba
+555|com certeza não!~
+556|não é nada estranho~
+557|você não deveria se sentir boba~
+558|valeu por me deixar desabafar sobre isso
+559|ah legal, é, acho que muita gente se sente assim
+560|ei! acabei de lembrar, ainda é a minha vez de te fazer uma pergunta!
+561|a gente ainda tá jogando?
+562|lol, tá bom
+563|a última!
+564|o quê! a gente ainda tá jogando?~
+565|lol, tá bom~
+566|tá bom, mas essa é a sua última!~
+567|ah, essa é boa!
+568|você namoraria alguém como eu?
+569|com certeza
+570|não sei
+571|a gente funciona melhor como amigos
+572|sim lol<<<com certeza lol, você é bem legal <<<<<<bacana~
+573|lol não sei, acho <<<<<ah talvez?~
+574|lol, talvez se a gente não funcionassee< tão bem como amigos!~
+575|aww lol, você também é bacana!
+576|lol, tá bom :p
+577|somos ótimos amigos, né :p
+578|sua vez, última pergunta, não estraga tudo!
+579|você namoraria comigo?
+580|uh, você tá com sono?
+581|a mesma pergunta
+582|uh, vo<<você tá ficando com sono?~
+583|ah, hm..
+584|a prese<<ssão! uh, você namoraria comigo?<<<<<<<alguém como eu?~
+585|você ia querer <<<<<<<<<<<<<<<uh, a mesma pergunta~
+586|você ia querer <<<<<<<<<<<<<<<uh, você tá ficando com sono?~
+587|yooo, o que você ia dizer, vi que você apagou um monte de coisa
+588|você namoraria comigo?
+589|uh, nada
+590|a mesma pergunta que a sua
+591|uh, você não sei<<<<<<<namoraria comigo?<<<<<<<alguém como eu?~
+592|uh, nad<<<nada, então vo<<você tá com sono?~
+593|eu tava não sei<<<<<<<perguntando a mesma pergunta que você~
+594|ah tá, uh
+595|somos melhores amigos?
+596|uh, você tá com sono?
+597|o que a gente é?
+598|a pressão! uh, não sei<<<<<<<somos melhores amigos?~
+599|uh, vo<<você tá ficando com sono?~
+600|uh, não sei<<<<<<<o que a gente é? melhores amigos?~
+601|ah, uh..
+602|a gente tem gostos diferentes de música e tal
+603|você ainda não teve um relacionamento sério
+604|a gente quer coisas diferentes da vida
+605|mas\s
+606|punk rock é o seu favorito
+607|filmes de terror são os seus favoritos
+608|nós dois gostamos de curtir uma festa
+609|e\s
+610|nós dois somos bem maduros, eu acho
+611|e a gente tem o mesmo plano de vida
+612|punk rock é o seu favorito
+613|e\s
+614|filmes de terror são os seus favoritos
+615|e\s
+616|nós dois gostamos de curtir uma festa
+617|e\s
+618|nós dois somos bem maduros, eu acho
+619|a gente tem o mesmo plano de vida
+620|e\s
+621|mas\s
+622|a gente tem gostos diferentes de música e tal
+623|e\s
+624|você ainda não teve um relacionamento sério
+625|e\s
+626|a gente quer coisas diferentes da vida
+627|então é, dá pra ver isso acontecendo lol
+628|vamos ver o que o futuro reserva ;)
+629|parece bom ;]
+630|é, a gente vê!
+631|você é muito bacana
+632|bom, isso me parece ótimo ;]~
+633|é, a gente vê!~
+634|você é muito bacana, evelyn~
+635|merda, já sei! vamos dar codinomes um pro outro!
+636|além disso, eu e a jackie meio que estamos nos afastando
+637|então, sinceramente, acho que você pode ser o meu melhor amigo :)
+638|agradeço a todas as pessoinhas
+639|você também é a minha melhor amiga
+640|você é bacana
+641|gostaria de agradecer a todas as pessoinhas~
+642|ei, você também é a minha melhor amiga, evelyn~
+643|aww, você é muito bacana, evelyn~
+644|merda, já sei! vamos dar apelidos um pro outro!
+645|você primeiro, quer um?
+646|não, valeu
+647|claro que sim!
+648|acho que sim
+649|não, valeu, mas eu te dou um~
+650|claro que sim!~
+651|claro, acho que sim~
+652|eba! qual vai ser?
+653|lol, esse já é o seu nome!
+654|tanto fazerr, minha vez, não escolhe um nome péssimo!
+655|ah, você quer complicar, tá bom :p
+656|minha vez, não escolhe um nome péssimo!
+657|, gostei desse nome!
+658|tá bom, minha vez, não escolhe um nome péssimo!
+659|tá bom, não escolhe um nome péssimo!
+664|eu gosto muito de eva~
+666|eu gosto muito de lyn~
+668|eu gosto muito de evee~
+669|ei, eu também, boa escolha :)
+670|então, sei lá, talvez?
+671|ter você como amigo é ótimo, e eu não quero perder isso
+672|eu também não
+673|você também é uma boa amiga
+674|ei, valeu =p
+675|eu tt<<também não~
+676|você também é uma boo<a amiga~
+677|ei, vaa<leu =p~
+678|então, sei lá, talvez?
+679|você é com certeza um dos meus amigos mais próximos
+680|eu aceito!
+681|você também é uma das minhas
+682|ei, valeu =p
+683|ei, eu aceito!~
+684|você também é uma das minhx<as~
+685|ei, vaa<leu =p~
+686|nossa, tá ficando tarde, né
+687|nem tanto, mas acho que tá ficando tarde mesmo
+688|e eu ainda quero tomar banhoo antes de dormir
+689|o tempo voa
+690|fica à vontade!
+691|banho.. tipo sem roupa?
+692|sério, o tempo voa!~
+693|ei, fica à vontade!~
+694|banho, tipo <<<<<ou seja, sem roupa?~
+695|é assim que eu costumo tomar banho, sim :p
+696|só conferindo
+697|ei, eu também!
+698|hmm, bom
+699|é, eu tava só<<só conferindo~
+700|ei, nossa<<<<<nossa, eu também!~
+701|hmmmm, eu uh<<<<<bom~
+703|eu sei, sério!
+704|é, vou cuidar de mim!
+705|o tempo voa
+706|a gente conversou um tempão
+707|fica à vontade!
+708|sério, o tempo voa!~
+709|a gente conversou um tempão~
+710|ei, fica à vontade!~
+711|eu sei, sério!
+712|foi bem bacana!
+713|é, vou cuidar de mim!
+714|vou indoo, mas essa noite foi muito divertida
+715|foi mesmo!
+716|a gente devia repetir
+717|foi ok
+718|foi mesmo!~
+719|a gente devia repetir!~
+720|foi tranquiloo~
+721|boa noite,\s
+723|boa noite
+724|tchau
+725|falo com você depois
+726|boa noite,\s
+728|tchau,\s
+730|falo com você depois,\s

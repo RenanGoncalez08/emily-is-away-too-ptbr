@@ -1,0 +1,251 @@
+15|oi
+16|olá
+17|oi
+18|eaai
+19|olá\s
+21|oi\s
+23|eaai\s
+25|e aí, o que você tá fazendoo?
+26|nada demais
+27|conversando com o pessoal
+28|só relaxando
+29|nada demais mesmo, e você?~
+30|conversando com o pessoal, e você?~
+31|só relaxando, e você?~
+32|nada
+33|como você tá?
+34|ouvindo música?
+35|tem algo te incomodando?
+36|então, como você tá?~
+37|você tá ouvindo música?~
+38|tem alguma coisa te incomodando?~
+39|tô meio pra baixo
+40|é, umas coisas emo
+41|é, tem sim
+42|e meu cérebro tá fazendo aquela coisa de não me deixar em paz de novo
+43|quer desabafar comigo?
+44|posso ajudar em alguma coisa?
+45|tô aqui pra você
+46|você quer desabafar comigo?~
+47|sinto muito, posso ajudar em alguma coisa?~
+48|tô aqui pra você, se quiser conversar?~
+49|quero sim, mas é difícil
+50|não sei, isso é difícil
+51|sem pressa
+52|por que é difícil?
+53|não acha as palavras?
+54|sem pressa, pode levar o tempo que precisar~
+55|é difícil? por que é difícil?~
+56|o que foi? você não consegue achar as palavras?~
+57|tá, só não sei o que quero dizer
+58|só nunca esperei estar nessa situação
+59|é mais que eu não acho palavras boas
+60|e acho que você não pode ajudar com isso
+61|eu posso ajudar
+62|por que não?
+63|eu posso tentar
+64|eu posso ajudar~
+65|por que eu não podia?~
+66|eu posso tentar, sim~
+67|é que
+68|acho que a gente só precisa conversar
+69|sobre o quê?
+70|tô sempre aqui
+71|\sme contou
+72|claro, sobre o quê?~
+73|você sabe que eu tô sempre aqui~
+74|é, fiquei sabendo,\s
+75|\sme contou~
+76|\sme contou uma coisa interessante hoje
+77|sobre nós
+78|ah é?
+79|ela também me contou uma coisa interessante hoje
+80|o que ela te contou?
+81|falando de mim?
+82|uma coisa interessante?
+83|o que ela te contou?~
+84|por que vocês estavam falando de mim?~
+85|que tipo de coisa interessante?~
+86|amizade
+87|relação
+88|então, eu falei de você, dizendo basicamente o quanto a nossa\s
+89|\sé legal
+90|ela me contou que vocês eram bem próximos
+91|a gente era
+92|você tá chateada com isso?
+93|mal conhecia ela
+94|é, a gente era, hoje nem tanto~
+95|e você tá brava comigo por isso?~
+96|sinceramente,\s
+97|, eu mal conhecia ela~
+98|bom, ela me contou bastante coisa sobre você
+99|claro que não! tô brava com o que ela disse depois
+100|acho que não, ela sabia bastante sobre você
+101|parece que a versão de você que ela conhecia é diferente da que eu conheço
+102|o que você quer dizer?
+103|especificamente como?
+104|como eu era diferente?
+105|uma versão diferente, o que você quer dizer com isso?~
+106|uma versão diferente? especificamente como?~
+107|como ela disse que eu era diferente?~
+108|você era virgem
+109|você não bebia
+110|você não bebia
+111|sua música favorita é\s
+112|\se não\s
+113|sua música favorita é\s
+114|\se não\s
+115|você queria ter filhos
+116|você queria ter filhos
+117|você não era virgem
+118|você não era virgem
+119|você bebia álcool
+120|você bebia álcool
+121|sua música favorita é\s
+122|\se não\s
+123|sua música favorita é\s
+124|\se não\s
+125|acho que você disse pra ela que\s
+126|e que\s
+127|e que\s
+128|acho que você disse pra ela que\s
+129|e que\s
+130|acho que você disse pra ela que\s
+131|você não queria uma porra de família?
+132|você me disse que queria sossegar
+133|você era virgem, porra?
+134|você me disse que não era
+135|você não bebia, porra?
+136|você me disse que bebia
+137|você queria uma porra de família?
+138|você me disse que não queria sossegar
+139|você não era virgem, porra?
+140|você me disse que era
+141|você bebia, porra?
+142|você me disse que não
+143|tipo, que porra é essa,\s
+146|você tem razão, desculpa
+147|não lembro disso
+148|ela tá mentindo pra você
+149|tá, você tem razão, desculpa por ter feito isso~
+150|eu nem lembro de ter dito isso~
+151|ah, qual é, prometo que ela tá mentindo pra você~
+152|desculpa, porra? é só isso que você tem pra dizer!
+153|bom, eu lembro, e a\s
+154|ela me mandou os históricos de conversa, porra!
+155|um dos motivos de eu ter gostado de você logo de cara era que você queria a mesma vida que eu
+156|um dos motivos de eu ter gostado de você logo de cara era que nenhum de nós dois era virgem
+157|um dos motivos de eu ter gostado de você logo de cara era que nós dois bebíamos e experimentávamos
+158|achei que você me entendia
+159|eu entendo você
+160|achou certo
+161|não mais?
+162|mas eu entendo você~
+163|você achou certo~
+164|você não acha mais?~
+165|não entende,\s
+166|não, eu estava errada,\s
+167|não depois disso,\s
+168|você mentiu só pra se aproximar de mim
+169|você sabe o quanto eu acho a honestidade importante
+170|e aqui está você, mudando de persona conforme com quem fala
+171|não é isso que tá acontecendo
+172|tenta ver do meu ponto de vista
+173|você não sabe a história toda
+174|eu juro,\s
+175|, não é isso que tá acontecendo~
+176|ah, vai,\s
+177|, tenta ver do meu ponto de vista~
+178|ah, vai,\s
+179|, você não sabe a história toda~
+180|ah é, então o quê, a\s
+181|\sforjou esses históricos de conversa?
+182|que tal você tentar ver do meu ponto de vista
+183|não, acho que o problema é que eu sei a história toda
+184|eu esperava isso de alguém como o steve, mas não de você
+185|eu não tenho nada a ver com ele
+186|isso é totalmente diferente
+187|foi golpe baixo
+188|ah, qual é, eu não tenho nada a ver com ele~
+189|por favor, essa situação é totalmente diferente~
+190|nossa, isso foi golpe baixo, não acha?~
+191|talvez, nem tenho mais tanta certeza de saber quem você é
+192|pra mim é igual, nem sei mais quem você é
+193|você realmente não vê a comparação? nem sei mais quem você é
+194|claro que sabe
+195|por causa dessa merda?
+196|nada em mim mudou
+197|claro que sabe! você até disse que esses detalhes idiotas não importam~
+198|por causa dessa merda? você até disse que esses detalhes idiotas não importavam~
+199|nada em mim mudou, você até disse que esses detalhes idiotas não importam~
+200|é verdade, eu disse que o que importa são as ações
+201|e você mentiu e me manipulou, porra
+202|não foi isso que aconteceu
+203|não era essa a minha intenção
+204|não é o que parece
+205|por favor, não foi isso que aconteceu~
+206|por favor, juro que não era a minha intenção~
+207|por favor, não é mesmo o que parece~
+208|tá, então o que foi que
+209|então me diz uma coisa
+210|então o que é
+211|você mentiu pra mim sobre querer sossegar?
+212|você mentiu pra mim sobre não ser virgem?
+213|você mentiu pra mim sobre beber antes da gente se conhecer?
+214|sim, eu menti pra você
+215|não, claro que não
+216|menti pra\s
+217|tá, sim, menti pra você, mas não queria te machucar~
+218|não, claro que não menti pra você, por que eu mentiria?~
+219|tá, menti, mas pra\s
+220|\se não pra você~
+221|você não queria me machucar mas mentiu pra mim?
+222|mas aí você mentiu e tentou enganar a\s
+223|então você só disse pra\s
+224|\so que ela queria ouvir?
+225|você mentiu pra mim ou pra emily sobre não querer sossegar?
+226|você mentiu pra mim ou pra emily sobre ser virgem?
+227|você mentiu pra mim ou pra emily sobre não beber antes da gente se conhecer?
+228|eu menti pra você
+229|eu não menti pra você
+230|menti pra\s
+231|pra falar a verdade, menti pra você, mas não queria te machucar~
+232|claro que não menti pra você, por que eu mentiria?~
+233|tá, menti, mas pra\s
+234|\se não pra você~
+235|você não queria me machucar mas mentiu pra mim?
+236|mas aí você mentiu e mexeu com a\s
+237|então você só tava mexendo com a\s
+238|, e não comigo?
+239|você vê o problema nisso, né?
+240|só uma mentirinha
+241|sim, agora eu vejo
+242|não foi por maldade
+243|foi só uma mentirinha, não significava nada~
+244|é, agora entendo que fiz besteira, óbvio~
+245|não foi por maldade nem nada, não era nada demais~
+246|uma mentirinha que por acaso foi super manipuladora
+247|você nunca percebeu antes disso que manipular as pessoas é errado?
+248|claro, uma mentira de nada que por acaso foi super manipuladora
+249|você mentiu mesmo assim, isso só mostra que você sabe manipular
+250|só descobriu isso agora? acho que você manipula mesmo
+251|eu não sou nenhum gênio do mal
+252|deixa eu te explicar
+253|não foi de propósito
+254|eu não sou nenhum gênio do mal, não tava tentando te manipular~
+255|deixa eu te explicar a situação~
+256|não tava tentando te manipular de propósito~
+257|tá, então o que você tava fazendo?
+258|tá, por que você mentiu pra mim?
+259|queria te impressionar
+260|só fugindo da pergunta
+261|o que você queria
+262|eu só queria te impressionar, era inofensivo~
+263|eu só tava fugindo da pergunta, sei lá~
+264|só parecia que era isso que você queria que eu dissesse~
+265|então você mentiu e disse exatamente o que eu queria ouvir?
+266|acho que sim
+267|nas suas palavras, sim
+268|não é como eu vejo
+269|é, acho que sim~
+270|nas suas palavras, sim~

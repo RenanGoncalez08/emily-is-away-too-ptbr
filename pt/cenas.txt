@@ -1,0 +1,114 @@
+level1|Play|Jogar
+level1|Exporting chat logs\nto desktop...|Exportando conversas\npara o desktop...
+level1|Summer 2006\nbefore senior year|Verão de 2006\nantes do último ano
+level1|connecting|conectando
+level1|Window Size|Tamanho da janela
+level1|Off|Desligado
+level1|On|Ligado
+level1|Reinstall|Reinstalar
+level1|Confirm|Confirmar
+level1|Chapter 1|Capítulo 1
+level1|Chapter 2|Capítulo 2
+level1|Chapter 3|Capítulo 3
+level1|Chapter 4|Capítulo 4
+level1|Chapter 5|Capítulo 5
+level1|Title|Título
+level1|Hello everybody, my name is...|Oi, pessoal, meu nome é...
+level1|enter secret codes here to unlock icons|digite códigos secretos aqui para liberar ícones
+level1|Unlock Icons|Liberar ícones
+level1|emily is away <3\nout now!|emily is away <3\njá disponível!
+level1|Autumn 2006|Outono de 2006
+level1|Winter 2007|Inverno de 2007
+level1|Spring 2007|Primavera de 2007
+level1|Summer 2007|Verão de 2007
+level1|Summer 2006|Verão de 2006
+level1|This is the chapter blurb|Esta é a descrição do capítulo
+level1|you have unlocked this icon!|você liberou este ícone!
+level1|Cancel|Cancelar
+level1|Your game progress will not be reset.|O seu progresso no jogo não será apagado.
+level1|<link>download</link>|<link>baixar</link>
+level1|Large|Grande
+level1|Medium|Médio
+level1|Small|Pequeno
+level1|Tiny|Mínimo
+level1|Type Assist|Auxílio de digitação
+level1|Close|Fechar
+level1|new emily, new choices|nova emily, novas escolhas
+level1|Sounds|Sons
+level1|Warning|Aviso
+level1|to begin, click a chapter|para começar, clique em um capítulo
+level1|Chat Logs|Histórico de conversas
+level1|Donation Icons|Ícones de doação
+level1|Coming Soon|Em breve
+level1|<link>suggest more</link>|<link>sugerir mais</link>
+level1|Reset|Reiniciar
+level1|<link>enter code</link>|<link>digitar código</link>
+level1|unlocked by donating to the game|liberados por doação ao jogo
+level1|you have unlocked a whole page of icons!|você liberou uma página inteira de ícones!
+level1|Gallery|Galeria
+level1|invalid code|código inválido
+level1|Submit|Enviar
+level1|<color=#3DFF2D>emily, who is emily?\nmy mother would say she's everyone.\nevery <color=#F54DFF>girl,</color> every <color=#4DAEFF>boy,</color> every <color=#ffffff>person</color>\nthat anyone has ever loved.</color>\n<color=#ffffff>- nicole krauss</color>|<color=#3DFF2D>emily, quem é emily?\nminha mãe diria que ela é todo mundo.\ntoda <color=#F54DFF>garota,</color> todo <color=#4DAEFF>garoto,</color> toda <color=#ffffff>pessoa</color>\nque alguém já amou.</color>\n<color=#ffffff>- nicole krauss</color>
+level1|<color=#F5FF44>if there is no <color=#44E8FF>love</color> in the <color=#44FF93>world, </color>\nwe will make a <color=#44FF93>new world,</color> we will give it walls, \nand a knocker that resonates so softly \nthat <color=#44E8FF>we will never hear it.</color></color>\n<color=#ffffff>- jonathan safran foer</color>|<color=#F5FF44>se não há <color=#44E8FF>amor</color> no <color=#44FF93>mundo, </color>\nvamos fazer um <color=#44FF93>mundo novo,</color> vamos dar a ele paredes, \ne uma aldrava que ressoa tão baixinho \nque <color=#44E8FF>nunca vamos ouvi-la.</color></color>\n<color=#ffffff>- jonathan safran foer</color>
+level1|<color=#00FFF4>tell me your heart doesn't race\nfor a </color><color=#FFD800>hurricane</color><color=#00FFF4> or </color><color=#FF6400>burning building.</color><color=#0FC7D6>\ni'd rather die terrified,</color>\n<color=#19A1C2>than live forever.</color>\n<color=#ffffff>- joey comeau</color>|<color=#00FFF4>diga que seu coração não dispara\npor um </color><color=#FFD800>furacão</color><color=#00FFF4> ou </color><color=#FF6400>prédio em chamas.</color><color=#0FC7D6>\nprefiro morrer aterrorizada,</color>\n<color=#19A1C2>a viver para sempre.</color>\n<color=#ffffff>- joey comeau</color>
+level2|Personal Profile|Perfil pessoal
+level2|First Name|Nome
+level2|Screenname|Nome de usuário
+level2|<link>edit profile</link>|<link>editar perfil</link>
+level2|<link>edit icon</link>|<link>editar ícone</link>
+level2|<link>accept file</link>|<link>aceitar arquivo</link>
+level2|<link>decline file</link>|<link>recusar arquivo</link>
+level2|<link>Randomize</link>|<link>Aleatório</link>
+level2|<link>1. Choice one</link>|<link>1. Opção um</link>
+level2|<link>2. Choice two</link>|<link>2. Opção dois</link>
+level2|<link>3. Choice three</link>|<link>3. Opção três</link>
+level2|checkpoint reached|ponto de controle alcançado
+level2|Show|Mostrar
+level2|Summer '06|Verão '06
+level2|connecting|conectando
+level2|Window Size|Tamanho da janela
+level2|Off|Desligado
+level2|On|Ligado
+level2|Confirm|Confirmar
+level2|Cancel|Cancelar
+level2|Sounds|Sons
+level2|Warning|Aviso
+level2|Large|Grande
+level2|Medium|Médio
+level2|Small|Pequeno
+level2|Tiny|Mínimo
+level2|Type Assist|Auxílio de digitação
+level2|Unlock Icons|Liberar ícones
+level2|enter secret codes here to unlock icons|digite códigos secretos aqui para liberar ícones
+level2|you have unlocked this icon!|você liberou este ícone!
+level2|you have unlocked a whole page of icons!|você liberou uma página inteira de ícones!
+level2|invalid code|código inválido
+level2|Submit|Enviar
+level3|Back|Voltar
+level3|Next|Próximo
+level3|by kyle seeley|por kyle seeley
+level3|Thank you for playing!|Obrigado por jogar!
+level3|thank you for\nplaying|obrigado por\njogar
+level3|My Buddy List |Minha lista de contatos
+level3|You unlocked this icon!|Você liberou este ícone!
+level3|Use it in any chapter to message a secret buddy|Use em qualquer capítulo para falar com um contato secreto
+level3|You and <size=40>43.2%</size> enjoyed your last summer|Você e <size=40>43.2%</size> aproveitaram o último verão
+level3|You and <color=#0FC110><size=44>70.5%</size></color> got this ending |Você e <color=#0FC110><size=44>70.5%</size></color> tiveram este final
+level3|You and <color=#22d423><size=40>43.2%</size></color> talked to Emily|Você e <color=#22d423><size=40>43.2%</size></color> conversaram com a Emily
+level3|Submit|Enviar
+level3|Cancel|Cancelar
+level4|Next|Avançar
+level4|Back|Voltar
+level4|Please accept the following License Agreement|Aceite o seguinte Contrato de Licença
+level4|please set as your background now|defina como plano de fundo agora
+level4|Emily is Away Installed!|Emily is Away instalado!
+level4|Choose your desktop background|Escolha seu plano de fundo
+level4|Installing Emily is Away Too...|Instalando Emily is Away Too...
+level4|<color=#209ec2>cerulean.png</color> exported to your Desktop|<color=#209ec2>cerulean.png</color> exportado para a sua Área de Trabalho
+level4|Decline|Recusar
+level4|Accept|Aceitar
+level4|Finish\n|Concluir\n
+level4|Please set your background|Defina seu plano de fundo
+level4|Cancel|Cancelar
+level4|Submit|Enviar
+level4|<size=42>Emily is Away Too Setup Wizard </size>\n\n\n\n<size=32>This wizard will guide you through the installation of Emily is Away Too.\n\n\nIt is recommended you close all other programs prior to starting setup. But not really because this installer is definitely fake.\n\n\nThis game contains satire and parody, All characters and entities in this game are entirely fictional.</size>\n|<size=42>Assistente de instalação do Emily is Away Too </size>\n\n\n\n<size=32>Este assistente vai guiar você na instalação do Emily is Away Too.\n\n\nRecomenda-se fechar todos os outros programas antes de iniciar a instalação. Mas nem precisa, porque este instalador é totalmente falso.\n\n\nEste jogo contém sátira e paródia. Todos os personagens e entidades do jogo são inteiramente fictícios.</size>\n

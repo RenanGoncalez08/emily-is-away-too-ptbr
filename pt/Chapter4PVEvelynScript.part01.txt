@@ -1,0 +1,413 @@
+4|eaaai, minha pessoa favoritaa!
+5|eaaai
+6|eiooo
+7|oii
+8|eaaai\s
+10|eiooo\s
+12|oii\s
+14|eu sei que a gente já se viu hoje, mas tô com saudade de vocêê!
+15|nerdd
+16|também tô com saudade!
+17|sair hoje à noite?
+18|lol, seu nerdd!~
+19|eu também tô com saudade!~
+20|a gente podia sair hoje à noite?~
+21|pffs, se tem algum nerd aqui é você! :p
+22|queriaa! tenho tanta lição de casa pra amanhã Dx
+23|então, o que você tá fazendoo?
+24|nadaa
+25|lição de casa
+26|conversando com o pessoal
+27|absolutamente nadaa, e você?~
+28|ugh, só lição de casa, e você?~
+29|só conversando com umas pessoass, e você?~
+30|ah legal, eu tô só conversando com você
+31|mas eu deveriaa fazer esse trabalho de redação pra amanhã
+32|bom, eu deveriaa fazer esse trabalho de redação pra amanhã
+33|você tá começando agora?
+34|qual é o trabalho?
+35|é pra amanhã!?
+36|lol, você tá começando agora?~
+37|lol, o que você tem que fazer?~
+38|lol, é pra amanhã!?~
+39|lol talveez :p, a gente tem que escrever um poema
+40|ughh, a gente tem que escrever um poema sobre alguma coisa\s
+41|aahhh eu sei! sou a pioor, a gente tem que escrever um poema
+42|você consegue!
+43|tem algum tema?
+44|boa sorte com isso
+45|eu acredito em você, você consegue!~
+46|tem tipo um tema pra isso?~
+47|bom, boa sorte com isso :p~
+48|pelo menos um de nós acredita, sobre o que eu escrevo?
+49|é, mas é super vagoo, sobre o que eu escrevo?
+50|ei, valeu pelo apoioo, sobre o que eu escrevo?
+51|sobre mim, óbvio!
+52|seu melhor dia de todos
+53|algo bem profundo
+54|você devia escrever sobre mim, óbvio!~
+55|sei lá, que tal o melhor dia que você já teve?~
+56|sei lá, algo bem profundoo ou sei lá~
+57|lol tá, acho que consigo fazer issoo, eu gosto muito dessa aula
+58|que ótimo!
+59|parece legal
+60|um A fácil?
+61|que ótimo! alguém que eu conheça nela?~
+62|parece legal, alguém que eu conheça nela?~
+63|tomara que seja um A fácil também :p, alguém que eu conheça nela?~
+64|acho que não? eu não conhecia ninguém
+65|mas algumas pessoas nela são bem legais
+66|tô com inveja
+67|não tão legais quanto eu
+68|boa aula pro último semestre
+69|tô com invejaa, parece incrível~
+70|ei, não tão legais quanto eeu!~
+71|parece uma boa aula pro último semestre :p~
+72|bom, óbvioo :p
+73|ah ei! adivinha só?
+74|o quê?
+75|o quêêê?
+76|bumbum de frango
+77|o quê?~
+78|o quêêê?~
+79|bumbum de frango!~
+80|lolol :p
+81|tô tentando gostar de alternativo porque é o seu favorito
+82|tô tentando gostar de hip hop porque é o seu favorito
+83|e achei uma música que é tipo meio caminho andado!
+84|me manda ela!
+85|demaiss
+86|meio caminho?
+87|me manda ela!~
+88|ah, demaiss!~
+89|como assim meio caminho?~
+90|dá uma olhada!
+91|pelo menos você tentou
+92|ainda é punk :p
+93|eu gosto muito disso!
+94|lol bom, pelo menos você se esforçou :p~
+95|lol, você sabe que isso ainda é punk :p~
+96|ah ei, eu gosto muito disso!~
+97|lol, ei, valeu! :p
+98|ah é, quer dizer, é com certeza lol
+99|isso aí! não é incrívell?
+100|nine inch nails acabou de lançar um álbum novo!
+101|eu sei que punk também é o seu favorito, então aposto que você vai amarr
+102|me manda um link!
+103|eu amo nin
+104|já ouvi!
+105|ah legall, me manda um link!~
+106|quêê, eu amo nine inch nails!~
+107|eu sei! já ouvi issoo~
+108|essa é a minha música favorita delaa
+109|eu também! aqui tá a minha favorita delaa
+110|lol claro que já ouviu, essa é a minha favorita!
+111|isso é ótimo!
+112|você conhece a melhor música
+113|ah ei, é o seu ícone
+114|ah é, essa é uma ótima música!~
+115|você sempre me manda as melhores músicas :p~
+116|ah ei! seu novo ícone é a capa do álbum~
+117|eu sabia que você ia gostar! :)
+118|ah cala a bocaa lol
+119|sabe, você daria um ótimo detetive :p
+120|ah nossa, a jackie tá bombardeando meu celular agora
+121|o que tá acontecendo?
+122|sobre o quê?
+123|você tá respondendo?
+124|ih lol, o que tá acontecendo?~
+125|ih ohh, é sobre o quê?~
+126|ih ohh, você tá tipo respondendo?~
+127|ah nada demais, ela tá tentando planejar uma festa grande
+128|ah é, ela tá tentando planejar uma festa grande
+129|que tipo de festa?
+130|por que ela tá mandando mensagem pra você?
+131|quando é?
+132|que tipo de festa?~
+133|por que ela tá mandando mensagem pra você?~
+134|quando é essa festa?~
+135|uma festa anti-baile, ela tá indo com tudo
+136|eu normalmente ajudo elaa, é uma festa anti-baile
+137|na mesma noite do baile, é uma festa anti-baile
+138|parece divertido!
+139|muita bebida?
+140|falando em baile..
+141|ah legal, parece muito divertido!~
+142|ah legal, vai ter muita bebida?~
+143|então, falando em baile..~
+144|é! mas não sei se quero ir
+145|com certeza lol, mas não sei se quero ir
+146|então falando em baile..
+147|amigos antigos lá?
+148|sério, por que não?
+149|então, falando em baile..~
+150|porque seus amigos antigos vão estar lá?~
+151|ah sério, por que não?~
+152|nahh, é só que é na mesma noite do baile
+153|sei lá, é só que é na mesma noite do baile
+154|uh siim :)
+155|quer ir comigo?
+156|quer pular o baile junto?
+157|o que você quer fazer?
+158|, você taalvez queria ir comigo?~
+159|, você quer pular o baile e ficar por aí?~
+160|o que você quer fazer?~
+161|não sei, o que você tava pensando?
+162|siiim?
+163|quer ir como amigos?
+164|quer pular o baile junto?
+165|o que você quer fazer?
+166|você quer ir tipo, como amigos?~
+167|você quer tipo, pular o baile comigo?~
+168|o que você quer fazer?~
+169|não sei, o que você tava pensando?
+170|sim, com certeza! parece muito divertido!
+171|o que você ia querer fazer?
+172|pular essa merda de baile
+173|ir juntos pro baile!
+174|fazer outra coisa em vez disso?
+175|vamos pular essa merda de baile juntoos~
+176|vamos juntos pro baile!~
+177|quer pular junto e fazer outra coisa em vez disso?~
+178|ir ao baile como amigos?
+179|pular essa merda de baile
+180|ficar por aí em vez disso
+181|talvez a gente podia ir ao baile como amigos?~
+182|vamos pular essa merda de baile juntoos~
+183|talvez a gente pudesse só ficar por aí em vez disso?~
+184|siim, parece ótimo pra mim!
+185|lol, parece bom pra mim :p
+186|você quer dizer tipo, como seu par?
+187|pular junto tipo, como um encontro?
+188|se você topar!
+189|é, acho que sim?
+190|não sei
+191|sim! se tudo bem prra<<<<pra você!~
+192|é, acxo<<ho que é isso que eu quero dizer?~
+193|eu não hm, <<<<sei, o que você acha?~
+194|eu adoraria ser seu par no baile xD
+195|eu adoraria pular o baile e ter um encontro com você xD
+196|se você topar?
+197|é, acho que sim
+198|sim, por favor!
+199|claro, pode ser divertido
+200|sim! <<<<<é, acho que tá legal :)~
+201|sim, por favor! seria demaaiss :)~
+202|sim! <<<<<claro, acho que isso pode ser divertido :)~
+203|lol, ninguém é mais legal que você, sabia?
+204|me enfrenta
+205|pshh, eu sei
+206|eu ouço isso muito
+207|me enfrentaa~
+208|pshh eu seii~
+209|sabe, eu ouço isso muito mesmo~
+210|lool <3
+211|demaiis <3
+212|sim, claro\s
+214|eu tava torcendo pra você me chamar! :)
+215|sem pressa
+216|só feliz que você disse sim
+217|podia ter me chamado!
+218|lol, eu só tava sem pressaa~
+219|eu só tô feliz que você disse simm~
+220|ei, você podia ter me chamadoo!~
+221|você tavaa mesmo :p
+222|como se eu fosse dizer não!
+223|eu tava nervosa, tá!
+224|meu deus, tô com o sorriso mais idiotaa agora
+225|nem só você :)
+226|não é idiota!
+227|quero ver!
+228|você não é a única nisso :)~
+229|ei, aposto que não é idiota!~
+230|quero veer!~
+231|tipo, faz tanto tempo que eu queria que a gente fosse alguma coisa
+232|ei, eu também!
+233|agora a gente é
+234|é, eu sei
+235|ei, eu também!~
+236|e agora a gente éé!~
+237|siim, eu sei :p~
+238|posso tipo, me chamar de sua namorada?
+239|se você quiser?
+240|não, mas eu posso
+241|isso não é permitido
+242|você tipo, quer?~
+243|não, mas eu posso te chamar de minha namorada~
+244|ei, isso definitivamente não é permitido!~
+245|sim! eu quero! <3
+246|lol <3
+247|bom, eu vou fazer isso de qualquer jeitoo <3
+248|tô tão empolgadaa pro baile agora!
+249|melhor se empolgar!
+250|isso me empolga também!
+251|vai ser demaiss
+252|é melhor se empolgarr!~
+253|isso me empolga muito tambémm!~
+254|vai ser demaiss~
+255|ah merda, agora preciso comprar um vestido e tudo mais lol
+256|eu acredito em você
+257|isso é ruim?
+258|você vai ficar linda
+259|ei, eu acredito em você!~
+260|você fala como se fosse ruim :p~
+261|tenho certeza que você vai ficar linda~
+262|ah cala a bocaa lol
+263|ah nãão, definitivamente não!
+264|ah cala a bocaa lol
+265|qual deve ser a nossa cor?
+266|preto escuro
+267|azul vivo
+268|um vermelho
+269|que tal tipo, preeto escuro?~
+270|que tal tipo, azul vivo?~
+271|que tal algum tipo de vermelho?~
+272|parece bom! a gente vai arrasar
+273|com certeza!
+274|os mais bem vestidos de lá
+275|você vai ficar fofa!
+276|você tem toda a razão!~
+277|é, a gente vai ser os mais bem vestidos de lá!~
+278|você vai ficar tão fofaa~
+279|lolol :p
+280|você sabe!
+281|como assim nãão, eu vou ficar com cara de durona!
+282|essa é a minha cor favorita! você tá ganhando muitos pontos hoje :p
+283|sem querer
+284|ah, eu sei
+285|trocados por quê?
+286|lol sem querer
+287|ah, como eu sei!~
+288|e esses pontos são trocados por quê?~
+289|ah, não sei ;)
+290|então o que a gente faz depoois do baile?
+291|festa pós-baile da escola
+292|só ficar por aí
+293|festa da jackie
+294|quer ir na festa pós-baile da escola?~
+295|quer tipo, ficar por aí em algum lugar, só nós dois?~
+296|quer ir pegar o final da festa da jackie?~
+297|é, parece divertido!
+298|ouvi dizer que tinha um pula-pula ano passado xD
+299|parece incrível!
+300|dá pra vazar quando quiser
+301|eu arraso no pula-pula
+302|o quê? parece incrível!~
+303|e se não for divertido a gente pode vazar quando quiserr~
+304|ah, eu arraso. muito. no pula-pula!~
+305|eu sei! espero que tragam de novo esse anoo
+306|ah é! uma passadinha rápida no pula-pula e a gente vazaa
+307|lol, você devia virar profissional!
+308|parece perfeito :)
+309|onde você tava pensando?
+310|minha casa
+311|só dirigir por aí
+312|não sei
+313|talvez só na minha casa? tenho certeza que ninguém ia nos incomodar~
+314|eu tava pensando em dirigir até achar um lugar tranquilo :)~
+315|não sei, onde a gente quiser :)~
+316|isso parece um ótimo plano pra mimm
+317|onde for só nóós!
+318|é, isso seria muito divertido!
+319|invadir a festa deles
+320|esperando um tempo a sós
+321|virar a noite!
+322|a gente podia invadir a festa anti-baile deles com nossa roupa de baile~
+323|tomara que a gente consiga ficar um tempo a sós na festa :)~
+324|seria tão divertido virar a noite com você!~
+325|é! seria hilárioo
+326|é, eu ia gostar dissoo
+327|como se a gente já não fizesse isso nos fins de semana :p
+328|tô tão empolgadaa pra isso agora!
+329|vai ser divertido
+330|isso me empolga também!
+331|nerdd
+332|aposto que vai ser divertido!~
+333|ei, isso me empolga também!~
+334|seu nerdd :p~
+335|como você acha que a gente deveria chegar?
+336|uma limusine demais
+337|só o meu carro
+338|helicópteroo!
+339|a gente vai alugar uma limusine demais, óbvio!~
+340|a gente vai só no meu carro!~
+341|que tal um helicóptero? chegar de paraquedas?~
+342|ah merda!
+343|mais alguém pode entrar na nossa limusine demais?
+344|com certeza!
+345|só celebridades
+346|de jeito nenhum!
+347|com certeza! quanto mais gente, melhor!~
+348|só umas celebridades casuais :p~
+349|ah, de jeito nenhum! aquilo é só pra nóós~
+350|uhul! talvez a gente possa passear com uns amigos
+351|ah é, tenho uns desses na discagem rápida
+352|sabe de uma coisa, você tem razãoo!
+353|haha, por que você quer dirigir?
+354|ir embora quando quiser
+355|minha música
+356|a gente pode ir pra onde quiser depois
+357|pra gente poder ir embora quando ficar chato!~
+358|pra gente poder ouvir a minha música no caminhoo!~
+359|pra gente poder ir pra onde quiser depois!~
+360|ohh lol, é, bem pensado
+361|parece bom pra mim!
+362|ohh, bom plano lol
+363|nãão, eu tenho tanto medo de altura!
+364|merda, eu também
+365|vai comigo!
+366|não fica alto por muito tempo!
+367|merda, eu também! helicóptero é uma péssima ideia~
+368|e se a gente pulasse juntoos?~
+369|relaxa! você não fica tão alto por tantoo tempo :p~
+370|você tem toda a razão!
+371|lol, vou ter que pensar nisso
+372|ah é, isso melhora tudo muuito :p
+373|o que você quer fazer depoois do baile?
+374|festa pós-baile da escola
+375|só ficar por aí
+376|festa da jackie
+377|quer ir na festa pós-baile da escola?~
+378|quer tipo só ficar por aí em algum lugar?~
+379|quer pegar o final da festa da jackie?~
+380|é, parece divertido!
+381|ouvi dizer que tinha um pula-pula ano passado xD
+382|parece demaiss!
+383|dá pra vazar quando quiser
+384|eu arraso no pula-pula
+385|o quê? parece demaiss!~
+386|e se não for divertido a gente pode vazar quando quiserr~
+387|ah, eu arraso. muito. no pula-pula!~
+388|eu sei! espero que tragam de novo esse anoo
+389|ah é! uma passadinha rápida no pula-pula e a gente vazaa
+390|lol, você devia virar profissional!
+391|é, só relaxar parece ótimo!
+392|onde você quer ir?
+393|minha casa
+394|só dirigir por aí
+395|não sei
+396|talvez só na minha casa? a gente podia fazer o que quisesse~
+397|eu tava pensando em só dirigir por aí sem rumo~
+398|não sei, pra mim tanto faz!~
+399|parece um plaano pra mim!
+400|nem eu! a gente descobre no caminho
+401|é! isso seria muito divertido!
+402|invadir a festa deles
+403|a gente chega atrasado com estilo
+404|vamos virar a noite!
+405|a gente podia invadir a festa anti-baile deles com nossa roupa de baile~
+406|a gente chega lá atrasado com estilo :p~
+407|a gente podia até tentar virar a noite juntos!~
+408|siim! seria hilário, fingir que a gente nem foi :p
+409|sabe, se tivesse um adjetivo pra nos descrever, seria 'estiloso' :p
+410|como se a gente já não fizesse isso todo fim de semana mesmo :p
+411|tô tão empolgadaa pra nossa aventura anti-baile!
+412|melhor se empolgar!
+413|isso me empolga também!
+414|legais demais pro baile
+415|é melhor se empolgarr!~
+416|isso me empolga muito tambémm!~
+417|é, a gente é legal demais pro baile!~
+418|a gente com certeza se diverte muito mais só nós dois :)
+419|você sabe!
+420|que se danem os outroos

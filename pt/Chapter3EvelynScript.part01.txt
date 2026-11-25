@@ -1,0 +1,775 @@
+3|oi
+4|saudações
+5|oiii
+6|yooo
+7|saudações,\s
+9|oiii,\s
+11|yooo,\s
+13|o que você tá fazendo?
+14|nada de mais
+15|relaxando
+16|lição de casa
+17|ah, nada de mais, e você?~
+18|só relaxando, e você?~
+19|só um pouco de lição de casa, e você?~
+20|só ouvindo uma música
+21|ah legal!
+22|que banda?
+23|quero ouvir!
+24|ah legal, o que você tá ouvindo?~
+25|que banda você tá ouvindo?~
+26|ei, eu também quero ouvir!~
+27|só um aviso, é uma música bem emo
+28|não é tão ruim!
+29|mas ainda é boa
+30|caramba, você não tava mentindo
+31|não é tão ruim! por que você tá ouvindo isso?~
+32|mas ainda é boa! por que você tá ouvindo isso?~
+33|caramba, você não tava mentindo, por que você tá ouvindo isso?~
+34|é que eu tô me sentindo muito pra baixo
+35|sinto muito :\
+36|pra baixo, como assim?
+37|tá tudo bem?
+38|ah não, sinto muito :\~
+39|pra baixo, tipo como?~
+40|tá tudo, tipo, bem?~
+41|tá tudo bem, hoje foi péssimo
+42|não sei, hoje foi péssimo mesmo
+43|tanto faz tudo, hoje foi péssimo mesmo
+44|você é a primeira pessoa com quem eu falo o dia todo
+45|que honra!
+46|o que você andou fazendo?
+47|é por escolha?
+48|que honra ser essa pessoa!~
+49|o que você andou fazendo hoje?~
+50|você não falou com outras pessoas por escolha?~
+51|mas dá pra ver que tô toda ranzinza e uma péssima companhia
+52|eu tava tentando melhorar, mas dá pra ver que não tô uma companhia divertida agora
+53|é, eu tava esperando melhorar, mas dá pra ver que não tô uma companhia divertida agora\s
+54|sempre é bom conversar com você
+55|não ligo pra isso
+56|o que você quer dizer?
+57|é sempre bom conversar com você! até agora~
+58|ah, para, não ligo pra isso~
+59|o que você quer dizer com isso?~
+60|mas eu não sou, agora eu só tô, tipo, emotiva demais
+61|mas eu ligo, e agora eu só tô, tipo, emotiva demais
+62|só quero ser divertida, mas agora tô, tipo, emotiva demais
+63|emoções não são idiotas
+64|eu gosto de conversar a qualquer hora
+65|tô aqui por você
+66|emoções não são idiotas, não precisa reprimir elas~
+67|eu gosto de conversar com você não importa como você tá se sentindo~
+68|ei, tô aqui por você se precisar~
+69|valeu\s
+70|, eu só tô me sentindo tão triste e inútil
+71|sinto muito
+72|você não é inútil
+73|esses sentimentos vão passar
+74|sinto muito\s
+75|, isso é terrível~
+76|, você com certeza não é inútil, não diz isso~
+77|vai ficar tudo bem\s
+78|, tenho certeza que esses sentimentos vão passar~
+79|tá tudo bem, só quero que hoje acabee
+80|valeu, eu só quero muito que hoje acabee
+81|vamos torcer, eu só quero que hoje acabee
+82|sei como é
+83|já é noite
+84|recomeça do zero
+85|é, sei como é~
+86|bom, já é de noite!~
+87|é, recomeça do zero amanhã~
+88|minha cabeça não para, eu adoraria que ela simplesmente calasse a boca
+89|tomar um banho quente?
+90|beber álcool?
+91|fazer um chá?
+92|você podia tomar um ba<<banho quente?~
+93|você podia beber al<<álcool? talvez?~
+94|você podia fazer um ch<<chá?~
+95|é, isso podia ajudar, pelo menos conversar com você tá me fazendo me sentir melhor
+96|que bom!
+97|tá acontecendo alguma coisa?
+98|me conta mais?
+99|que bom! continua falando comigo!~
+100|continua falando, tá acontecendo alguma coisa?~
+101|que tal me contar mais sobre o que tá acontecendo?~
+102|é, minha cabeça ainda tá uma bagunça
+103|talvez eu só precise desabafar sobre isso
+104|fala comigo!
+105|é, talvez
+106|tô aqui por você
+107|você podia fa<<falar comigo!~
+108|é, talvez rh<<isso possa ajudar~
+109|tô aqui por vo<<você se quiser conversar~
+110|tem certeza\s
+111|? é só um monte de merda
+112|é, o que houve?
+113|aconteceu alguma coisa?
+114|me conta!
+115|o que você qur<<<quer dizer? o que houve?~
+116|bom, aconteceu ak<<alguma coisa?~
+117|bom, me co<<conta!~
+118|foi só um dia de merda, tô sozinha
+119|mas você não tá!
+120|sinto muito
+121|tô aqui!
+122|mas você não tá sozinha!~
+123|sinto muito :\~
+124|ei, tô aqui por você!~
+125|valeu\s
+126|, desculpa por ser uma bagunça
+127|ah, não precisa, desculpa por eu ser uma bagunça
+128|tá tudo bem
+129|é só um dia ruim
+130|você não é uma bagunça!
+131|tá tudo bem mesmo, não me importo~
+132|é só um dia ruim, todo mundo tem~
+133|ah, para, você não é uma bagunça!~
+134|é só que é vergonhoso, não quero ficar assim
+135|tipo, porra, agora eu comecei a chorar feito uma idiota
+136|o que tá acontecendo?
+137|você não é idiota!
+138|o que tá te incomodando?
+139|fala comigo, o que tá acontecendo?~
+140|vai, você com certeza não é idiota!~
+141|fala comigo, o que tá te incomodando?~
+142|não sei, achei que essa merda tinha acabado, mas pelo visto não
+143|é sobre os seus amigos?
+144|é sobre o steve?
+145|é sobre a faculdade?
+146|é sobre os seus amigos?~
+147|é sobre o steve?~
+148|é sobre a faculdade?~
+149|é, é sim, meus amigos e o steve
+150|claro que você percebeu, é sim
+151|acho que mais ou menos, principalmente é sobre o steve
+152|ainda vê ele?
+153|ele sai com os seus amigos?
+154|ele ainda volta nos fins de semana?
+155|você ainda vê ele?~
+156|ele anda com os seus amigos?~
+157|ele ainda volta nos fins de semana?~
+158|é, ele tá sempre por aí
+159|é, eu vejo ele por aí o tempo todo
+160|é, sim, eu vejo ele por aí o tempo todo
+161|o que ele diz?
+162|vocês conversam?
+163|ele ainda tem sentimentos?
+164|o que ele diz pra você?~
+165|vocês chegam a conversar?~
+166|você acha que ele ainda tem sentimentos?~
+167|a gente nem conversa, mas não ligo lol
+168|na verdade não, mas não ligo lol
+169|sei lá, não ligo lol
+170|eu superei ele de vez
+171|que bom pra você!
+172|ele foi um babaca
+173|ótimo ouvir isso
+174|que bom pra você! você merece muito mais~
+175|que ótimo! ele foi um babaca com você~
+176|ótimo ouvir isso! você merece muito mais~
+177|valeu, ele tá ainda mais babaca agora
+178|e ele tá ainda mais babaca agora
+179|valeu, ele tá ainda mais babaca agora
+180|isso é possível?
+181|ele mudou na faculdade?
+182|que bom que você não namora ele
+183|eu nem achava que isso era possível~
+184|ele mudou depois que foi pra faculdade?~
+185|bom, que bom que você não namora ele agora~
+186|pois é, foda-se elee
+187|acho que sim, foda-se elee
+188|é, eu também, foda-se elee
+189|simplesmente larga ele
+190|você devia simplesmente largar ele~
+191|é o álcool falando?
+192|tem certeza que não é só o álcool falando?~
+193|o que tá acontecendo?
+194|evelyn, o que tá acontecendo?~
+195|aconteceu alguma coisa?
+196|aconteceu alguma coisa?~
+197|você tá bem?
+198|você tá bem?~
+199|aconteceu uma coisa, ainda não contei pra ninguém
+200|mais ou menos, ainda não contei pra ninguém
+201|é idiota, ainda não contei pra ninguém
+202|me conta!
+203|tô aqui por você
+204|o que aconteceu?
+205|bom, você pode me contar!~
+206|tô aqui por você, pode falar comigo~
+207|fala comigo, o que aconteceu?~
+208|você tem que prometer que não vai contar pra ninguém, tá?
+209|eu prometo
+210|vou fazer o possível
+211|juro de coração
+212|eu prometo, meus lábios estão selados~
+213|tá bom, vou fazer o possível~
+214|juro, que eu morra se mentir~
+215|o quê? largar ele? eu e o steve não namoramos
+216|não quis dizer namoro
+217|falei errado
+218|verdade, foi mal
+219|ah, não quis dizer namorando, quis dizer ir embora se ele estiver por perto~
+220|ah desculpa, falei errado, quis dizer ir embora se ele estiver por perto~
+221|é! foi mal, eu sei disso~
+222|que álcool? eu não tô bebendo?
+223|foi modo de falar
+224|falei errado
+225|verdade, foi mal
+226|ah, eu quis dizer tipo, modo de falar?~
+227|ah desculpa, falei errado, quis dizer tipo, no geral?~
+228|é! foi mal, eu sei que você não tá~
+229|yo? você tá aí?
+230|claro!
+231|tive que fazer uma coisa
+232|não vi sua mensagem
+233|é, claro!~
+234|desculpa, só tive que fazer uma coisa~
+235|foi mal, não vi sua mensagem~
+236|você tem coisa pra fazer? talvez eu devesse ir embora
+237|não vai!
+238|juro que tô livre
+239|só tava pensando
+240|não quero que você vá! me conta o que tá acontecendo~
+241|juro que tô livre! me conta o que tá acontecendo~
+242|só tô pensando no que você tá dizendo, me conta o que tá acontecendo~
+243|tá bom, só vou pegar algo pra beber primeiro
+244|então você só tem que prometer que não vai contar pra ninguém
+245|tá bom, você só tem que prometer que não vai contar pra ninguém
+246|eu prometo
+247|vou fazer o possível
+248|juro de coração
+249|eu prometo, meus lábios estão selados~
+250|tá bom, vou fazer o possível~
+251|juro, que eu morra se mentir~
+252|bom, aconteceu uma coisa muito idiota ontem à noite
+253|e surpresa, o steve faz parte
+254|o que aconteceu?
+255|você tá bem?
+256|ah não
+257|idiota? o que aconteceu?~
+258|idiota? você tá bem?~
+259|:\, ah não~
+260|a jackie deu uma festa, então eu tava lá
+261|e claro que ele apareceu também, porque ele volta tipo todo fim de semana
+262|como ele tava?
+263|o que ele fez?
+264|você falou com ele?
+265|como ele tava?~
+266|o que ele fez?~
+267|você falou com ele?~
+268|diferente, essa era a parte estranha
+269|sei lá, ele tava diferente, foi estranho
+270|é, ele tava diferente, foi estranho
+271|tipo, normalmente a gente se vê mas nem conversa
+272|ontem à noite ele veio direto falar comigo assim que chegou
+273|o que ele disse?
+274|ele tava bêbado?
+275|você queria que ele falasse?
+276|o que ele disse?~
+277|ele tava bêbado?~
+278|você queria que ele falasse?~
+279|nada demais no começo, só tipo conversa fiada
+280|não, ele tava totalmente sóbrio, o que de novo foi estranho
+281|sei lá, nem liguei
+282|ele me contou da faculdade, como tá indo, que ele tem uma namorada nova
+283|parece chato
+284|como tá a faculdade?
+285|namorada nova?
+286|parece chatoo~
+287|como tá indo a faculdade?~
+288|ele tem uma namorada nova?~
+289|é, foi só tipo, novidades da vida
+290|é, ele me contou tudo sobre as aulas e os amigos novos
+291|é, sei lá, não me importo nem um pouco
+292|mas tipo, ele começou a falar do nosso término, foi neste mês no ano passado
+293|faz tempo
+294|ele percebeu o erro dele?
+295|e o seu término?
+296|uau, um ano, faz tempo~
+297|deixa eu adivinhar, ele finalmente percebeu o erro dele?~
+298|o que tem o seu término?~
+299|é, faz sim, bom, ele disse que foi um erro o jeito que ele lidou com aquilo
+300|foi o que ele disse, que foi um erro o jeito que ele lidou com aquilo
+301|só que foi um erro o jeito que ele lidou com aquilo
+302|basicamente um monte de merda
+303|você ia terminar?
+304|então você ia terminar com ele?~
+305|ele não falou sério?
+306|você não acha que ele falou sério?~
+307|era mentira?
+308|isso te deixou feliz?
+309|era tudo mentira?~
+310|isso te deixou feliz?~
+311|o quê? eu não ia terminar com ele?
+312|sei lá, parecia
+313|mais ou menos, mas era difícil saber se era sincero
+314|sei lá, era difícil dizer
+315|tipo, eu já superei o steve
+316|mas foi bom conversar sobre tudo
+317|eu entendo
+318|teve um desfecho?
+319|e a festa?
+320|é, eu entendo isso~
+321|você teve um desfecho?~
+322|o que o resto do pessoal tava fazendo?~
+323|mas tinha gente tipo interrompendo a gente
+324|mais ou menos, mas tinha gente interrompendo a gente
+325|era uma festa, então tipo, tinha gente interrompendo a gente
+326|a gente acabou saindo pra ficar a sós lá fora
+327|pra você poder terminar?
+328|pra você poder terminar com ele?~
+329|ninguém viu vocês saírem?
+330|ninguém viu vocês saírem?~
+331|não é uma boa ideia
+332|por que ir embora?
+333|ah não, isso não é uma boa ideia~
+334|por que você largou a festa?~
+335|o quê? eu não ia terminar com ele?
+336|parecia ok na hora
+337|não faço ideia, talvez?
+338|só pra ficar num lugar onde a gente pudesse conversar?
+339|foi muito bom, tipo, fechar esse capítulo da minha vida
+340|o que aconteceu depois?
+341|é, ter um desfecho pode ser ótimo
+342|mas aconteceu uma coisa de merda
+343|o que aconteceu depois?~
+344|é, ter um desfecho pode ser ótimo~
+345|mas aí aconteceu uma coisa de merda?~
+346|o cara se inclinou e tentou me beijar!
+347|mas aí o cara tentou me beijar!
+348|o que o jeff tava pensando?
+349|que porra o jeff tava pensando?~
+350|você beijou ele?
+351|você beijou ele de volta?~
+352|que porra, steve?
+353|por que ele faria isso?
+354|espera, que porraa, steve?~
+355|o quêê? por que ele faria isso?~
+356|que porra? quem é jeff?
+357|pois é, que porra mesmo!
+358|não faço ideiaa
+359|porra, não! eu não queria isso
+360|eu empurrei ele, mas ele me agarrou e se inclinou de novo
+361|não queria terminar, é?
+362|ele realmente não queria terminar, né?~
+363|isso não é nada ok
+364|puta merda! isso não é nada ok~
+365|você deu um soco nele?
+366|o que aconteceu então?
+367|por favor, diz que você deu um soco nele~
+368|puta merda, o que aconteceu então?~
+369|o quê? eu não ia terminar com ele?
+370|pode apostar que sim! eu tava tão brava, comecei a gritar com ele
+371|pois é! dei um soco nele e comecei a gritar com ele
+372|eu tava tão brava que dei um soco nele e comecei a gritar com ele
+373|saiu da casa dele?
+374|e aí você simplesmente saiu da casa dele, né?~
+375|eu podia matar esse cara
+376|eu podia matar esse cara~
+377|que idiota!
+378|dá vontade de gritar também
+379|bom, que idiota!~
+380|me dá vontade de gritar com ele também~
+381|o quê? a gente não tava na casa dele?
+382|ele começou a gritar de volta, dizendo que eu tava brincando com ele
+383|aí ele voltou pra festa com todo mundo, o desgraçado
+384|é, isso tem a cara do jeff
+385|é, fugindo, isso tem a cara do jeff~
+386|sinto muito que isso aconteceu
+387|sinto muito pelo que aconteceu~
+388|você voltou também?
+389|ele também tem namorada
+390|você voltou também?~
+391|ugh, ele também tem namorada~
+392|que porra? quem é jeff?
+393|não, acabei voltando a pé pra casa
+394|tá tudo bem, voltei a pé pra casa
+395|eu sei! então acabei voltando a pé pra casa
+396|mas essa nem é a pior parte
+397|ele não deixou você sair?
+398|ah não, ele não deixou você sair da casa dele?~
+399|ele te seguiu?
+400|ele te seguiu até em casa?~
+401|o que aconteceu?
+402|ele contou pras pessoas?
+403|ah não, o que aconteceu?~
+404|ele contou pras pessoas na festa?~
+405|o quê? a gente não tava na casa dele?
+406|ah não, nada disso
+407|é, você adivinhou
+408|aí eu acordo hoje de manhã com a jackie me perguntando o que aconteceu ontem à noite
+409|pelo visto o steve voltou pra festa e contou pra todo mundo sobre nós
+410|e ele disse que EU TENTEI BEIJAR ELE
+411|o jeff é um lixo
+412|o jeff é um lixo~
+413|babaca
+414|que babaca de merda!~
+415|que porra, steve?
+416|é o steve, o pessoal acreditou?
+417|sério, que porra, steve?~
+418|mas é o steve, você acha que acreditaram nele?~
+419|que porra? quem é jeff?
+420|pois é! a jackie disse que todo mundo sentiu pena dele
+421|eu sei! a jackie disse que todo mundo sentiu pena dele
+422|a jackie disse que todo mundo sentiu pena dele, então acho que sim
+423|tinha gente até consolando ele por causa disso porque ele tava preocupado com a namorada
+424|foda-se o jeff
+425|foda-se o jeff, que mentiroso~
+426|e a kelly?
+427|o que a kelly acha?~
+428|um bando de idiotas
+429|que bando de idiotas!~
+430|e a jackie?
+431|o que a jackie acha?~
+432|o steve é maluco
+433|esse cara é maluco, sério~
+434|que porra? quem é jeff?
+435|que porra? quem é kelly?
+436|não acredito que ele inventaria uma história dessas
+437|ela não sabia o que tava acontecendo, eu nunca respondi
+438|mas agora todos os meus amigos estão bravos comigo
+439|porque você tentou terminar?
+440|espera, eles tão bravos porque você tentou terminar?~
+441|eles são amigos do jeff, na real
+442|parece que eles são amigos do jeff, na real~
+443|então não são seus amigos
+444|parece que eles não são seus amigos então~
+445|eles devem enxergar a mentira
+446|pelo menos alguns têm que ver que é mentira~
+447|gente de merda
+448|ugh, gente de merda às vezes~
+449|o quê? não, porque eles acharam que eu beijei ele
+450|que porra? quem é jeff?
+451|me sinto uma idiota, eu devia ter visto isso vindo
+452|você não é idiota
+453|foi um erro
+454|agora você sabe quem ele é
+455|ah, para, você não é idiota~
+456|foi só um erro ir a algum lugar com ele~
+457|pelo menos agora você sabe quem ele é~
+458|tô muito preocupada de ter perdido meus amigos
+459|amigos de verdade ficam
+460|não se preocupe, vai ficar tudo bem
+461|tanto faz
+462|você não vai perder nenhum amigo de verdade~
+463|não se preocupe, tenho certeza que vai ficar tudo bem~
+464|se perdeu, tanto faz, eles não valiam a pena~
+465|desculpa por ser tão fraca e patética na sua frente
+466|você não é!
+467|que bom que você veio falar comigo
+468|merda acontece
+469|você não é patética! é uma situação de merda~
+470|sinceramente, que bom que você veio falar comigo e a gente pode conversar sobre isso~
+471|merda acontece! todo mundo tem dias assim~
+472|valeu muito por me deixar desabafar
+473|o que você acha de toda essa situação?
+474|o steve é um babaca
+475|amigos melhores
+476|você cometeu um erro
+477|o steve é um babaca, simples assim~
+478|parece que você precisa de amigos melhores~
+479|você cometeu um erro ao ficar sozinha com ele~
+480|valeu, que bom que você também pensa assim
+481|acho que eles só não sabem como o steve é de verdade
+482|é, isso com certeza não vai acontecer de novo
+483|o que eu devo fazer em relação a ele?
+484|só ignora ele
+485|confronta ele
+486|conta pra namorada dele
+487|você devia só ignorar ele~
+488|você devia confrontar ele pela merda que ele fez~
+489|você devia contar isso pra namorada dele~
+490|mas ele tá sempre voltando da faculdade, eu sempre acabo esbarrando nele
+491|vai embora se ele aparecer
+492|só fica longe dele
+493|posso ser guarda-costas
+494|é só ir embora da festa se ele aparecer~
+495|é só ficar longe dele se ele aparecer numa festa~
+496|me convida pras coisas! eu posso manter ele longe~
+497|tá bom, vou ignorar ele
+498|confrontar ele? tipo como?
+499|liga pra ele
+500|mensageiro instantâneo
+501|em público
+502|liga pra ele, gritar com ele provavelmente ia ser bom~
+503|mensageiro instantâneo! assim você tem o histórico de conversa~
+504|quanto mais público melhor, as pessoas deviam ver como você tá furiosa~
+505|tá bom, vou confrontar ele
+506|tem certeza? isso parece meio exagerado?
+507|ela merece saber
+508|ele passou dos limites
+509|acaba com ele
+510|ela merece saber que tipo de lixo ela tá namorando~
+511|ele passou dos limites! essa é só a resposta apropriada~
+512|você tem que acabar com ele, é o que ele merece~
+513|tá bom, vou contar pra namorada dele
+514|e o que eu devo fazer com os meus amigos?
+515|conta a verdade pra eles
+516|se livra deles
+517|faz eles escolherem
+518|conta a verdade pra eles sobre o que aconteceu~
+519|se livra deles se continuarem amigos do steve~
+520|faz eles escolherem, ou são seus amigos ou do steve~
+521|você acha que eles vão acreditar em mim?
+522|claro
+523|problema deles
+524|seus amigos de verdade vão
+525|claro que vão!~
+526|problema deles, dar a escolha pra eles é o que importa ~
+527|seus amigos de verdade pelo menos vão~
+528|tá bom, vou contar a verdade pra eles também
+529|não sei, eles sempre foram meus amigos
+530|eles não te fazem bem
+531|a faculdade tá chegando
+532|você precisa de amigos melhores
+533|você sabe que eles não te fazem bem se ficarem do lado dele~
+534|a faculdade tá chegando de qualquer jeito, é só deixar alguns pra trás~
+535|você merece amigos melhores, que não fiquem do lado dele~
+536|tá bom, vou procurar amigos novos também
+537|não sei se devo causar uma divisão no nosso grupo
+538|devia ser uma escolha óbvia
+539|o steve que tá causando a divisão
+540|ache seus amigos de verdade
+541|quer dizer, devia ser uma escolha óbvia pros seus amigos~
+542|não é você, é o steve que tá causando a divisão~
+543|pelo menos você vai descobrir quem são seus amigos de verdade~
+544|tá bom, vou fazer eles escolherem entre a gente também
+545|que porra? você sequer tá ouvindo?
+546|você tá me ouvindo?
+547|merda, desculpa
+548|claro que tô!
+549|foi mal
+550|merda, desculpa, tô ouvindo sim~
+551|claro que tô te ouvindo!~
+552|merda, tô sim, foi mal~
+553|onde você tava?
+554|o que você tá fazendo?
+555|falando com outra pessoa
+556|não vi sua mensagem!
+557|só pensando
+558|só não vi sua mensagem~
+559|eu só tava pensando no que dizer~
+560|tô falando com outra pessoa que também precisa de mim~
+561|falando com outra pessoa
+562|foi um erro de digitação
+563|me confundi
+564|foi só um erro de digitação ou sei lá~
+565|só me confundi com o que eu tava dizendo~
+566|tô falando com outra pessoa que também precisa de mim~
+567|vou embora, é óbvio que você não tem tempo ou sei lá
+568|tô livre!
+569|tô aqui agora
+570|desculpa
+571|juro que tô livre\s
+573|tô aqui agora\s
+575|desculpa\s
+577|nem me chama assim
+578|claro
+579|quem? por que precisam de você?
+580|é segredo
+581|não posso te contar
+582|emily, problemas com o namorado
+583|é segredo, ela só precisa de mim~
+584|eu realmente não posso te contar~
+585|é a emily, ela tentou terminar com o namorado e ele disse não~
+586|e eu não preciso de você agora?
+587|bom, pelo menos agora eu sei qual é o meu lugar na sua vida
+588|e ela é mais importante pra você do que eu?
+589|não é isso
+590|só tô tentando ajudar
+591|não fica assim
+592|não é assim\s
+594|só tô tentando ajudar ela\s
+596|não fica assim\s
+598|nem me chama assim
+599|claro
+600|sabe, você é uma pessoa bem diferente do que eu pensava
+601|a culpa não é minha
+602|por favor, não vai
+603|mas eu não sou
+604|bom, a culpa não é minha~
+605|por favor, não vai~
+606|mas eu não sou~
+607|vai se foder, criança
+608|tanto faz, que se foda isso
+609|valeu por me ajudar com tudo isso\s
+610|claro
+611|quando quiser!
+612|sem problemaa
+613|claro\s
+614|, tô sempre aqui por você
+615|quando quiser\s
+616|! tô sempre aqui por você
+617|sem problemaa\s
+618|, tô sempre aqui por você
+619|tô muito feliz de ter conseguido conversar com você sobre tudo isso
+620|você dá conselhos muito bons =p
+621|que bom que você falou comigo!
+622|eu quase não fiz nada
+623|não me responsabilizo =p
+624|tô muito feliz que você pôde conversar também!~
+625|lol, sinceramente eu quase não fiz nadaa~
+626|não me responsabilizo por esse conselho, aliás =p~
+627|lol, você não precisa mentir
+628|você me ouviu =]
+629|mesmo que\s
+630|bom, me ajudou a entender as coisas!
+631|eu tava um desastre emocional lol
+632|claro que não!
+633|você tava bemm
+634|sabe, você tava mesmo
+635|ah, para, claro que não!~
+636|ah, para, você tava bemm~
+637|sabe, você tava mesmo lol~
+638|mas sério, foi muito legal da sua parte hoje à noite
+639|você faria o mesmo
+640|não precisa agradecer
+641|não foi nada!
+642|eu sei que você faria o mesmo por mim!~
+643|ei, não precisa agradecer~
+644|lol, não foi nada!~
+645|só não vai, tipo, a lugar nenhum, tá?
+646|pra onde eu iria!
+647|sim, chefe
+648|você também não vai a lugar nenhum
+649|lol pra onde eu iria!~
+650|sim, chefe!~
+651|você também não vai a lugar nenhum!~
+652|você é uma pessoa tão genuína
+653|não é sempre que a gente encontra alguém assim, sabe?
+654|espero que essas pessoas existam
+655|você também é
+656|paraa
+657|bom, espero que essas pessoas existam lol~
+658|você sabe que você também é!~
+659|paraa lol, você também é incrível~
+660|acho que não é segredo que você significa muito pra mim
+661|tipo, eu não sei bem como chamar o que a gente é
+662|não só amigos
+663|amigos bem próximos
+664|não sei
+665|é, eu sinto que a gente tipo,<<<<<não é só amigos?~
+666|só amigos bem pu<<próximos, eu acho?~
+667|é, eu também não sei bm<<bem~
+668|mas a gente é, sei lá, diferente de outros amigos?
+669|é, a gente é mais
+670|a gente é diferente porque somos muito próximos
+671|a gente é só amigos bacanas
+672|é, eu sinto que a gente é tipo, mias<<<<mais que amigos~
+673|eu me sinto diferente porque somos tipo, mto<<<muito próximos~
+674|eu sinto que a gente é só amigos bcn<<<bacanas~
+675|você acha que a gente é tipo, mais que só amigos?
+676|é, a gente é mais
+677|não, só amigos próximos
+678|mais ou menos, e você?
+679|é, eu sinto que a gente é tipo, mias<<<<mais que amigos~
+680|eu sinto que somos só amigos mto<<<muito próximos~
+681|mais ou menoss<, é, você acha?~
+682|é, eu tava pensando nisso também!
+683|que bom que você sente o mesmo :)
+684|ainda bem!
+685|a gente é demais!
+686|eu sabia que sim
+687|lol, ainda bem~
+688|não somos demais!~
+689|é, eu sabia que sim :p~
+690|eu não quero tipo, rotular a gente ou sei lá
+691|mas sei lá, eu gosto muito de você
+692|eu também gosto de você!
+693|você é a minha favorita
+695|ei, eu também gosto de você!~
+696|você é a minha coisa favorita~
+698|só espero que a gente sempre tenha essa proximidade
+699|vamos ter!
+700|eu também espero!
+701|ou ainda mais!
+702|eu sei que vamos ter!~
+703|eu também espero!~
+704|ou até mais!~
+706|é, a essa altura acho que sou mais próxima de você do que, tipo, qualquer outra pessoa
+707|é, acho que sou mais amiga de você do que, tipo, qualquer outra pessoa
+708|eu também
+709|eu ganhei!
+710|até a jackie?
+711|acho que é igual pra mim também!~
+712|eba! eu venci na vida!~
+713|mais do que até a jackie?~
+714|é, acho que sim
+715|acho que isso faz de você o meu número um lol
+716|acho que sim!
+718|você também é o meu número um
+719|ei, acho que sim!~
+720|yo melhores amigos pra sempree~
+721|nem pensar! você também é o meu número um!~
+722|agora só falta um daqueles colares de coração combinando!
+724|simm!
+725|nem pensarr!
+727|simm, quanto mais cafona melhor!~
+728|nem pensarr! tá falando sério?~
+731|ei! talvez a gente possa sair amanhã?
+732|seria tão bommm não pensar nesse drama
+733|parece ótimo!
+734|claro
+735|é, talvez!
+736|parece ótimo! o que você quer fazer?~
+737|claroo, o que você quer fazer?~
+738|é, talvez! o que você quer fazer?~
+739|ação
+740|comédia
+741|sei lá, talvez ficar por aí e assistir um filme ou algo assim?
+742|você podia trazer os seus filmes de\s
+743|\sfavoritos pra cá
+744|seria divertido!
+745|parece bacana
+746|você não gosta desses?
+747|é, seria muito divertido!~
+748|é, parece bacanaa :p~
+749|mas eu achei que você não gostava desses?~
+750|demaiss!
+751|talvez eu só precise assistir uns bons!
+752|alternativo
+754|sei lá, talvez ficar por aí e só ouvir música ou algo assim?
+755|você podia trazer os seus cds de\s
+756|\sfavoritos pra cá
+757|seria divertido!
+758|parece bacana
+759|você não gosta de\s
+761|é, seria muito divertido!~
+762|é, parece bacanaa :p~
+763|mas eu achei que você não gostava de\s
+765|demaiss!
+766|talvez eu só não tenha ouvido bandas boas!
+767|sei lá, só ficar por aí, assistir um filme? ouvir música?
+768|o que a gente tiver vontade de fazerr :p
+769|seria divertido!
+770|parece bacana
+771|é, qualquer coisa!
+772|é, seria muito divertido!~
+773|é, parece bacanaa :p~
+774|é, o que a gente quiser fazerr~
+775|demaiss!
+776|nossa, você tá com sonoo?
+777|nem um pouco!
+778|um pouco
+779|simm, com muito sono
+780|nem um pouco! e você?~
+781|é, um poucoo, e você?~
+782|simm, com muito sono, e você?~
+783|ah é! acho que vou encerrar por hoje
+784|mas eu te vejo amanhã, né!
+785|com certeza
+786|vai simm!
+787|querendo ou não
+788|com certeza!~
+789|vai simm!~
+790|querendo ou não~
+791|boa noite,\s
+793|falo com você depois
+794|até mais!
+795|boa noite!
+796|falo com você depois,\s
+798|até mais,\s
+800|boa noite,\s

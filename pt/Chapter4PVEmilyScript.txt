@@ -1,0 +1,300 @@
+3|oi.
+4|ei
+5|olá
+6|oi
+7|ei\s
+9|olá\s
+11|oi\s
+13|eu sei que a gente não conversa, tipo, faz um tempo.
+14|tudo bem
+15|relaxa
+16|as coisas andaram corridas
+17|eu sei, tudo bem~
+18|eu sei, mas relaxa~
+19|é, as coisas andaram corridas~
+20|será que a gente podia, tipo, conversar um pouquinho?
+21|claro!
+22|acho que sim, claro
+23|tanto faz
+24|claro!~
+25|acho que sim, claro~
+26|tá, tanto faz~
+27|prometo que não vai demorar.
+28|valeu.
+29|só quero dizer umas coisas sobre janeiro.
+30|eu também tenho umas coisas
+31|tô aqui pra você
+32|tô ouvindo
+33|eu também tenho umas coisas pra dizer~
+34|tá, tô aqui pra você~
+35|tá, tô ouvindo~
+36|sinto muiito por ter ficado brava com você.
+37|não, eu que sinto muito
+38|tudo bem
+39|valeu
+40|não, eu sinto muito, a culpa de tudo foi minha~
+41|tudo bem, já passou~
+42|valeu, desculpa aceita~
+43|eu sei que você, tipo, não me devia nada.
+44|eu só achei que você ia estar lá por mim. sei lá.
+45|eu devia ter estado
+46|me arrependo do que aconteceu
+47|eu só não pude
+48|eu sei, eu devia ter estado lá por você~
+49|eu me arrependo mesmo do que aconteceu~
+50|eu só não pude estar lá naquela hora~
+51|valeu por dizer isso.
+52|eu também me arrependo.
+53|eu entendo.
+54|falando com a evelyn?
+55|falando com outra pessoa?
+56|você tinha, tipo, mesmo coisa demais pra fazer?\s
+57|é, como eu te falei
+58|é, exatamente como eu te falei~
+59|alguém que precisava de mim
+60|é, eu tava falando com outra pessoa que precisava de mim~
+61|claro
+62|não, foi uma desculpa
+63|claro que sim, eu falei a verdade~
+64|não, foi só uma desculpa~
+65|você simplesmente não queria falar comigo naquela hora?
+66|eu queria conversar
+67|eu tava pensando
+68|era coisa demais
+69|não, claro que eu queria falar com você~
+70|eu só tava pensando em tudo aquilo~
+71|foi só muita informação de uma vez~
+72|você tava demorando tanto pra responder.
+73|o que você tava fazendo enquanto a gente conversava?\s
+74|eu não tava fazendo nada
+75|só coisas no computador
+76|tava falando com outra pessoa
+77|eu realmente não tava fazendo nada~
+78|só umas coisas aleatórias no computador~
+79|eu tava falando com outra pessoa~
+80|falando com quem? era mesmo importante?
+81|prometi não contar
+82|eu não posso dizer
+83|a evelyn, sobre o ex dela
+84|prometi não contar pra ninguém, mas sim, era importante~
+85|eu não posso dizer, mas sim, era importante~
+86|era a evelyn, sobre o ex-namorado dela~
+87|tá, eu só fiquei preocupada que você, tipo, não quisesse lidar comigo ou algo assim.
+88|não era isso
+89|definitivamente não é isso
+90|tô sempre aqui
+91|realmente não foi nada disso~
+92|definitivamente não era isso~
+93|de jeito nenhum, tô sempre aqui se você precisar de alguém~
+94|eu só tava me sentindo muito perdida e você tava lá.
+95|e acho que talvez eu tenha descarregado bagagem demais, tipo, de uma vez só.
+96|de jeito nenhum
+97|acho que não descarregou
+98|você tava bebendo
+99|de jeito nenhum, a gente só tava conversando, não foi, tipo, demais pra mim~
+100|acho que definitivamente não, não foi demais pra mim de jeito nenhum~
+101|você tava bebendo, é o que pessoas bêbadas fazem, tá tudo bem~
+102|ai, meu deus, eu sei. tô com tanta vergonha disso.
+103|valeu por dizer isso. mas tô com tanta vergonha disso.
+104|tipo, sempre que a gente conversava, você tava sempre tão no controle.
+105|e aí eu lá, uma bagunça completa.
+106|todo mundo tem dias ruins
+107|não se culpe tanto
+108|eu também posso ser uma merda
+109|todo mundo tem dias ruins, emily, não esquenta com isso~
+110|não se culpe por isso, emily, é sério, tá tudo bem~
+111|ei, eu também posso ser uma merda, todo mundo pode, emily~
+112|muito obrigada por falar comigo,\s
+114|eu que agradeço
+115|de nada
+116|claro
+117|bom, valeu por me mandar mensagem primeiro~
+118|ei, de nada~
+119|é, claro~
+120|então acho que a gente voltou a se falar oficialmente?
+121|acho que sim
+122|é oficial!
+123|parece que sim
+124|lol, acho que sim~
+125|lol, é oficial!~
+126|lol, parece que simm~
+127|fico feliz, faz um tempo.
+128|como você tem estado?
+129|como vai a vida?
+130|o que você tem feito?
+131|então, como você tem estado?~
+132|então, como vai a vida?~
+133|então, o que você tem feito?~
+134|tô ótima!
+135|tá tudo certo!
+136|meio que muita coisa!
+137|eu e o jeff finalmente terminamos tipo um mês atrás.
+138|e sim, tem sido muito bom ficar solteira.
+139|vocês ainda se falam?
+140|ele não recusou?
+141|alguém novo?
+142|vocês ainda se falam?~
+143|ele não recusou de novo?~
+144|de olho em alguém novo?~
+145|na verdade não haha. eu não quero.
+146|e agora a faculdade tá chegandoo!
+147|ah, recusou sim, mas dessa vez eu tava preparada!
+148|e agora a faculdade tá chegandoo!
+149|ah, definitivamente nãoo.
+150|não faz sentido, a faculdade tá chegando.
+151|um recomeço
+152|começando do zero?
+153|pronta pra ir embora?
+154|é, a faculdade vai ser um recomeço~
+155|então você tá basicamente começando do zero?~
+156|pronta pra sair do ensino médio?~
+157|esse é o plano! mas conheci uns amigos novos.
+158|tô prontíssima! mas conheci uns amigos novos.
+159|um deles, acho que você conhece bem?
+160|ah, é?
+161|pshh quêê?
+162|não acredito!
+163|ah, é? quem?~
+164|pshh quêê? quem é?~
+165|não acredito! quem?~
+166|haha, só a sua "melhor amiga" evelyn.
+167|haha, só a sua melhor amiga evelyn.
+168|ela é muito legal!
+169|é mesmo!
+170|na verdade, namorada agora
+171|por que as aspas?
+172|é mesmo! como você conhece ela?~
+173|na verdade ela é minha namorada agora :)~
+174|por que as aspas em melhor amiga?~
+175|nossa! que demaiss!
+176|é,\s
+177|ela fala de você às vezes. fica claro que vocês não são só amigos haha.
+178|e agora não somos mais!
+179|e agora não somos mais! como você conheceu ela?~
+180|pode ser ou não ser verdade
+181|isso pode ser ou não ser verdade, como você conhece ela?~
+182|bom de ouvir =p
+183|quando vocês conversam?
+184|bom, é bom de ouvir =p, como você conhece ela?~
+185|quando vocês, tipo, conversam?~
+186|é mesmo
+187|vocês duas são amigas?
+188|que coincidência!
+189|é mesmo! como você conhece ela?~
+190|vocês duas são amigas agora? como?~
+191|que coincidência! como você conhece ela?~
+192|ela tá na minha aula de escrita esse semestre, só sentou do meu lado um dia.
+193|o jeff também tá nessa aula, então foi muito legal da parte dela.
+194|é a cara dela
+195|foi mesmo
+196|ela não é a melhor!
+197|lol, é a cara dela~
+198|lol, foi muito legal da parte dela~
+199|lol, ela não é a melhor!~
+200|foi!\s
+201|ela é!
+202|ela é, tipo, muuito bonita também!
+203|eu sei!
+204|tenho sorte
+205|você também!
+206|eu sei! ela é linda!~
+207|né? tenho muita sorte~
+208|ei, você também é muito bonita!~
+210|ela parece uma pessoa tão boa.
+211|ela é mesmo
+212|eu sei!
+213|você também é!
+214|ela é mesmo~
+215|eu sei! ela é muito gentil~
+216|ei, você também é uma boa pessoa!~
+218|bom, fico feliz que você tá bem!
+219|e fico muito feliz que a gente voltou a conversar.
+220|também fico muito feliz
+221|uhul, vamos nós!
+222|já fazia tempo demais
+223|também fico muito felizz!~
+224|uhul, vamos nós! :p~
+225|é, já fazia tempo demais!~
+226|bom, que bom!
+228|fazia mesmo!
+229|desculpa se isso tá ficando meloso haha.
+230|boba
+231|não tá tão ruim
+232|podia ser mais meloso
+233|lol, tá mesmo, sua bobaa~
+234|lol, não tá tãão ruim~
+235|lol, acho que podia ser mais melosoo~
+236|a boba é você!
+237|desafio aceito!
+238|sinceramente, eu senti muita falta de falar com você.
+239|também senti falta
+240|é muito bom mesmo
+241|não falar era estranho
+242|ei, eu também senti faltaa~
+243|é muito bom mesmoo~
+244|ficar sem falar era bem estranhoo~
+245|acho que o que mais me fez falta foi só falar de nada, se é que isso faz sentido?
+246|você gosta de divagar
+247|não faz sentido nenhum
+248|lol é, eu entendo
+249|sabe, você gosta mesmo de divagar :p~
+250|isso nãoo faz sentido nenhum :p~
+251|lol é, eu entendo o que você quer dizer :p~
+252|ei! eu me ofendo com isso!
+253|tudo bem!
+254|eu me ofendo!
+255|ah, por favorr
+256|sabe de uma coisa? tá tudo bemm~
+257|eu me ofendo por você se ofendeer~
+258|ah, por favorr, você tá bemm~
+259|ah, qual é, faz total sentido!
+260|você tá maluuca
+261|tô só zoando você
+262|claaaro
+263|nãoo, você tá oficialmente maluuca~
+264|lol, tô só zoando vocêê~
+265|é, claaro que faz~
+266|yayy, você é tão inteligentee!
+267|agora você tá só mentindo
+268|eu sei que é verdade
+269|não, você é que é inteligente!
+270|agora você tá só mentindo pra mimm~
+271|merdaa, eu sei que é verdadee~
+272|nãoo, você é tão inteligentee~
+274|é isso, eu senti falta disso =p
+275|eu tambémm
+276|você é divertidaa
+277|não vou a lugar nenhum
+278|eu tambémm,\s
+280|é, é divertido conversar com você,\s
+282|bom, eu não vou a lugar nenhum,\s
+284|ah, desculpa, será que você podia só me chamar de\s
+286|é, desculpa
+287|acho que sim
+288|claro
+289|ah, é, desculpa,\s
+291|ah, acho que sim,\s
+293|ah, claro,\s
+295|valeu.
+296|bom, não quero roubar sua noite inteira, então acho que vou indo.
+297|eu também devia ir
+298|não me importo
+299|tá, claro
+300|é, eu provavelmente também devia ir~
+301|não me importo, a gente pode continuar?~
+302|ah tá, claroo~
+303|tudo bem, eu tenho lição de casa pra fazer de qualquer jeitoo.
+304|mas valeu por falar comigo, significa muito.
+305|de nada
+306|é, claro!
+307|eu que agradeço
+308|de nada!~
+309|é, claro!~
+310|eu também agradeço por conversar~
+311|falou.
+312|até mais
+313|tchau
+314|paz
+315|até mais~
+316|tchau~
+317|paz~

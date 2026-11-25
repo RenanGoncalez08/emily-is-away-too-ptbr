@@ -1,0 +1,3 @@
+20|\s transferiu</color><color=#000000>\s
+22|\s para o seu desktop
+23|\s enviou</color>\s<link>

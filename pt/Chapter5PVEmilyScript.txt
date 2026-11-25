@@ -1,0 +1,141 @@
+3|oi.
+4|oii
+5|eii
+6|olá
+7|oii\s
+9|eii\s
+11|olá\s
+14|sua namorada
+15|então, escuta, sabe como eu e\s
+16|\ssomos tipo, amigas?
+17|sim, sei
+18|é, acho que sim
+19|ela não é uma graça!
+20|sim, sei~
+21|é, acho que sim~
+22|ela não é uma graça!~
+23|bom, a gente estava conversando hoje e ela falou de você.
+24|e não sei, algumas coisas que ela dizia simplesmente não faziam sentido pra mim.
+25|como assim?
+26|o que ela falou?
+27|o que você fez?
+28|como assim?~
+29|o que ela falou?~
+30|o que você fez?~
+31|tipo, quem você é, parecia diferente da pessoa que eu conhecia.
+32|só falando sobre você, parecia diferente da pessoa que eu conhecia.
+33|ela parecia conhecer uma versão sua diferente da que eu conhecia.
+34|então não sei, eu disse isso pra ela.
+35|diferente como?
+36|que porra é essa?
+37|por que você faria isso?
+38|o quê? diferente como?~
+39|tá falando sério? que porraa?~
+40|não entendo, por que você faria isso?~
+41|tipo, quem você é, não quero entrar em detalhes.
+42|não sei, parecia errado não falar nada.
+43|só achei que ela devia saber a verdade, ou a minha versão dela
+44|o que você quer dizer com isso?
+45|tá com raiva de mim?
+46|não acredito em você
+47|o que você quer dizer com isso?~
+48|você tá com raiva de mim por algo?~
+49|sério, não acredito em você agora~
+50|você, tipo, quem você realmente é.
+51|não, é que sinto que não te conheço.
+52|sinto que não conheço você de verdade.
+53|não sei, você devia falar com ela. desculpa se eu bagunçei as coisas.
+54|tenho certeza que você sente muito
+55|tudo bem
+56|vai se foder
+57|é, tenho certeza que você sente muito mesmo~
+58|tudo bem, eu só não entendo~
+59|\ssério, vai. se. foder.~
+60|oi\s
+61|oii
+62|eii
+63|olá
+64|oii\s
+66|eii\s
+68|olá\s
+70|o que você tá fazendo?
+71|nada demais
+72|só relaxando
+73|música nova
+74|nada demais, e você?~
+75|só relaxandoo, e você?~
+76|só baixando música novaa, e você?~
+77|tô arrumando umas coisas pra faculdade, na verdade.
+78|o verão tá voando haha. você já começou a se preparar?
+79|sim, com certeza
+80|umas coisas
+81|não, nem muito
+82|sim, com certeza! a geladeirinha já tá pronta!~
+83|sim, umas coisas, mas não muita coisa~
+84|não, nem muito, mas eu devia :p~
+85|legal! tô ficando tipo, muito animada com isso.
+86|haha relaxa, você tem tempo. tô ficando muito animada com isso.
+87|por causa das pessoas novas?
+88|porque você vai sair de casa?
+89|aprender coisas novas?
+90|animada por causa das pessoas novas?~
+91|animada porque você vai sair de casa?~
+92|animada porque vai aprender coisas novas?~
+93|é, isso com certeza faz parte.
+94|mais que tudo acho que tô animada por um recomeço, sabe?
+95|mal posso esperar pra deixar o ensino médio pra trás =p
+96|a gente vai manter contato?
+97|não vai sentir falta nenhuma?
+98|e os seus amigos?
+99|a gente vai manter contato, né?~
+100|você acha que não vai sentir falta nenhuma?~
+101|e todos os seus amigos antigos?~
+102|ah, acho que sim.
+103|sinceramente, acho que não vou sentir falta de nada.
+104|tenho certeza de que vou manter contato com alguns.
+105|e você, tá curtindo a ideia de ir pra faculdade?
+106|tô sim!
+107|mais ou menos
+108|nem muito
+109|tô sim! vai ser divertido fazer algo novo~
+110|mais ou menos? deve ser divertido, mas vou sentir falta de coisas~
+111|nem muito, na verdade isso me deixa meio nervoso~
+112|amigos próximos
+113|um bom casal
+114|claro! e tenho certeza de que\s
+115|\scomo você e a evelyn conseguem superar isso.
+116|é, mas tenho certeza de que\s
+117|\scomo você e a evelyn conseguem superar isso.
+118|ah, relaxa, além disso tenho certeza de que\s
+119|\scomo você e a evelyn conseguem superar isso.
+120|espero que sim
+121|eu sei que a gente consegue
+122|quem falou da evelyn?
+123|espero muito que sim~
+124|é, eu sei que a gente consegue~
+125|eu não falei nada sobre a evelyn?~
+126|ah, qual é, somos amigas há quanto tempo? sei que você tá pensando nela.
+127|como ela tá, aliás?
+128|ela tá ótima!
+129|ela tá bem
+130|tudo na mesma
+131|ela tá ótima! nós dois estamos felizes porque finalmente é verão~
+132|ela tá bem, nós dois estamos felizes porque finalmente é verão~
+133|tudo na mesma, nós dois estamos felizes porque finalmente é verão~
+134|e como vocês dois estão, aliás?
+135|a gente tá bem!
+136|a gente tá igual
+137|a gente tá ok
+138|a gente tá bem! os dois felizes porque finalmente é verão~
+139|a gente tá iguall, os dois felizes porque finalmente é verão~
+140|a gente tá ok, os dois felizes porque finalmente é verão~
+141|ah! e aí vem ela agora.
+142|vou te deixar ir pra você poder falar com ela.
+143|você não precisa ir
+144|ok, até mais
+145|tchau, emily
+146|você não precisa ir?~
+147|ok, até mais~
+148|tchau, emily~
+149|sem problemas, preciso ir mesmo.
+150|tchau.

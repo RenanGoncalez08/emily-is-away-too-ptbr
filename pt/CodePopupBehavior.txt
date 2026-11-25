@@ -1,0 +1,6 @@
+2|Fechar
+4|Enviar
+6|<color=#CC4113>código inválido</color>
+7|<color=#BBB9AF>já desbloqueado</color>
+9|Fechar
+11|Fechar

@@ -1,0 +1,379 @@
+421|a praia!
+422|o cinema!
+423|parque de diversões!
+424|vamos à praia o dia todo!~
+425|vamos ao cinema!~
+426|vamos num parque de diversões!~
+427|é! faz tanto tempo que eu não vou à praia!
+428|confissão: eu não sou a melhor nadadoraa.
+429|é só se segurar em mim!
+430|a gente pode só ficar deitados
+431|nem eu
+432|relaxa, você pode só se segurar em mim!~
+433|a gente pode só ficar deitados à toa.~
+434|haha, nem eu =p~
+435|parece um plano!
+436|siim, eu topo ser preguiçosa.
+437|uh ohh, tenho certeza que vai dar tudo certoo =p
+438|é! vamos nessa!
+439|o que você quer ver?
+440|terror
+441|drama
+442|comédia
+443|que tal um filme de terror, disturbia estreia logo!~
+444|que tal um drama, são os seus favoritos, né?~
+445|que tal uma comédia, hot fuzz estreia logo!~
+446|contanto que você segure a minha mão o tempo todo!
+447|aww é! tá, vamos nessa!
+448|vamos nessa, esse filme parece hilário!
+449|sim! eu amo montanha-russa!
+450|eu também amo!
+451|definitivamente não
+452|vão ter que me convencer
+453|eu também amo, vamos no primeiro carrinho!~
+454|ah haha, eeu definitivamente não.~
+455|eu vou com você! só vão ter que me convencer =p~
+456|parece perfeito pra mim!
+457|a gente não precisa ir nelas! os outros brinquedos também são divertidos =]
+458|eu seguro a sua mão o tempo todo =]
+459|o que a gente faz depoois disso?
+460|ficar na minha casa
+461|só dirigir por aí
+462|invadir uma festa pós-baile
+463|talvez a gente podia voltar pra minha casa e ficar por lá?~
+464|não sei, só colocar uma música e dirigir por aí?~
+465|a gente devia tentar invadir uma festa pós-baile =p~
+466|eu amo mesmo ficar com você!
+467|você acha que seus pais vão estar em casa?
+468|incentivar eles a saírem
+469|eles não vão ligar
+470|posso te colocar pra dentro escondido
+471|vou tentar incentivar eles a saírem =p~
+472|ah, eles não vão ligar se você vier ficar por aqui.~
+473|posso te colocar pra dentro escondido, sem problema =p~
+474|haha, espero que o incentivo seja sutil =p
+475|tá, legall! =]
+476|ai nossa haha, tá! =]
+477|parece perfeito =]
+478|onde a gente iria?
+479|a colina
+480|o lago
+481|onde você quiser
+482|a gente podia ir pra colina, desligar o carro e só olhar as estrelas.~
+483|a gente podia ir pro lago, deitar no deque e só olhar as estrelas.~
+484|a gente pode ir pra onde você quiser =]~
+485|isso parece um bom plano pra mimm.
+486|onde for, contanto que seja só nóós!
+487|é, a gente é muito rebelde!
+488|uma festa pós-baile parece que pode ser divertidaa.
+489|dá pra vazar quando quiser, também
+490|esperando um tempo a sós
+491|virar a noite!
+492|é, e se não for, a gente pode vazar quando quiser!~
+493|tomara que a gente consiga ficar um tempo a sós na festa =]~
+494|seria tão divertido virar a noite com você!~
+495|é, é verdadee!
+496|tô animadaa pro não-baile agora!
+497|vai ser divertido
+498|isso me anima também!
+499|bobinhoo
+500|aposto que vai ser divertido!~
+501|ei, isso me anima também!~
+502|seu bobinhooo =p~
+503|o que a gente faz em vez disso, você acha?
+504|a praia!
+505|o cinema!
+506|parque de diversões!
+507|vamos à praia o dia todo!~
+508|vamos ao cinema!~
+509|vamos num parque de diversões!~
+510|é! faz tanto tempo que eu não vou à praia!
+511|confissão: eu não sou a melhor nadadoraa.
+512|eu posso te ensinar
+513|a gente pode só ficar deitados
+514|nem eu
+515|ei, eu posso te ensinar umas coisas!~
+516|a gente pode só ficar deitados à toa.~
+517|haha, nem eu =p~
+518|sim, por favor! eu ia adorar.
+519|siim, eu topo ser preguiçosa.
+520|uh ohh, tenho certeza que vai dar tudo certoo =p
+521|é! vamos nessa!
+522|o que você quer ver?
+523|terror
+524|drama
+525|comédia
+526|que tal um filme de terror, disturbia estreia logo!~
+527|que tal um drama, são os seus favoritos, né?~
+528|que tal uma comédia, hot fuzz estreia logo!~
+529|haha filme de terror me assusta muitoo, mas tá bomm.
+530|é sim! tá, vamos nessa!
+531|vamos nessa, esse filme parece hilário!
+532|sim! eu amo montanha-russa!
+533|eu também amo!
+534|definitivamente não
+535|vão ter que me convencer
+536|eu também amo, vamos no primeiro carrinho!~
+537|ah haha, eeu definitivamente não.~
+538|haha, vão ter que me convencer =p~
+539|siim! é o único jeito de andar numa!
+540|ohh haha tá, a gente não precisa ir nelas =p
+541|só vamos garantir de não ir em nenhuma logo depois do almoço =p
+542|a gente devia tentar convencer outras pessoas a vir com a gente?
+543|é! qualquer um pode
+544|se você quiser
+545|nah, só nós
+546|é! qualquer um pode vir, quanto mais gente melhorr.~
+547|claro, se você quiser pode chamar uns amigos?~
+548|nahh, vamos largar todo mundo, só nóós.~
+549|tá, legal! vou falar pra uns amigos sobre issoo.
+550|só os legais!
+551|vai ser divertido
+552|eu também vou
+553|só fala pros legais!~
+554|demais! vai ser muito divertido.~
+555|é, eu vou chamar uns amigos também!~
+556|eu sei! espero que tragam de novo esse anoo.
+557|é! aposto que vai serr.
+558|a gente vai ter um grupão, isso vai ser ótimo =p
+559|ohh, por mim tudo bem se for só nóós!
+560|vamos fazer só como uma coisa de melhores amigos =p
+561|tá! vai ser só uma coisa de melhores amigos =p
+562|você sabe!
+563|que se danem os outros
+564|melhores amigos pra sempree
+565|é, você sabe!~
+566|é! que se danem os outroos =p~
+567|melhores amigos pra sempree! =p~
+569|ei, você se importa se eu falar de uma coisa meio séria?
+570|claro que não!
+571|eu tô sempre sendo sério!
+572|talvez um pouco
+573|claro que não!~
+574|ei, eu tô sempre sendo sério!~
+575|bom, talvez um pouco =p~
+576|eu só queria muito te agradecer por me ajudar com o drama do jeff neste inverno.
+577|eu realmente precisei de você, e você estava lá por mim.
+578|não foi nada!
+579|você faria o mesmo
+580|eu vou estar sempre aqui
+581|ah, não agradece, não foi nada mesmo!~
+582|bom, eu sei que você teria feito o mesmo por mim.~
+583|você sabe que eu vou estar sempre aqui por você.~
+584|foi alguma coisa sim! mas sério
+585|claro que eu teria, mas sério
+586|eu sei, mas sério
+587|seu conselho
+588|\sde contar pra alguém o que o jeff disse
+589|\sde conversar com o jeff sobre o que ele disse
+590|\sde ignorar o que o jeff disse
+591|\se terminar de uma vez
+592|\se confrontar ele sobre o término
+593|\se me afastar aos pouquinhos
+594|\sfoi inestimável.
+595|o que aconteceu com o jeff?
+596|depois que você contou pra alguém, o que aconteceu com o jeff?
+597|quando você falou com ele?
+598|quando você falou com ele, o que o jeff disse?
+599|sabia que dava pra ignorar
+600|eu sabia que você podia simplesmente ignorar o que ele disse.
+601|que bom que você terminou
+602|que bom mesmo que você terminou de vez.
+603|como o jeff reagiu ao término?
+604|como o jeff reagiu quando você terminou?
+605|quando você enfrentou ele?
+606|quando você enfrentou ele, o que o jeff disse?
+607|não dá pra dizer não a um término
+608|você realmente não pode simplesmente dizer não a um término.
+609|quanto tempo até ele entender?
+610|quanto tempo levou até ele entender a dica?
+611|como vocês terminaram?
+612|como foi mesmo que vocês terminaram?
+616|bom, levaram a ameaça dele a sério e ele conseguiu ajuda.
+617|foi uma coisa boa, na verdade, ele precisava desse apoio.
+618|que ele não quis dizer aquilo de forma ameaçadora.
+619|ele nunca mais tocou no assunto, então talvez tenha percebido o quanto estava errado?
+620|é, eu estava muito preocupada.
+621|mas você tinha razão haha.
+622|também fico feliz de ter feito isso.
+623|eu não queria ficar com ele nem um segundo a mais.
+624|acho que ele finalmente entendeu que isso estava mesmo acontecendo.
+625|ele pediu desculpas pelo jeito que agiu, acho que foi sincero.
+626|só uma semana mais ou menos.
+627|acho que finalmente caiu a ficha de que isso estava mesmo acontecendo.
+628|quer dizer, no começo foi ruim, ele mandava mensagem e IM toda hora.
+629|mas acho que depois que caiu a ficha, as coisas melhoraram.
+630|eu sei! foi exatamente o que eu disse pra ele.
+631|acho que no fim das contas isso chegou até ele.
+632|depois de uma semana mais ou menos, caiu a ficha do que estava acontecendo.
+633|e ele meio que me disse que a gente devia terminar.
+634|mas chega disso, eu só queria dizer que significou muito pra mim.
+635|não foi problema
+636|que bom que pude ajudar
+637|você significa muito
+638|não foi problema nenhum!~
+639|que bom que eu pude ajudar.~
+640|bom, você significa muito pra mim!~
+641|você é realmente uma pessoa tão boa.
+642|tipo, sinto que eu realmente te conheço.
+643|e você realmente me conhece.
+644|que bom!
+645|sinto o mesmo
+646|você também é uma pessoa boa
+647|que bom! :p~
+648|sinto o mesmo com você :)~
+649|e eu sei que você também é uma pessoa boa~
+650|eu era virgem, e você não era.
+651|a gente tem planos diferentes pra vida.
+652|você gosta de beber e eu não.
+653|a gente tem gostos diferentes de música.
+654|a gente tem gostos diferentes de jogos.
+655|sabe, é engraçado. eu costumava achar que a gente era incompatível.
+656|por motivos bobos tipo,\s
+657|mas o que importa são as ações, não coisas bobas assim.
+658|achou que a gente era incompatível?
+659|sabe, é engraçado.
+660|eu costumava achar que a gente era tão forte por causa das nossas semelhanças.
+661|mas o que importa são as ações, não coisas bobas assim.
+662|que bom que a gente é parecido
+663|não poderia ter dito melhor
+664|as pessoas se prendem a opiniões
+665|eu não poderia ter dito melhor.~
+666|é, as pessoas se prendem demais às opiniões.~
+667|você achou que a gente era incompatível?
+668|que bom que a gente é tão parecido!
+669|e ser diferente pode até ser melhor!
+670|e eu era uma dessas pessoas até acordar pra isso!
+671|eu sei, que bobagem!
+672|eu também! mas mesmo se a gente não fosse, acho que a gente ainda seria próximo.
+673|tô muito feliz por a gente ser melhores amigos.
+674|tô muito feliz que a gente tá junto.
+675|eu também tô feliz!
+676|que legall
+677|ah, para com isso
+678|e você sabe que eu também tô muito feliz!~
+679|é muito legal mesmo, né =p~
+680|ah, para com issoo =p~
+681|eu sei =]
+682|é mesmo! =]
+683|tá bomm =]
+684|ei, olha só! terminei meu projeto de arte!
+686|ah, vai, aceita!
+694|é você! você vê a semelhança?
+695|espertaa =p
+696|você vai entregar isso?
+697|entendi o que você fez
+698|ah haha, muito espertaa =p~
+699|não acredito que você vai entregar isso =p~
+700|entendi o que você fez aí =p~
+701|isso é 'psicodélico' o bastante pra você?
+702|uau, as cores
+703|isso tá muito bom!
+704|pôr do sol é o melhor
+705|uauu cara, olha essas coress.~
+706|uau\s
+707|, isso tá muito bom!~
+708|pôr do sol é sério o melhor =p~
+709|é um monstro! você tá com medo?
+710|é tão fofo!
+711|nota A+ aí
+712|ahh! é aterrorizante!
+713|ai meu deus, é tão fofo!~
+714|isso é um A+ fácil aí =p~
+715|ahh! é absurdamente aterrorizante!~
+716|tanto faaz, eu mostro pra você na escola amanhã.
+717|tenta só escapar =p
+718|combinado, boa sorte!
+719|tô tremendo de medo
+720|vou só faltar
+721|ah, combinado, boa soorte =p~
+722|ah, tô tremendo de medo =p~
+723|haha, eu vou só faltarr =p~
+724|essa foi minha última lição de casa! agora posso ir dormirr.
+725|e me deixar!?
+726|você tá com muito sono?
+727|dormir tipo, agora?
+728|quêê? e me deixar!?~
+729|você tá com muuito sono?~
+730|você vai dormir tipo, agoora?~
+731|eu sei, é a coisa mais triste!
+732|ah é, com muuito sono.
+733|bom, bem logo, siim.
+734|mal posso esperar pra ficar bem quentinha e confortável debaixo das cobertass =]
+735|quero ir com você!
+736|isso parece bom
+737|quero me esquentarr
+738|aww, quero ir com você!~
+739|ah é, isso parece bommm.~
+740|quero me aconchegar e esquentarr.~
+741|queria que a gente pudesse se abraçarr!
+742|eu sei, queria que a gente pudesse se abraçarr.
+743|queria que a gente pudesse se abraçarr.
+744|eu queria também!
+745|amanhã à noite?
+746|e se beijar?
+747|queria que a gente pudesse também!~
+748|bom, talvez você pudesse vir aqui amanhã à noite?~
+749|se abraçar e se beijaar?~
+750|a gente é o melhor em abraços =]
+751|queria! amanhã não posso.
+752|a gente vai ver ;]
+753|tomara que a gente consiga ficar um tempo a sós depois do baile!
+754|tomara que a gente consiga ficar um tempo a sós quando pular o baile!
+755|espero que sim!
+756|isso me anima demais
+757|isso é garantido
+758|eu também espero!~
+759|isso me anima tantoo!~
+760|acho que isso é garantido =]~
+761|<3, tá, hora de dormirr.
+762|ou você podia vir aqui
+763|isso parece bom
+764|nãão, fica acordada comigo!
+765|ou você podia vir aqui!~
+766|ah é, isso parece bommm.~
+767|dane-se as cobertas, fica acordada comigo!~
+768|a última vez que a gente dormiu na casa um do outro, nem dormiu =p
+769|verdaade! minha cama tá me chamando.
+770|mas eu amo minhas cobertass!
+771|não é minha culpa!
+772|festa do pijama não é pra dormir
+773|é verdade
+774|ei, a culpa não é minha!~
+775|você sabe que festa do pijama não é pra dormirr.~
+776|acho que é verdade =p~
+777|eu sei, mas eu preciso dormirr.
+778|mas eu preciso dormirr.
+779|e eu preciso dormirr.
+780|o que ela tá dizendo?
+781|tá bom, entãoo
+782|devia consultar alguém sobre isso.
+783|ah é, o que ela tá dizendo?~
+784|tá bom, vai lá e me abandonaa.~
+785|você uhhh, devia consultar alguém sobre isso.~
+786|tô cansada demais pra pensar em algo espertoo =p
+787|você vai superar issoo =p
+788|o quê? você não escuta objetos inanimados?
+789|por que não casar com eles?
+790|tá bom, entãoo
+791|soltando a palavra com 'a'?
+792|se você ama tanto eles, por que não casa com eles?~
+793|tá bom, vai lá e me abandonaa.~
+794|ai merda! soltando a palavra com 'a'?~
+795|sabe de uma coisa, talvez eu case!
+796|você vai superar issoo =p
+797|desculpa, escapou!
+798|tá, acho que vou dormir agoraa.
+799|dorme bem!
+800|aaah, que chatoo
+801|vai se ajeitarr
+802|dorme bem!~
+803|ah, que chaato, tá bom =p~
+804|é, vai se ajeitarr!~
+805|boa noitee\s
+807|boa noite
+808|até mais
+809|falou
+810|boa noite\s
+812|até mais\s
+814|falou\s

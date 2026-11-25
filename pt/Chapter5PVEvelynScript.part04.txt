@@ -1,0 +1,266 @@
+781|tchau
+782|tchau
+783|por favor,\s
+784|, não faz isso~
+785|tá, então tchau~
+786|não fui eu quem fez isso
+787|tchau
+788|, eu só
+789|tchau
+790|se é isso que você quer
+791|a gente consegue superar isso
+792|mas somos melhores amigos
+793|acho que se é isso que você quer~
+794|somos melhores amigos, tenho certeza que a gente supera isso~
+795|mas eu achava que éramos melhores amigos, não quero perder isso~
+796|eu não quero que nada mude, mas só de falar com você agora eu fico tão chateada
+797|eu achava o mesmo, mas só de falar com você eu fico tão chateada
+798|eu também não, mas só de falar com você eu fico tão chateada
+799|o tempo vai resolver isso
+800|dorme sobre isso?
+801|acho que não somos amigos
+802|tenho certeza que, se você der um tempo pra isso, a gente resolve~
+803|talvez você possa dormir sobre isso e ver como se sente amanhã?~
+804|tá, então acho que não somos mais amigos~
+805|não quero que o tempo tenha que resolver isso
+806|realmente não acho que dormir sobre isso vá mudar alguma coisa
+807|você ainda é minha melhor amiga
+808|vamos só tentar continuar amigos
+809|tá, não somos amigos
+810|você continua sendo minha melhor amiga~
+811|vamos só tentar continuar amigos?~
+812|tá, então acho que não somos mais amigos~
+813|você não vai ser, só tô cansada de me sentir usada pelas pessoas próximas de mim
+814|não, tô cansada de me sentir usada pelas pessoas próximas de mim
+815|usada, é sério?
+816|tanto faz, evelyn
+817|tá bom
+818|sério, 'usada'? acho que não somos amigos~
+819|tanto faz, evelyn, acho que não somos amigos~
+820|tá bom, acho que não somos amigos~
+821|é, acho que sim
+822|continuar amigos no facenook?
+823|ainda posso te mandar mensagem?
+824|tchau
+825|a gente pode continuar amigos no facenook?~
+826|ainda posso te mandar mensagem às vezes?~
+827|tá, então tchau~
+828|é, acho que sim, parece ok
+829|é, acho que sim, não sei se vou responder
+830|eu vou te ver de novo?
+831|manter contato na faculdade?
+832|tchau
+833|eu vou te ver de novo algum dia?~
+834|a gente pode, tipo, manter contato na faculdade?~
+835|tá, então tchau~
+836|com certeza vai, pelo menos neste verão
+837|não sei, acho que sim
+838|éramos tão bons amigos
+839|tchau
+840|tchau
+841|eu achava que éramos tão bons amigos~
+842|tá, então tchau~
+843|é, eu também achava
+844|não faz isso
+845|tchau
+846|tchau
+847|por favor,\s
+848|, não faz isso~
+849|tá, então tchau~
+850|não fui eu quem fez isso
+851|tchau.
+852|, eu só
+853|tchau.
+854|eaai!
+855|eu tava torcendo pra você estar online :)
+856|aqui estouu
+857|desejo realizado!
+858|ah é?
+859|bom, aqui estouu :p~
+860|eaai, desejo realizado!~
+861|ah é mesmoo?~
+862|lol, como você tá?
+863|óbvio! como você tá?
+864|tô bem
+865|tô de boa
+866|tô com tédio
+867|tô bemm, como você tá?~
+868|tô de boaa, como você tá?~
+869|tô com bastante tédio, como você tá?~
+870|tô bem também, só relaxando
+871|tô de boa tambémm, só relaxando
+872|tô com bastante tédio tambémm, só relaxando
+873|o que você tá fazendo?
+874|pensando em você!
+875|pensando em você! prestes a colocar uma músicaa~
+876|coisas importantes
+877|coisas importantes! prestes a colocar uma músicaa~
+878|nadaa
+879|só no computador
+880|nadaa de nada, prestes a colocar uma músicaa~
+881|só no computador, prestes a colocar uma músicaa~
+882|lol awww, que tipo de música?
+883|lol, que tipo de música?
+884|legaal, que tipo de música?
+885|punk rock
+886|alternativo
+887|hip hop
+888|punk rockk óbvio!~
+889|só um alternativoo~
+890|só um hip hopp~
+891|o seu favv! me manda um link pra eu ouvir tambémm
+892|incrível demaiss! me manda um link pra eu ouvir tambémm
+914|música nova!\s
+915|\seu ainda não tinha ouvido essa!
+916|nossa, eu gosto muito dessa música!
+920|\seu acho que não conheço eles
+921|mas eu gosto muito dessa música!
+922|mims? acho que já ouvi falar dele?
+923|kanye! eu conheço!
+924|rihanna! eu conheço!
+925|e nossa, eu gosto muito dessa música!
+926|eu sabia que você ia gostar
+927|ouve comigo!
+928|eles são os melhores
+929|lol, eu sabia que você iriaa~
+930|ouve comigo!~
+931|lol, eles são mesmo os melhores~
+932|claro que sabia :p
+933|esse era o meu planoo
+934|são mesmo!
+935|que bom que você gosta
+936|ouve comigo!
+937|manda mais qualquer hora
+938|lol, que bom que você gosta~
+939|ouve comigo!~
+940|vou ter que te mandar maisss qualquer hora~
+941|eu também :p
+942|esse era o meu planoo
+943|sim, por favorr!
+944|aww, mal posso esperar pra gente se ver amanhãã
+945|mal posso esperar também
+946|vai ser divertido
+947|amanhã? ah, esqueci :p
+948|eu também mal posso esperar pelo nosso encontro amanhãã ;)
+949|eu também mal posso esperarr!
+950|é, nosso encontrinho vai ser divertidoo ;)
+951|é, vai ser divertidoo!
+952|a gente tem um encontro amanhã? ah é, esqueci :p
+953|ah, a gente vai se ver amanhã? esqueci :p
+954|graças a deus finalmente é verãoo
+955|eu sei! graças a deus finalmente é verãoo
+956|lol cala a boca, graças a deus finalmente é verãoo
+957|foda-se o ensino médioo
+958|tão feliz que as aulas acabaram
+959|finalmente estamos livres!
+960|né? foda-se o ensino médioo~
+961|eu sei, tão feliz que as aulas acabaram~
+962|é sério, finalmente estamos livres!~
+963|isso me lembra! você nunca vai adivinhar com quem eu falei hoje cedo
+964|foi comigo!
+965|hmm, o papa?
+966|com tentativas suficientes eu consigo!
+967|comigo! você falou comigo!~
+968|bom, com tentativas suficientes eu provavelmente conseguiria :p~
+969|deixa eu adivinhar, foi o papa?~
+970|bom, não é de todo errado :p
+971|lol, tá, claro que sim
+972|exatamente, eu e ele somos parceiros
+973|mas sério, eu falei com a emily, da minha aula de escrita do semestre passado?
+974|sobre o quê?
+975|vocês ainda se falam?
+976|eu lembro dela
+977|sobre o que vocês conversaram?~
+978|ah, vocês ainda se falam?~
+979|ah é, eu lembro dela~
+980|bom, pelo visto vocês eram bem próximos?
+981|é, pelo visto vocês eram bem próximos?
+982|pelo visto vocês eram bem próximos?
+983|desculpa
+984|faz muito tempo
+985|a gente ainda meio que é
+986|é, a gente era, desculpa~
+987|é, a gente era, faz muito tempo~
+988|é, a gente era, ainda meio que somos~
+989|o quê, não precisa pedir desculpa! você pode ter gente próxima
+990|que pena, parecia que vocês eram muito amigos
+991|ah, que bom! parecia que vocês eram muito amigos
+992|ela tinha um monte de coisas muito legais pra dizer sobre você :)
+993|espero que sim!
+994|ela é muito legal
+995|você não tá brava?
+996|espero que sim! lol :p~
+997|ela é muito legal mesmo :p~
+998|você não tá brava nem nada assim?~
+999|só coisas boas, juro!
+1000|mas acho que ela não tava só sendo educada
+1001|claro que não! por que eu estaria?
+1002|vou admitir, no começo eu fiquei meio preocupada
+1003|ficou preocupada?
+1004|não precisava
+1005|o quê? por quê?
+1006|você ficou preocupada?~
+1007|bom, você não precisava~
+1008|o quê, sério? por que você ficou preocupada?~
+1009|não sei, acho que só tô acostumada com gente tentando me manipular
+1010|eu sei, acho que só tô acostumada com gente tentando me manipular
+1011|tipo como o steve era comigo
+1012|babaca de merda
+1013|não se preocupa com isso
+1014|eu não sou assim
+1015|que babaca de merda~
+1016|você não precisa se preocupar com essas coisas~
+1017|prometo, eu não sou assim~
+1018|sérioo, é só bom saber que você é de verdade
+1019|eu sei, é só bom saber que você é de verdade
+1020|você não inventou uma persona só pra se aproximar de mim ou coisa assim
+1021|isso é só mentir
+1022|quem faria isso?
+1023|isso seria idiota
+1024|claro que não, isso seria só mentir pra você~
+1025|claro que não, quem faria isso?~
+1026|claro que não, isso seria idiota~
+1027|seria mesmo, acho que às vezes as pessoas ficam obcecadas com detalhes assim
+1028|não sei, acho que às vezes as pessoas ficam obcecadas com detalhes assim
+1029|eu sei, acho que às vezes as pessoas ficam obcecadas com detalhes assim
+1030|bons casais
+1031|bons amigos
+1032|como se\s
+1033|\sprecisassem ter a mesma opinião sobre tudo
+1034|mas a honestidade é a coisa mais importante, acho
+1035|relação
+1036|amizade
+1037|é, concordo
+1038|entendo o que você diz
+1039|eu também acho
+1040|é, concordo, não quero uma\s
+1041|\sbaseada em mentiras~
+1042|entendo o que você diz, não quero uma\s
+1043|\sbaseada em mentiras~
+1044|eu também acho, não quero uma\s
+1045|\sbaseada em mentiras~
+1046|é, exatamente
+1047|desculpa, não queria desviar a conversa lol
+1048|tá tudo bemm
+1049|você não desviou!
+1050|sem problemass
+1051|lol, tá tudo bemm~
+1052|lol, você não desviou!~
+1053|lol, sem problemass~
+1054|eu tenho muita sorte de poder te chamar de melhor amigo
+1055|eu tenho muita sorte de estar com você
+1056|não, a sorte é minha
+1057|com certeza tem
+1058|ah, cala a boca
+1059|nãoo, se alguém tem sorte, sou eu :)~
+1060|é, você tem muita sorte mesmo ;)~
+1061|ah, cala a boca lol, você é legal demais~
+1062|sabe o que eu tava pensando hoje cedo?
+1063|nossas aprontações do baile :p
+1064|nossas aprontações do antibaile :p
+1065|aprontações!
+1066|foi tão divertido
+1067|o que tem elas?
+1068|a gente sempre apronta as melhores!~
+1069|foi muito divertidoo mesmoo~
+1070|o que tem as nossas aprontações?~

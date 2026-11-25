@@ -1,0 +1,10 @@
+1|<link>ver perfil</link>
+2|<link>cancelar edição</link>
+13|<link>editar perfil</link>
+15|<link>editar perfil</link>
+17|<link>ver perfil</link>
+18|<link>editar ícone</link>
+19|<link>editar ícone</link>
+20|<link>editar ícone</link>
+21|<link>editar perfil</link>
+24|Ausente

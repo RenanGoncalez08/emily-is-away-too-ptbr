@@ -1,0 +1,12 @@
+1|Você e\s
+2|\s conversaram com a emily
+3|\s tiveram este final
+4|\s conversaram com a evelyn
+5|\s tiveram este final
+6|\s foram melhores amigos
+7|\s foram mais que amigos
+8|\s viraram mais que amigos
+9|\s aproveitaram o último verão
+10|\s decidiram ficar juntos
+11|Seu amigo\s
+12|\s também

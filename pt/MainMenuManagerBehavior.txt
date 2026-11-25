@@ -1,0 +1,11 @@
+1|Versão\s
+4|Conectando.
+5|Conectando..
+6|Conectando...
+7|Autenticando.
+8|Autenticando..
+9|Autenticando...
+10|Indexando.
+11|Indexando..
+12|Indexando...
+13|Conectado

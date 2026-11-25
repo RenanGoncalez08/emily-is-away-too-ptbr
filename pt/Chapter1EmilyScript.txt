@@ -1,0 +1,456 @@
+3|oi\s
+5|e aí
+6|oi
+7|olá
+8|e aíi< emily!~
+9|oi emo<ily!~
+10|olá emu<ily!~
+11|e aí, o que você tá fazendo?
+12|nada de mais
+13|relaxando
+14|conversando com o pessoal
+15|ah, nada de mais, e t<você?~
+16|só relaxando, e t<você?~
+17|só conversando com o pessoal, e t<você?~
+18|nada de mais tambémm.
+19|só relaxando tambémm.
+20|conversando com o pessoal tambémm.
+21|então, fez alguma coisa divertida hoje?
+22|videogame
+23|saí com uns amigos
+24|só relaxei
+25|só joguei videogame tipo o ds<<dia todoo~
+26|saí com uns ak<<amigos~
+27|só relaxei em casa, foi fr<<ótimo!~
+28|que legal! eu também joguei videogame a manhã toda =p
+29|que legal, e o que vocês fizeram?
+30|nada de mais
+31|loucuras do jackass
+32|o shopping
+33|nada de mais, e o que você fe<ez hoje?~
+34|a gente filmou umas loucuras do jackass lol~
+35|a gente só zanzou pelo shopping, e o que você fe<ez hoje?~
+36|haha, não diz exatamente pra não fazer isso no começo do programa?
+37|ah, é mesmo?
+38|ops!
+39|eles não falam sério
+40|ah, é mesmo? novidade pra mim =p, e o que você fe<ez hoje?~
+41|ops! bom, agora eu sei =p, e o que você fe<ez hoje?~
+42|ah, tenho certeza que não falam sério =p, e o que você fe<ez hoje?~
+43|que legal, o que você fez o dia todo?
+44|assisti tv
+45|fiquei no computador
+46|literalmente nada
+47|assisti tv e tal, e o que você fe<ez hoje?~
+48|fiquei no computador, e o que você fe<ez hoje?~
+49|literalmente nada.. foi incrível lol, e o que você fe<ez hoje?~
+50|bom, eu passei a manhã jogando videogame =p
+51|que legal!
+52|não sabia que você jogava
+53|a gente devia ter jogado junto!
+54|que legal! tipo<<<<o que você jogou?~
+55|não sabia que você jogava! tipo<<<<o que você jogou?~
+56|a gente devia ter jogado juntoo, tipo<<<<o que você jogou?~
+57|haha sinceramente, the sims 2, igualzinho ao seu ícone!
+58|sabia que ia gostar de você!
+59|escolha bem sólida
+60|nós dois temos bom gosto
+61|eii, eu sabia que ia gostar de v<você lol~
+62|eita, escolha bem sól<lida lol~
+63|o que posso dizer? nós dois temos bom gosta<o lol~
+64|the sims 2! eu sou tipo viciada nesse jogo haha.
+65|eu também!
+66|quero muito jogar
+67|escolha bem sólida
+68|eu também!q << eu quase escolhi aquele ícone do sims 2~
+69|quero jogar esse jogo dw<emais!~
+70|nossa, escolha beso<<m sólida lol~
+71|na real eu sou fraca por qualquer jogo meio rpg.
+72|quais são os seus jogos favoritos?
+73|jogos de tiro
+74|rpgs também
+75|mmos
+76|pessoalmente, eu gosto muito de tr<<jogos de tiro em primeira pessoa~
+77|eu diria ro<<rpgs também!~
+78|pessoalmente, eu gosto muito de mn<<mmos~
+79|\svai lembrar disso
+80|tipo CS? eu sou muito ruim nesses.
+81|você consegue!
+82|posso te ajudar a aprender
+83|precisa de um tempo pra pegar o jeito
+84|tenho certeza que você cons<seguiria dar um jeito!~
+85|ei, eu sempre posso te ak<judar a aprender!~
+86|é lol, precisa de um tempo pra pe<egar o jeito~
+87|haha não, eu sou muito ruimm mesmo.
+88|haha, eu vou tentar de novo em algum momento.
+89|sério? não é à toa que a gente se dá tão bem =p
+90|a gente devia jogar juntoo qualquer dia.
+91|devia mesmo!
+92|é, talvez
+93|eu sou o player um
+94|com certeza devia!~
+95|é, talvez se você tiver sorte!~
+96|contanto que eu s<seja o player um =p~
+97|haha, você queriaa.
+98|ia ser tão divertido.
+99|tipo WoW? não precisa pagar todo mês nesses?
+100|nem todos!
+101|precisa, mas faz sentido
+102|é, mas a gente podia jogar junto!
+103|isso não vale pra todos! alguns são até grátis =p~
+104|é, precisa, mas faz sentido porque eles ficam adicionando conteúdo~
+105|é, mas não é ruim, e a gente podia jogar junto!~
+106|vou ter que experimentar um!
+107|ah, que legal.
+108|isso parece mesmo divertido!
+109|então foi a minha manhã, depois eu só fiquei na casa do jeff.
+110|que legal
+111|seu namorado?
+112|aquele jradio49?
+113|ah, que legal~
+114|jeff, seu namorado?~
+115|é o jradio49?~
+116|na verdade ficou super chato então eu fui embora haha.
+117|é, mas ficou super chato então eu fui embora haha.
+118|é sim haha, mas ficou super chato então eu fui embora haha.
+119|ah, sinto muito
+120|que bom que você saiu
+121|chato?
+122|ah, que droga, sinto muito, o que aconteceu?~
+123|bom, então que bom que você saiu!~
+124|que droga, por que foi chato?~
+125|tudo bem! ele ficou fazendo as coisas dele o tempo todo.
+126|comigo também! ele ficou fazendo as coisas dele o tempo todo.
+127|ele ficou fazendo as coisas dele o tempo todo.
+128|tanto fazz.
+129|eu prefiro mesmo ficar em casa conversando com o pessoal.
+130|que bom que você tá em casa então!
+131|viva a internet!
+132|o pessoal gosta de mim!
+133|bom, então que bom que você tá em casa!~
+134|viva a internet!~
+135|ei, o pessoal gosta de mim!~
+136|eu tava pensando outro dia.
+137|é meio louco como o nosso grupo de amigos ficou junto o ensino médio inteiro.
+138|é loucura
+139|eu sei
+140|nem me pergunta como
+141|é, é bem louco mesmo~
+142|eu sei, é bem legal~
+143|é, nem me pergunta como~
+144|será que o último ano do ensino médio vai mudar isso?
+145|provavelmente
+146|acho que não
+147|não sei
+148|provavelmente, ac<<acho que sim, vamos ver~
+149|acho que gg<<não vai, mas vamos ver~
+150|é, não se<<sei, vamos ver~
+151|é, não sei, o pessoal já começou a agir diferente.
+152|vamos continuar amigos, tá?
+153|claro
+154|vamos ver
+155|claro!
+156|claro, a gente vai fic<<<ficar amigos~
+157|vamos ver o que aco<<<acontece~
+158|claro que a gente vai fic<<<ficar amigos!~
+159|bom! seria horrível te perder.
+160|espero que nada aconteça, seria horrível te perder.
+161|ei, você conhece a banda snow patrol?
+162|ah, com certeza
+163|acho que não
+164|chasing cars?
+165|ah, mt<<com certeza~
+166|não, eu ac<<acho que não~
+167|eles têm aquela música dh<<chasing cars, né?~
+168|você já ouviu o álbum novo deles?
+169|escuta essa música, é a minha favorita.
+170|ah, é, mas o rádio meio que matou essa =p
+171|aqui vai outra do álbum novo deles, é a minha favorita.
+172|ah, sim
+173|ainda não deu tempo
+174|acho que não
+175|ah, sim, é dou<<<claro!~
+176|ainda não deu tem<<<tempo~
+177|eu acho que não ouv<<<ouvi~
+178|essa é a minha favorita do álbum.
+179|gostei dessa
+180|é ok
+181|não gostei
+182|ah, eu gosto muito dessa dp<<música!~
+183|é ok, ta<<talvez meio lenta~
+184|eu nx<<não gosto muito~
+185|ah, vai, você nem ouviu de verdade!
+186|me pegou
+187|não carregou!
+188|ok, acabei de ouvir
+189|você dah<<<me pegou =p~
+190|não ca<<carregou!~
+191|ok, acabei de ouv<<<ouvir~
+192|=p
+193|claro =p
+194|então, o que achou?
+195|gostei
+196|é legal
+197|não é pra mim
+198|eu x<gostei!~
+199|é leg<<<legal, talvez um pouco lenta~
+200|acho que não é pra mi<im~
+201|não é lindo!
+202|o clipe também é muito legal
+203|tá perfeitamente sincronizado
+204|onde foi gravado?
+205|parece perigoso
+206|tá tipo perfeitamente sincronizado~
+207|onde foi gravado?~
+208|parece perigoso lol~
+209|eu sei! eu amo como os faróis acendem bem na hora que a música cresce.
+210|paris, acho! é tão lindo.
+211|haha sério, passa em tantos sinais vermelhos.
+212|é, acho que é, nem todas as músicas deles são assim.
+213|aww ok, é uma das músicas mais lentas deles.
+214|eu quero tanto ver eles ao vivo. mas tipo, nenhuma banda nunca toca por aqui.
+215|é tão verdade
+216|não sei se é bem assim
+217|algumas bandas não vêm
+218|é tão verdade, só temos tipo, o warped tour?~
+219|não sei se é bem assim, e o warped tour?~
+220|é, algumas não vêm, mas a gente tem tipo, o warped tour~
+221|ah é, aquele festival de música punk, né?
+222|você conhece alguém que vai nesses?
+223|conheço, uns amigos
+224|só gente aleatória
+225|não, não conheço ninguém
+226|é, alguns dos meus amio<gos vão~
+227|meio que, só gente aleatória da escx<ola~
+228|não, não conheço tipo ni<inguém que vai~
+229|ah é? acho que não conheço ninguém que vai.
+230|é, eu também não, mas é legal que eles passam por aqui.
+231|qual é o seu estilo de música favorito?
+232|alternativo
+233|punk rock
+234|hip hop
+235|com certeza sal<<<alternativo~
+236|al<<punk rock, acho, e o seu?~
+237|acho que al<<hip hop, e o seu?~
+238|\svai lembrar disso
+239|omg eu também! você é demais mesmo!
+240|lol valeu
+241|você que é
+242|nossa, eu sei
+243|lol valeu~
+244|você que é!~
+245|nossa, garota, eu sei!~
+246|ah, legal. acho que o meu seria alternativo.
+247|você vai ter que me mandar umas músicas de punk rock qualquer dia.
+248|você vai ter que me mandar umas músicas de hip hop qualquer dia.
+249|claro
+250|com certeza!
+251|se você tiver sorte
+252|pode deixr<ar comigoo~
+253|com ve<<certeza!~
+254|só s<se você tiver sortee~
+255|ei! você ainda não montou o seu perfil? =p
+256|o padrão tá bom pra mim
+257|sou uma folha em branco
+258|e agora?
+259|acho que o pf<<padrão me serve =p~
+260|sabe, eu or<<prefiro ser uma folha em branco~
+261|não consigo decidir! e ae<<agora?~
+262|ooh, tão misterioso haha.
+263|ei! você finalmente montou o seu perfil!
+264|haha ainda não =p tá tudo bem.
+265|letras de arctic monkeys! tá no meu perfil também!
+266|você sabe
+267|olha só
+268|são muito boas
+269|ah, você sabe!~
+270|ei, olha só =p~
+271|são muito boas!~
+272|então você é tipo a minha pessoa favorita agora =p
+273|você não é nada mal
+274|aww valeu
+275|xD
+276|ei, você também não é nada mal!~
+277|aww valeu emily~
+278|demais! xD~
+279|against me? acho que não conheço?
+280|eles são tipo, alternativos?
+281|não exatamente
+282|algumas músicas, acho!
+283|ah, não sei
+284|hm, não exatamente, você devia x<dar uma ouvida!~
+285|algumas músicas são, acho! você devia x<escutar!~
+286|ah, não sei, eu só gosto das letras, você devia x<escutar!~
+287|eles são tipo uma banda de punk rock?
+288|sim! tão bons!
+289|algumas músicas, acho
+290|você ia gostar deles!
+291|sim, são punk rock, você devia x<dar uma ouvida!~
+292|algumas músicas, acho, você devia x<escutar!~
+293|aposto que você ia gostar, você devia x<escutar!~
+294|são uma banda punk
+295|são muito bons
+296|um amigo me mostrou
+297|são uma banda punk, você devia x<dar uma ouvida!~
+298|são bem bons, você devia x<escutar!~
+299|um amigo me mostrou eles, você devia x<escutar!~
+300|eu vou! valeu pela recomendaçãoo.
+301|ridin dirty!? eu não consigo levar essa música a sério.
+302|ela fala comigo
+303|você gosta de hip hop?
+304|é a pior!
+305|sabe, ela fala comigo num nível pessoal~
+306|você gosta de hip hop?~
+307|é a pior mesmo! eu amo!~
+308|haha, tenho certeza que sim =p
+309|acho que sim? não ouvi muito.
+310|haha, você não existe.
+311|rápido! preciso da sua ajuda pra inventar uma boa desculpa.
+312|pra quê?
+313|posso ajudar!
+314|seu cachorro comeu
+315|lol ok! pra quê?~
+316|ok, eu posso ajudar!~
+317|o seu cachorro comeu! essa sempre funcionaa~
+318|haha, não sei se é bem assim.
+319|o jeff quer que a gente saia com os amigos dele nesse fim de semana, mas eu realmente não quero.
+320|por que não?
+321|jeff idiota!
+322|não gosta dos amigos dele?
+323|por que você não quer sair?~
+324|jeff idiota e os amigos idiotas dele!~
+325|você não gosta dos amigos dele, ou algo assim?~
+326|sair com os amigos dele só significa ficar por aí bebendo.
+327|haha, eles não são horríveis. sair com eles só significa ficar por aí bebendo.
+328|nãoo, nada disso. sair com eles só significa ficar por aí bebendo.
+329|e eu não bebo muito. então não sei.
+330|não parece divertido
+331|bom, que droga
+332|um bando de gente descolada
+333|é, não pa<<parece muito divertido~
+334|bom, que dr<<droga, sinto muito~
+335|nossa, que ba<<bando de gente descolada~
+336|haha, tudo bem.\s
+337|haha, é.\s
+338|você bebe\s
+340|com certeza não
+341|não, eu não bebo
+342|sim, eu bebo
+343|ahcert<<<< com certeza não~
+344|não, eu tipo<<<<nunca bebo~
+345|sim, eu tipo<<<<bebo às vezes~
+346|que legal, estamos no mesmo barco!
+347|por que você não bebe?
+348|não gosto do gosto
+349|faz mal pra saúde
+350|não gosto da bebedeira
+351|eu só não gosto muito do gosto do álcool~
+352|faz tão mal pra saúde, sabe?~
+353|eu só não gosto muito da bebedeira~
+354|o mesmo aquii! cerveja é tipo a pior coisa.
+355|é mesmo! eu sinto o mesmoo.
+356|iguaal, eu também não entendo a graça!
+357|haha, então eu entrei em pânico e disse que já tinha planos.
+358|é, acho que eu sou só estranhaa.
+359|você não é estranha
+360|não esquenta com isso
+361|você pode fazer o que quiser
+362|ah, qual é, vocêcert<<<< com certeza não é estranha!~
+363|ah, nãoesqu<<<< esquenta com isso! faz o que quiser~
+364|você pode fazero qu<<<< o que quiser! ninguém vai te julgar~
+365|sei lá, é só difícil não ter alguém que veja do meu ponto de vista.
+366|mas tudo bem, então essa é a desculpa. eu só entrei em pânico e disse que já tinha planos haha.
+367|quais são os seus planos?
+368|o velho conflito de agenda
+369|mas você não tem planos?
+370|que bom! qz<uais são os seus planos?~
+371|o velho conflito de s<agenda, ótimoo~
+372|mas você não tem planos de verdade?~
+373|eu não tenho nenhumm haha, preciso arrumar uns planos pra amanhã..
+374|agora só preciso arrumar uns planos pra amanhã..
+375|ai meu deus, não haha, preciso arrumar uns planos pra amanhã..
+376|jogar uns jogos juntos?
+377|ouvir umas músicas juntos?
+378|jogar uns jogos juntos?
+379|sai comigo!
+380|a gente não tinha planos?
+381|você vai dar um jeito
+382|talvez <<<<<<<você podia sair comigo! a gente podia sei lá<<<<<<
+384|eii siim, a gente não tinha tipo,<<<<<planos? a gente podia sei lá<<<<<<
+386|lol, tenho certeza que você vai dar um jeito~
+387|hmm talvez! devemos convidar outras pessoas?
+388|outras pessoas são um saco!
+389|tá tudo bem não convidar ninguém
+390|quer dizer, talvez?
+391|as outras pessoas são um saco, sei lá<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<eu não ligo muito pra um lado ou pro outro~
+392|tudo bem não convidar<<<<<<<<<<<<<<<<<<<<<eu não ligo muito pra um lado ou pro outro~
+393|quer dizer, talvez<<<<<<<<<<<<<<<<<<eu não ligo muito pra um lado ou pro outro~
+394|nãoo, que se danem as outras pessoas! e a gente gosta dos mesmos jogos.
+395|tanto faz! acho que a gente gosta de tipos de jogos diferentes mesmo.
+396|tanto faz! acho que a gente gosta de tipos de música diferentes mesmo.
+397|valeu por me acobertarr!
+398|sem problema!
+399|ei, quando precisar
+400|você me deve uma
+401|com certeza sem problemaa!~
+402|ei, quando precisar, eu tô aqui!~
+403|é, agora você me deve uma =p~
+404|haha =p, agora tô animada pra amanhã!
+405|tô animada pra amanhã agoraa!
+406|vai ser divertido!
+407|não vai ser tão ruim
+408|mal posso esperar também
+409|é, vai ser muito divertidoo!~
+410|é, tenho certeza que não vai ser tãão ruim~
+411|é, mal posso esperar também!~
+412|então talvez a gente devia convidar umas pessoas e pensar em outra coisa.
+413|sim, claro
+414|tá, acho
+415|parece bom
+416|sim, ok<<claro, sem problema~
+417|tá, tx<<acho~
+418|sem problema, do<<parece bom~
+419|legal! a gente conversa sobre isso amanhãã.
+420|é bom mesmo!
+421|me chama quando quiser
+422|você sabe onde me achar
+423|é, é bom mesmoo! =p~
+424|claro, me chama quando quiserr~
+425|você sabe onde me acharr~
+426|quer dizer, talvez eu pudesse..
+427|haha desculpa, tava só pensando alto. eu vou dar um jeito!
+428|eu acredito em você!
+429|me deixa por dentro
+430|você sempre consegue!
+431|é, eu acredito em você!~
+432|só me deixa por dentro, por favorr~
+433|sabe, você sempre consegue!~
+434|haha, ei, valeuu!
+435|haha, pode deixar!
+436|nossa, já tá ficando meio tarde, né.
+437|não tá nãoo
+438|fica acordada!
+439|acho que tá
+440|o quê! não tá nãoo!~
+441|nãoo, fica acordada comigo!~
+442|é lol, acho que tá~
+443|pra mim tá! eu não vou aguentar muito maiss =p
+444|eu não vou aguentar muito maiss =p
+445|acho que vou dormirr.
+446|ok, tá bomm
+447|sua bobaa
+448|toma um five hour energy!
+449|ok, tá bomm, pode ir~
+450|pff, sua bobaa!~
+451|é só tomar uns five hour energy!~
+452|desculpa, a minha cama tá me chamandoo.
+453|pelo menos vou ser uma boba confortável na cama!
+454|de jeito nenhum! esses me deixam tão agitada, eu vou dormirr.
+455|até mais
+456|tchau
+457|falou
+458|até maiss~
+459|tchauu~
+460|falou!~
+461|tchau!
+462|falou!

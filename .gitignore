@@ -1,0 +1,21 @@
+# ambiente e dependencias
+venv/
+cecil-dl/
+__pycache__/
+
+# arquivos do jogo e derivados (nao redistribuir)
+orig/
+Assembly-CSharp.patched.dll
+resources.patched.assets
+cenas_out/
+scene_strings.json
+forced_mb.bin
+*.bin
+
+# saidas temporarias e imagens de depuracao
+*.png
+ctx_out*.txt
+val.txt
+classes.txt
+classes_csv.txt
+patch-teste.ps1

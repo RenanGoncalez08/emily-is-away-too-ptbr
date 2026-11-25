@@ -1,0 +1,413 @@
+3|! eiii
+4|oi!
+5|oláá
+6|fala aí!
+7|oi!~
+8|oláá~
+9|fala aí!~
+10|como vocêtá!
+11|tô bem
+12|podia estar melhor
+13|o mesmo de sempre
+14|tô bem, e você?~
+15|podia estar melhor, e você?~
+16|o mesmo de sempre, e você?~
+17|tô ótmia! eii,você devria ouvir mussica comigoo!
+18|claro que sim!
+19|haha tá, claro
+20|não precisa, valeu!
+21|claro que siim!~
+22|haha tá, claroo~
+23|haha, valeu, mas não precisaa~
+24|é manchester ochestra!!
+25|opss você disse que nãoqueria bahaha
+26|eu conheço essa banda!
+27|essa é muito boa
+28|valeu pela músicaa
+29|é, eu conheço essa banda!~
+30|essa música é muito boa!~
+31|ei, valeu pela músicaa~
+32|eles nãosão ótimos!
+33|de nadda
+34|você mandou assim mesmo =p
+35|haha, mandei, mas tudo bem
+36|para de empurrar sua música!
+37|mas você mandou assim mesmo =p~
+38|haha mandei, mas tudo bemm~
+39|é, para de empurrar sua música pra mim!~
+40|foi malll =p
+41|hahah, descuulpa
+42|nossa tá nevaando láa fora! você gotsa de neve?
+43|com certeza
+44|acho que sim
+45|nem muito
+46|com certeza! o inverno é o melhor!~
+47|acho que sim, nunca pensei muito nisso~
+48|nem muito, pode ser uma dor de cabeça~
+49|eu sei! espero que fqiue por aíi
+50|já pensei haha, adoro andar de trneó
+51|mas e os bonecos de nevee e os fotres de nvee!
+52|hahah, fique por aí, foi malll
+53|hahah, andar de trenó, foi malll
+54|hahah, fortes de neve, foi malll
+55|relaxa
+56|tudo bem
+57|eu entendi mesmo assim
+58|ah, relaxa~
+59|haha, tudo bem~
+60|eu entendi você mesmo assim!~
+61|descuulpa por todos os meus erros de digitação
+62|que bom! descuulpa por todos os meus erros de digitação
+63|tá se sentindo bem?
+64|tá tudo bem?
+65|você tá bêbada?
+66|você tá se senttin<<<indo bem?~
+67|tá tdu<<udo bem?~
+68|ei sem ofnes<<<ensa, mas você tá bêbada?~
+69|tô me sentindo ótimaa! talvez um poucinho bêbbada haha
+70|ah sim! tô só um poukinho bêbada haha
+71|haha ai nãoo, tá tão óbvio assim? eutô um poukinho
+72|peraí, sério?
+73|haha boa =p
+74|eu sabia!
+75|peraí, sério? achei que você tinha dito que não bebia?~
+76|haha boa =p, achei que você tinha dito que não bebia?~
+77|haha eu sabia! achei que você tinha dito que não bebia?~
+78|as coisaas mudam, acho!
+79|porque tô bebndo hoje à noitte xD
+80|toma cuidado
+81|vai com calma
+82|vai com tudo
+83|só toma cuidado, você já ficou bêbada antes?~
+84|só vai com calma, você já ficou bêbada antes?~
+85|vai ficar tudo bemm, vai com tudo! você já ficou bêbada antes?~
+86|algumasvezes, mas nunca tão bêbadda antees
+87|será que vou ter uma ressaaca amanhã
+88|só bebe água
+89|come biscoitos!
+90|aspirina antes de dormir
+91|só tem qe<<que beber muita água!~
+92|só come bsi<<iscoitos pra absorver todo o álcool!~
+93|só toma umas aspirinass< antes de ir dormir!~
+94|valeu pela dciaa!
+95|qual é a ocasião?
+96|você tá bem?
+97|por que você tá bebendo?
+98|então, qual é a ocz<asião?~
+99|então, você tá bwm<<em?~
+100|então, por que você coem<<meçou a beber?~
+101|comemorando algumacoisa, acho!
+102|sim! eu só tô cmeorandoo
+103|e você não me convidou!
+104|mas não é feriado
+105|eu quero participar!
+106|você não me convidou! o que você tá de<<comemorando?~
+107|mas não é feriado, o que você tá de<<comemorando?~
+108|eu quero participar! o que a gente tá de<<comemorando?~
+109|uhhh, só o quanto tá tudo uma merda lol.
+110|o que tá acontecendo?
+111|fala comigo!
+112|como assim?
+113|, ha<<o que tá acontecendo?~
+114|, fa<<fala comigo sobre isso!~
+115|, como asi<<ssim?~
+116|você realmente qer falaar sobre isso?
+117|claro que sim!
+118|tô sempre aqui
+119|pode ser
+120|claro que sim! o que tá te incomodando?~
+121|tô sempre aqui, o que tá te incomodando?~
+122|pode ser! o que tá te incomodando?~
+123|tô me sentindo umpouco travada
+124|como assim?
+125|com o quê?
+126|por que você diz isso?
+127|travada? como assim?~
+128|travada? com o quê?~
+129|por que você diz isso?~
+130|tipo, nada do que eufaço importa, sabe?
+131|só na vida, tipo, nãoconsigo seguir em frente, sabe?
+132|eu só sinto que nãoconsigo seguir em frente, sabe?
+133|eu entendo
+134|sinto muito
+135|eu conheço esse sentimento
+136|ah, eu entendo isso~
+137|isso é muito ruim, sinto muito~
+138|eu conheço esse sentimento~
+139|só não sei o que fazer pra resolver isso
+140|mudar as coisas?
+141|uma nova perspectiva?
+142|tirar umas férias?
+143|você já tentou mudar as coisas?~
+144|talvez tentar achar uma nova perspectiva da situação?~
+145|parece que você precisa de um tempo longe~
+146|eu tentei, mas tudo meio que continua igual
+147|é, eu tentei, é meio difícil de explicarr
+148|é, talvez, quer dizer, as férias de inverno não ajudaram muitoo
+149|é sóo muito frustrante
+150|são nossos amigos?
+151|é o último ano?
+152|é o jeff?
+153|nossos amigos estão te segurando?~
+154|é só por causa do último ano?~
+155|é o jeff que tá te incomodando?~
+156|acho que podem sero eles, é
+157|acho que pode ser, é
+158|é, acho que eleé tipo a raízz disso
+159|acho que o jeff é a raizz disso
+160|como assim?
+161|eu não gosto dele
+162|o cara é um babaca!
+163|a raiz disso? como assim?~
+164|eu realmente não gosto dele~
+165|ugh, o cara é um babaca!~
+166|nós somos tão estátcos
+167|haha, nós somos tão estátcos
+168|eu quero que a gente mude, só não sei o que fazer
+169|dar um tempo?
+170|conversar com ele?
+171|terminar?
+172|você podia dar um tempo?~
+173|você podia conversar com ele?~
+174|você podia terminar?~
+175|é, acho que é essa a resposta
+176|eu tentei, acho que já meio que acabou
+177|é, acho que é essa a resposta
+178|aconteceu algo?
+179|não quer ficar com ele?
+180|não gosta mais dele?
+181|aconteceu alguma coisa?~
+182|você não quer ficar com ele?~
+183|você ainda gosta dele?~
+184|quer dizer, nada em particular, me sinto assim há um tempo
+185|acho que faz muito tempo que não quero ficar com ele
+186|acho que faz muito tempo que não gosto dele de verdade
+187|só conta pra ele!
+188|não fica com ele
+189|uma situação difícil
+190|só conta pra ele como você se sente!~
+191|então não fica com ele!~
+192|essa é uma situação bem difícil~
+193|eu tento, tipo, até toquei no assunto ontem à noite
+194|não quero, tentei tocar no assunto ontem à noite
+195|tá tudo bem, tentei tocar no assunto ontem à noite
+196|voltou da faculdade?
+197|ele voltou da faculdade ontem à noite?~
+198|terminaram ano passado?
+199|achei que vocês tinham terminado ano passado?~
+200|me conta sobre isso?
+201|pode me contar sobre isso?~
+202|o que aconteceu ontem à noite?
+203|o que ele disse?~
+204|o que ele disse?
+205|o que aconteceu ontem à noite?~
+206|eu te conto, mas isso tem que ficar em segredo, tá?
+207|pode confiar em mim
+208|só se você parar de beber
+209|vou tentar
+210|pode confiar em mim,\s
+212|claro, só me promete que vai parar de beber,\s
+214|vou tentar guardar segredo,\s
+216|tô falando sério, nunca contei isso pra ninguém.
+217|tô te ouvindo
+218|ah, interessante
+219|eu também tô falando sério
+220|tô te ouvindo, não vou contar pra ninguém~
+221|ah, isso tá ficando interessante~
+222|eu também tô falando sério, não vou contar pra ninguém~
+223|tá, mas acredita, eu tenho um bom motivo pra estar bebendo.
+224|é só que é perigoso
+225|ah, interessante
+226|não duvido disso
+227|tenho certeza que sim, é só que é perigoso~
+228|ah, isso tá ficando interessante~
+229|não duvido disso~
+230|voltou da faculdade? ele tem a nossa idade, do que você tá falando?
+231|ele visitou faculdades?
+232|falei errado
+233|é, erro meu
+234|ele não tipo, visitou faculdades recentemente? não sei~
+235|ah, falei errado, quis dizer se ele tava em casa~
+236|é, erro meu, não sei o que eu quis dizer~
+237|nãoo?
+238|ano passado? não, a gente tá junto, você sabe disso.
+239|eu quis dizer um tempo
+240|falei errado
+241|é, erro meu
+242|eu quis dizer um tempo, vocês deram um ano passado, né?~
+243|ah, falei errado, quis dizer que ficaram juntos ano passado~
+244|é, erro meu, não sei o que eu quis dizer~
+245|nãoo?
+246|você ainda tá aí?
+247|tô sim!
+248|desviei o olhar por um segundo
+249|desculpa!
+250|ei, tô sim!~
+251|só desviei o olhar por um segundo!~
+252|ei, desculpa! ainda tô aqui~
+253|você parece distraída, a gente não precisa conversar.
+254|eu quero!
+255|tô prestando atenção
+256|não vi a notificação
+257|não, eu quero conversar!~
+258|tô prestando atenção! vamos conversar!~
+259|só não vi a notificação da mensagem, vamos conversar!~
+260|tá, vou só pegar um pouco de água, já volto.
+261|então você só precisa manter isso em segredo, tá?
+262|tá, você só precisa manter isso em segredo, certo?
+263|pode confiar em mim
+264|só se você parar de beber
+265|vou tentar
+266|pode confiar em mim,\s
+268|só se você parar de beber,\s
+270|vou tentar guardar segredo,\s
+272|tá, justo.
+273|então a verdade é que faz tempo que eu quero terminar com o jeff.
+274|tentei ontem à noite, mas ele simplesmente recusou.
+275|peraí, o quê?
+276|como assim?
+277|como alguém recusa isso?
+278|peraí, ele recusou? como?~
+279|como assim?~
+280|como alguém recusa isso?~
+281|vou começar do começo.
+282|acho que percebi que não tava dando certo lá por novembro.
+283|eu percebi antes disso
+284|aconteceu algo?
+285|você não parecia feliz
+286|acho que percebi bem antes disso~
+287|aconteceu alguma coisa específica?~
+288|é, você não parecia feliz com ele~
+289|bom, acho que demorei pra parar de achar que ia melhorar.
+290|não exatamente, foram mais várias coisinhas.
+291|acho que sim no começo, mas faz muito tempo.
+292|por que esperou tanto?
+293|não contou pra ele na hora?
+294|mas agora é janeiro?
+295|por que você esperou tanto?~
+296|por que você não contou pra ele na hora?~
+297|então você percebeu em novembro, mas agora é janeiro?~
+298|não sei, vai parecer idiota.
+299|mas nunca teve uma boa hora.
+300|não tem hora boa pra isso
+301|terminar sempre dói
+302|por que era má hora?
+303|não existe hora boa pra isso~
+304|quer dizer, terminar sempre dói, não importa a hora~
+305|por que era uma hora ruim, em particular?~
+306|eu sei, só parecia que tinha coisa demais acontecendo.
+307|tipo, tinha as provas finais, o natal, tanta coisa acontecendo.
+308|além disso, sei lá, achei que meus sentimentos podiam mudar.
+309|mudaram?
+310|vocês conversaram sobre isso?
+311|então você aguentou?
+312|seus sentimentos mudaram?~
+313|vocês chegaram a conversar sobre isso?~
+314|então você simplesmente aguentou com ele?~
+315|quer dizer, meio que sim. as coisas melhoraram e pioraram.
+316|sim, um pouco, e algumas coisas melhoraram.
+317|sim, e algumas coisas foram boas.
+318|mas eu continuava infeliz.
+319|ainda bem que você terminou
+320|ainda bem que você terminou então~
+321|isso nos traz até agora?
+322|e isso nos traz até agora?~
+323|sinto muito
+324|isso é muito ruim
+325|sinto muito mesmo =\~
+326|isso é muito ruim =\~
+327|terminar? não, a gente tá junto.
+328|então ontem chamei ele pra sair pelo mensageiro instantâneo.
+329|é, então ontem chamei ele pra sair pelo mensageiro instantâneo.
+330|por que não só contar pra ele?
+331|o que ele disse?
+332|ele sabia sobre o quê?
+333|por que não contar pra ele logo?~
+334|o que ele disse de volta?~
+335|ele sabia sobre o quê?~
+336|eu queria conversar pessoalmente, por mensagem não parecia certo.
+337|no começo que ele ia estar ocupado mais tarde, mas acabou aceitando.
+338|não sei, acho que era bem óbvio.
+339|combinamos de nos encontrar na casa dele mais tarde.
+340|a festa foi na casa dele?
+341|a festa foi na casa dele?~
+342|parece uma boa ideia
+343|parece mesmo uma boa ideia~
+344|por que na casa dele?
+345|você foi de carro?
+346|por que se encontrar na casa dele?~
+347|então você foi de carro?~
+348|o quê? não, não teve nenhuma festa?
+349|então ele se sentiu melhor, sei lá?
+350|é, valeu, também achei.
+351|é, fui de carro.
+352|quando cheguei lá, fomos pro quarto dele, e ele simplesmente começou a chorar.
+353|isso é muito ruim
+354|você se manteve firme?
+355|você chorou?
+356|términos são muito ruins~
+357|você se manteve firme e conversou mesmo assim?~
+358|você também chorou?~
+359|sério. conversamos sobre tudo.
+360|sim, ainda assim conversamos sobre tudo.
+361|vai soar horrível, mas não.
+362|aí eu disse que já tinha decidido, que queria terminar.
+363|o que o steve disse?
+364|o que o steve disse de volta?~
+365|e aí, o que aconteceu?
+366|e aí, o que aconteceu depois?~
+367|o que o jeff disse?
+368|que bom que você contou pra ele
+369|o que o jeff disse de volta?~
+370|que bom que você finalmente contou pra ele~
+371|que porra? quem é o steve?
+372|ele ficou quieto por um tempo.
+373|aí ele gritou NÃO.
+374|pra sair da festa?
+375|disse não pra sair da festa?~
+376|ele ainda tava chorando?
+377|ele ainda tava chorando?~
+378|ele só disse não?
+379|mas que droga?
+380|ele só disse não?~
+381|mas que droga?~
+382|o quê? não, não teve nenhuma festa?
+383|é, ele gritou, tipo, com raiva.
+384|não, ele tava tipo, com raiva.
+385|eu sei, e aí ele ficou tipo, com raiva.
+386|ele começou a gritar que não ia me deixar jogar fora nosso relacionamento e tal.
+387|mas ele já tinha jogado?
+388|mas ele mesmo já tinha jogado fora?~
+389|o que você disse?
+390|o que você disse de volta?~
+391|como você reagiu?
+392|isso é tão insano
+393|como você reagiu?~
+394|nossa, isso é tão insano~
+395|o quê? não, eu tava terminando com ele.
+396|eu não sabia o que fazer.
+397|pois é!
+398|eu não sabia o que dizer.
+399|aquilo me deixou muito brava e acho que comecei a gritar com ele.
+400|o que o steve disse?
+401|o que o steve disse de volta?~
+402|isso me deixa com raiva também!
+403|isso me deixa com muita raiva também!~
+404|o jeff gritou de volta?
+405|gritando o quê?
+406|o jeff gritou de volta?~
+407|gritando o quê com ele?~
+408|que porra? quem é o steve?
+409|ah, virou uma conversa improdutiva bem rápido.
+410|é, virou uma conversa improdutiva bem rápido.
+411|só que não era decisão dele, rapidamente virou uma conversa improdutiva.
+412|no fim eu só fui embora.
+413|deixou algo na festa?
+414|você deixou alguma coisa na festa?~
+415|provavelmente foi melhor
+416|provavelmente foi melhor assim~
+417|foi pra casa?
+418|então vocês não terminaram?
+419|e você só foi pra casa?~
+420|então agora vocês não terminaram?~
+421|o quê? não, não teve nenhuma festa?

@@ -1,0 +1,256 @@
+261|só parecia que era isso que você queria que eu dissesse.~
+262|então você mentiu e me disse exatamente o que eu queria ouvir?
+263|acho que sim
+264|nas suas palavras, sim
+265|não vejo assim
+266|é, acho que sim.~
+267|nas suas palavras, sim.~
+268|não é como eu vejo, mas tá.~
+269|isso me parece conveniente demais.
+270|você sabia que a sua resposta era algo importante pra mim.
+271|foi isso que aconteceu
+272|é a verdade
+273|era mais fácil assim
+274|conveniente ou não, foi isso mesmo que aconteceu.~
+275|eu juro, essa é a verdade do que aconteceu.~
+276|era só mais fácil te dizer o que você queria ouvir.~
+277|tá, digamos que você manipulou sem querer.
+278|quem sabe quantas vezes você me manipulou 'sem querer'.
+279|então você tentou se conectar comigo sendo uma versão falsa de você?
+280|acho que sim
+281|nas suas palavras, sim
+282|não vejo assim
+283|é, acho que sim.~
+284|nas suas palavras, sim.~
+285|não é como eu vejo, mas tá.~
+286|isso é uma merda\s
+287|, você entende isso, né?
+288|não foi por maldade
+289|foi burrice, nunca mais
+290|você não vê do meu lado
+291|não foi por maldade nem nada, foi tipo só pra puxar assunto.~
+292|foi uma burrice, eu não vou fazer nada assim de novo.~
+293|você só não tá vendo do meu ponto de vista, não foi nada.~
+294|mentir pra alguém é sempre maldade.
+295|é, agora que eu descobri.
+296|você acha que não foi nada?
+297|quem sabe quantas vezes você 'me impressionou' manipulando.
+298|não quis falar a verdade
+299|só desviei da pergunta
+300|não tava à vontade pra responder
+301|eu só não quis falar a verdade naquela hora.~
+302|eu só tava desviando da sua pergunta, sei lá.~
+303|eu só não tava à vontade pra responder naquela hora.~
+304|então você mentiu pra mim em vez de só dizer que não queria falar sobre isso?
+305|foi isso que aconteceu
+306|eu não faria isso agora
+307|era mais fácil assim
+308|acho que se você quiser pensar assim, foi isso que aconteceu.~
+309|quer dizer, eu não faria isso agora, mas isso foi antes.~
+310|era só mais fácil te responder do que estragar a conversa.~
+311|tá, digamos que você manipulou sem querer.
+312|quem sabe quantas vezes você me manipulou 'sem querer'.
+313|você vê como isso é suspeito, né?
+314|não é suspeito!
+315|pra ela, talvez
+316|por que é suspeito?
+317|isso não é suspeito nem um pouco! eu tava falando a verdade.~
+318|tá, suspeito pra ela talvez, mas eu tava falando a verdade pra você.~
+319|por que é suspeito? eu tava falando a verdade.~
+320|digamos, por um segundo, que eu acredite nisso.
+321|você ainda assim só tava tentando manipular a evelyn!
+322|eu não tenho plano nenhum
+323|deixa eu te explicar
+324|não foi de propósito
+325|não é que eu tenha um plano, não foi assim.~
+326|só me deixa explicar a situação pra você.~
+327|eu não tava tentando manipular ela de propósito.~
+328|tá, então o que você tava fazendo?
+329|tá, por que você mentiu pra ela?
+330|queria impressionar ela
+331|só desviei da pergunta dela
+332|o que ela queria
+333|eu só tava tentando impressionar ela, foi inofensivo.~
+334|eu só tava desviando da pergunta dela, não me sinto à vontade com ela como me sinto com você.~
+335|só parecia que era isso que ela queria que eu dissesse.~
+336|então você mentiu e disse exatamente o que ela queria ouvir?
+337|acho que sim
+338|nas suas palavras, sim
+339|não vejo assim
+340|é, acho que sim~.
+341|nas suas palavras, sim.~
+342|não é como eu vejo, mas tá.~
+343|isso me parece conveniente demais.
+344|ela até me disse que isso é algo que realmente conectou vocês.
+345|foi isso que aconteceu
+346|é a verdade
+347|era mais fácil assim
+348|conveniente ou não, foi isso mesmo que aconteceu.~
+349|eu juro, essa é a verdade do que aconteceu.~
+350|era só mais fácil dizer pra ela o que ela queria ouvir.~
+351|tá, digamos que você manipulou sem querer.
+352|quem sabe quantas vezes você me manipulou 'sem querer'.
+353|então você tentou se conectar com ela sendo uma versão falsa de você?
+354|isso é uma merda\s
+355|, você entende isso, né?
+356|não foi por maldade
+357|foi burrice, nunca mais
+358|você não vê do meu lado
+359|não foi por maldade nem nada, foi tipo só pra puxar assunto.~
+360|foi uma burrice, eu não vou fazer nada assim de novo.~
+361|você só não tá vendo do meu ponto de vista, não foi nada.~
+362|mentir pra alguém é sempre maldade.
+363|é, agora que eu descobri.
+364|você acha que não foi nada?
+365|quem sabe quantas vezes você 'me impressionou' manipulando.
+366|eu e ela não temos intimidade
+367|só desviei da pergunta dela
+368|não quis falar a verdade
+369|eu e ela não temos a intimidade que a gente tem, não tava à vontade pra responder a pergunta dela.~
+370|eu só tava desviando da pergunta dela, não me sinto à vontade com ela como me sinto com você.~
+371|eu só não quis falar a verdade pra ela, não me sinto à vontade com ela como me sinto com você.~
+372|então você só mentiu pra ela em vez de mudar de assunto?
+373|foi isso que aconteceu
+374|é a verdade
+375|era mais fácil assim
+376|acho que se você quiser pensar assim, foi isso que aconteceu.~
+377|eu juro, essa é a verdade do que aconteceu.~
+378|era só mais fácil responder pra ela do que estragar a conversa.~
+379|tá, digamos que você manipulou sem querer.
+380|quem sabe quantas vezes você me manipulou 'sem querer'.
+381|só menti sobre isso
+382|não foi manipulação
+383|eu nunca faria isso
+384|eu juro que só menti sobre isso, nada mais.~
+385|não foi manipulação, foi só uma mentira simples.~
+386|eu nunca te manipulei e nunca te manipularia.~
+387|nunca menti pra você
+388|não foi manipulação
+389|eu nunca faria isso
+390|eu juro que nunca menti pra você sobre nada.~
+391|não foi manipulação, foi só uma mentira simples.~
+392|eu nunca te manipulei e nunca te manipularia.~
+393|e se você mentiu pra mim sobre ser virgem?
+394|e se você mentiu pra mim sobre não querer filhos?
+395|e se você mentiu pra mim sobre não beber?
+396|e se você mentiu pra mim sobre gostar de música alternativa?
+397|e se você mentiu pra mim sobre gostar de rpgs?
+398|e se você mentiu sobre o que sente por nós dois?
+399|você me conhece
+400|por que eu mentiria?
+401|bom, eu não menti
+402|para de duvidar de mim, você sabe quem eu sou.~
+403|por que eu iria querer mentir sobre isso?~
+404|bom, eu não menti sobre isso.~
+405|não, a versão de você que eu achei que conhecia não manipularia alguém assim.
+406|eu não sei por que você mentiria sobre qualquer coisa, mas mentiu.
+407|como eu posso saber? eu não consigo confiar no que você diz.
+408|amizade
+409|relacionamento
+410|e se o que a gente chama de\s
+411|\sfor todo baseado em um monte de mentiras.
+412|eu prometo que não é
+413|você precisa acreditar em mim
+414|não seja ridícula
+415|eu prometo,\s
+416|\sque não é, isso tudo é real.~
+417|você precisa acreditar em mim\s
+418|, isso tudo é real.~
+419|não seja ridícula\s
+420|, isso tudo é real.~
+421|você só sabe mentir, nada é real com você.
+422|você já sabe tudo
+423|falei só a verdade hoje
+424|respondi tudo
+425|qual é, agora você sabe de tudo.~
+426|qual é, eu só falei a verdade pra você hoje.~
+427|qual é, eu respondi com sinceridade tudo que você perguntou.~
+428|essas mentiras
+429|elas
+430|essa mentira
+431|ela
+432|eu tive que descobrir\s
+433|, você escondeu\s
+434|\sde mim.
+435|se tivesse mais mentiras, você ia esconder de mim também.
+436|eu não esconderia
+437|não tô escondendo nada
+438|não tem mais nenhuma
+439|não esconderia, é a verdade.~
+440|não tô escondendo nada, é a verdade.~
+441|não tem mais nenhuma, é a verdade.~
+442|você já provou que sabe manipular.
+443|como você espera que eu acredite em qualquer coisa que você diz agora?
+444|por causa da nossa história
+445|o quanto me importo com você
+446|porque você me conhece
+447|por causa da nossa história juntos, ela é real.~
+448|você sabe o quanto eu me importo com você, sabe que isso é real.~
+449|porque você sabe quem eu sou, sabe que eu sou real.~
+450|é mesmo?
+451|é mesmo?
+452|e você é, mesmo?
+453|melhor amiga
+454|namorada
+455|a pessoa de quem eu era\s
+456|\sera uma invenção da minha imaginação.
+457|não sou, tô bem aqui
+458|você é tudo pra mim
+459|continuo sendo a mesma pessoa
+460|eu não sou sua imaginação, tô bem aqui\s
+462|qual é, você é tudo pra mim\s
+464|eu continuo sendo a mesma pessoa de quem você era\s
+467|eu queria que isso fosse verdade, queria mesmo.
+468|deixa eu te convencer
+469|não quero te perder
+470|vamos resolver isso
+471|deixa eu te convencer, eu quero fazer isso dar certo.~
+472|eu realmente não quero te perder, quero que isso dê certo.~
+473|vamos resolver isso, eu quero fazer isso dar certo.~
+474|eu também.
+475|então e agora?
+476|o que eu devo fazer?
+477|como a gente resolve isso?
+478|então o que a gente faz agora?~
+479|tá, o que eu devo fazer então?~
+480|tá, como a gente resolve isso?~
+481|não sei.
+482|eu só preciso conseguir confiar em você de novo.
+483|a confiança vem com o tempo
+484|lembra como a gente era
+485|só tenha fé em mim
+486|talvez a gente só precise esperar, a confiança pode voltar com o tempo.~
+487|somos as mesmas pessoas de antes, só lembre como a gente era.~
+488|a confiança é instável, mas tente ter fé em mim.~
+489|é, pode.
+490|você tem razão, tá.
+491|tá, eu posso tentar.
+492|me importo mesmo com você
+493|você é a minha coisa favorita
+494|não sei o que faria sem você
+495|eu me importo mesmo com você, você sabe disso, né?~
+496|você é a minha coisa favorita, sabe disso, né?~
+497|eu realmente não sei o que faria sem você.~
+498|eu sei, e eu também me importo com você.
+499|eu sei, e você também é a minha pessoa favorita.
+500|eu também não sei o que faria.
+501|a gente combina como amigos
+502|a gente combina muito como amigos, lembra do baile de formatura deste ano?~
+503|somos o melhor casal
+504|somos o melhor casal, lembra do baile de formatura deste ano?~
+505|a gente sempre teve uma conexão
+506|a gente se diverte muito
+507|a gente sempre teve uma conexão, lembra do baile de formatura deste ano?~
+508|a gente se diverte muito, lembra do baile de formatura deste ano?~
+509|você quer dizer, se eu lembro de a gente ter pulado o baile?
+510|foi grandioso
+511|melhor que ir
+512|nos divertimos muito
+513|foi bem grandioso, a gente arrasa, se quer saber.~
+514|foi definitivamente melhor que ir, a gente arrasa, se quer saber.~
+515|nos divertimos pra caramba, a gente arrasa, se quer saber.~
+516|hah, é, arrasamos mesmo.
+517|pular o baile foi definitivamente a decisão certa.
+518|é, claro que eu lembro.
+519|foi grandioso
+520|ainda bem que a gente foi
