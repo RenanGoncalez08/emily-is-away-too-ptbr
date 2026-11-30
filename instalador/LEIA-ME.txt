@@ -1,0 +1,25 @@
+﻿EMILY IS AWAY TOO - TRADUÇÃO PT-BR (projeto de fã, não oficial)
+
+COMO INSTALAR
+1. Na Steam: botão direito em Emily is Away Too > Gerenciar > Procurar arquivos locais.
+2. Coloque esta pasta (TraducaoPTBR) dentro da pasta que abriu, ao lado de EmilyIsAwayToo.exe.
+3. Dê dois cliques em INSTALAR.bat e espere aparecer "Pronto!".
+4. Abra o jogo normalmente.
+
+Se o Windows mostrar "O Windows protegeu o computador", clique em
+"Mais informações" > "Executar assim mesmo". Se pedir permissão de
+administrador, aceite (o jogo fica dentro de Arquivos de Programas).
+
+COMO VOLTAR PARA O INGLÊS
+Dê dois cliques em DESINSTALAR.bat. Os arquivos originais ficam guardados
+em TraducaoPTBR\backup, então não apague esta pasta enquanto usar a tradução.
+
+PROBLEMAS
+- "não são a versão que a tradução conhece": na Steam, Propriedades >
+  Arquivos instalados > Verificar integridade, e rode o INSTALAR.bat de novo.
+- Se a Steam atualizar ou verificar o jogo, a tradução pode sumir: é só
+  rodar o INSTALAR.bat outra vez.
+
+Este pacote não contém arquivos do jogo: ele aplica a tradução na sua
+própria cópia. Compre o jogo na Steam. Emily is Away Too é de Kyle Seeley.
+Usa Mono.Cecil (licença MIT, ver dados\Mono.Cecil-LICENSE.txt).
