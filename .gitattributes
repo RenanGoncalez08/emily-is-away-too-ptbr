@@ -1,0 +1,6 @@
+instalador/*.bat text eol=crlf
+instalador/LEIA-ME.txt text eol=crlf
+instalador/dados/Mono.Cecil-LICENSE.txt text eol=crlf
+instalador/dados/dialogos.tsv -text
+*.emdelta binary
+*.dll binary
